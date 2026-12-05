@@ -1,0 +1,57 @@
+# Build outputs & compiled binaries
+/runtime/build/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+
+# Release archives & staged release directory (published via GitHub Releases)
+/dist/
+
+# Test & runtime scratch outputs
+/test_out/
+/cache/
+*.log
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# One-off game dumps, exports & audit artifacts (keep only asset builder specs)
+/exports/
+/audit_data/*
+!/audit_data/battle_tex_specs.json
+!/audit_data/tex_specs.json
+/AUDIT_REPORT.md
+/scratch_survey.txt
+
+# One-off exploratory scripts
+/scripts/
+
+# Local AI agent harness & internal notes
+/.agents/
+/AGENTS.md
+/team/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store

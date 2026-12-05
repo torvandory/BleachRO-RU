@@ -1,0 +1,4073 @@
+{
+  "meta": {
+    "version": 1,
+    "source_vanilla_cat": "D:\\SteamLibrary\\steamapps\\common\\BLEACH Rebirth of Souls\\_launcher_vanilla_backup\\Text\\CommonText.cat",
+    "vanilla_common_key_count": 9338,
+    "full_normative_yo": true
+  },
+  "game_mechanics": {
+    "Reishi": {
+      "ru": "Духовные частицы",
+      "alt": [],
+      "note": "Не транслитерировать как «Рэйси».",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_50",
+          "en_US": "Reishi",
+          "ru_RU": "Духовные частицы"
+        }
+      ]
+    },
+    "Reishi Gauge": {
+      "ru": "Шкала духовных частиц",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "vit",
+          "en_US": "Reishi Gauge",
+          "ru_RU": "Шкала духовных частиц"
+        }
+      ]
+    },
+    "Konpaku": {
+      "ru": "Конпаку",
+      "alt": [
+        "Душа"
+      ],
+      "note": "«Конпаку» в бою/механиках; «Душа» допустимо в заголовке меню/глоссария.",
+      "vanilla_evidence": [
+        {
+          "key": "soul",
+          "en_US": "Konpaku",
+          "ru_RU": "Душа"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_1",
+          "en_US": "Konpaku",
+          "ru_RU": "Конпаку"
+        },
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_15",
+          "en_US": "Konpaku",
+          "ru_RU": "Душа"
+        }
+      ]
+    },
+    "Fighting Spirit": {
+      "ru": "Боевой дух",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "BASIC_HEADING_SENNI_1",
+          "en_US": "Fighting Spirit",
+          "ru_RU": "Боевой дух"
+        },
+        {
+          "key": "ADVANCE_HEADING_SENNI_1",
+          "en_US": "Fighting Spirit",
+          "ru_RU": "Боевой дух"
+        }
+      ]
+    },
+    "Spiritual Pressure": {
+      "ru": "Духовная энергия",
+      "alt": [],
+      "note": "Не путать с «Духовной силой» (Spirit Energy/Spiritual Power).",
+      "vanilla_evidence": [
+        {
+          "key": "SUBMENU_SPIRIT",
+          "en_US": "Spiritual Pressure",
+          "ru_RU": "Духовная энергия"
+        },
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_42",
+          "en_US": "Spiritual Pressure",
+          "ru_RU": "Духовная энергия"
+        }
+      ]
+    },
+    "Spiritual Pressure Move": {
+      "ru": "Приём духовной энергии",
+      "alt": [],
+      "note": "Нормативная «ё» (в ванильном .cat было «Прием»).",
+      "vanilla_evidence": [
+        {
+          "key": "GUIDE_ACT_SPI_UNIQUE",
+          "en_US": "Spiritual Pressure Move",
+          "ru_RU": "Прием духовной энергии"
+        },
+        {
+          "key": "BASIC_NAME_REIATSU",
+          "en_US": "Spiritual Pressure Move",
+          "ru_RU": "Прием духовной энергии"
+        },
+        {
+          "key": "BASE_ACT_SPI_UNIQUE",
+          "en_US": "Spiritual Pressure Move",
+          "ru_RU": "Прием духовной энергии"
+        },
+        {
+          "key": "OP_B_BUTTON_PC_SPI_POWER",
+          "en_US": "Spiritual Pressure Move",
+          "ru_RU": "Прием духовной энергии"
+        }
+      ]
+    },
+    "Reverse Gauge": {
+      "ru": "Обратная шкала",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "BASIC_HEADING_REVERSE_GAGE_1",
+          "en_US": "Reverse Gauge",
+          "ru_RU": "Обратная шкала"
+        },
+        {
+          "key": "ADVANCE_HEADING_REVERSE_GAGE_1",
+          "en_US": "Reverse Gauge",
+          "ru_RU": "Обратная шкала"
+        },
+        {
+          "key": "revGage",
+          "en_US": "Reverse Gauge",
+          "ru_RU": "Обратная шкала"
+        }
+      ]
+    },
+    "Reverse Action": {
+      "ru": "Обратное действие",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "COMMON_REVERSEACTION",
+          "en_US": "Reverse Action",
+          "ru_RU": "Обратное действие"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_23",
+          "en_US": "Reverse Action",
+          "ru_RU": "Обратное действие"
+        },
+        {
+          "key": "GUIDE_ACT_SPI_REVERSE",
+          "en_US": "Reverse Action",
+          "ru_RU": "Обратное действие"
+        },
+        {
+          "key": "BASIC_HEADING_REVERSE_ACT_1",
+          "en_US": "Reverse Action",
+          "ru_RU": "Обратное действие"
+        },
+        {
+          "key": "BASE_ACT_SPI_REVERSE",
+          "en_US": "Reverse Action",
+          "ru_RU": "Обратное действие"
+        }
+      ]
+    },
+    "Chain Reverse": {
+      "ru": "Цепной ответ",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ADVANCE_HEADING_REVERSE_RED_1",
+          "en_US": "Chain Reverse",
+          "ru_RU": "Цепной ответ"
+        }
+      ]
+    },
+    "Burst Reverse": {
+      "ru": "Обратный ответ",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ADVANCE_HEADING_REVERSE_BLUE_1",
+          "en_US": "Burst Reverse",
+          "ru_RU": "Обратный ответ"
+        }
+      ]
+    },
+    "Guard": {
+      "ru": "Защита",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_4",
+          "en_US": "Guard",
+          "ru_RU": "Защита"
+        },
+        {
+          "key": "COMMON_GUARD",
+          "en_US": "Guard",
+          "ru_RU": "Защита"
+        },
+        {
+          "key": "COMMON_DEFENSE",
+          "en_US": "Guard",
+          "ru_RU": "Защита"
+        },
+        {
+          "key": "BASIC_NAME_DEFENSE",
+          "en_US": "Guard",
+          "ru_RU": "Защита"
+        },
+        {
+          "key": "BASIC_HEADING_DEFENSE_1",
+          "en_US": "Guard",
+          "ru_RU": "Защита"
+        }
+      ]
+    },
+    "Guard Gauge": {
+      "ru": "Шкала защиты",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "grdGage",
+          "en_US": "Guard Gauge",
+          "ru_RU": "Шкала защиты"
+        }
+      ]
+    },
+    "Awakening": {
+      "ru": "Пробуждение",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_12",
+          "en_US": "Awakening",
+          "ru_RU": "Пробуждение"
+        },
+        {
+          "key": "COMMON_KAKUSEI",
+          "en_US": "Awakening",
+          "ru_RU": "Пробуждение"
+        },
+        {
+          "key": "COMMON_STATE_2",
+          "en_US": "Awakening",
+          "ru_RU": "Пробуждение"
+        },
+        {
+          "key": "GUIDE_ACT_KAKUSEI",
+          "en_US": "Awakening",
+          "ru_RU": "Пробуждение"
+        },
+        {
+          "key": "GUIDE_HEADING_10",
+          "en_US": "Awakening",
+          "ru_RU": "Пробуждение"
+        }
+      ]
+    },
+    "Reawakening": {
+      "ru": "Второе пробуждение",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "COMMON_STATE_3",
+          "en_US": "Reawakening",
+          "ru_RU": "Второе пробуждение"
+        },
+        {
+          "key": "skillKind14",
+          "en_US": "Reawakening",
+          "ru_RU": "Второе пробуждение"
+        },
+        {
+          "key": "ADVANCE_HEADING_AWAKENING_1",
+          "en_US": "Reawakening",
+          "ru_RU": "Второе пробуждение"
+        },
+        {
+          "key": "rev",
+          "en_US": "Reawakening",
+          "ru_RU": "Второе пробуждение"
+        }
+      ]
+    },
+    "Spirit Drive": {
+      "ru": "Духовное наступление",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ADVANCE_HEADING_SPIRITDRIVE_1",
+          "en_US": "Spirit Drive",
+          "ru_RU": "Духовное наступление"
+        }
+      ]
+    },
+    "Quick Attack": {
+      "ru": "Быстрая атака",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_0",
+          "en_US": "Quick Attack",
+          "ru_RU": "Быстрая атака"
+        },
+        {
+          "key": "COMMON_SOKUGEKI",
+          "en_US": "Quick Attack",
+          "ru_RU": "Быстрая атака"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_4",
+          "en_US": "Quick Attack",
+          "ru_RU": "Быстрая атака"
+        },
+        {
+          "key": "GUIDE_ACT_SOKUGEKI",
+          "en_US": "Quick Attack",
+          "ru_RU": "Быстрая атака"
+        },
+        {
+          "key": "BASE_ACT_SOKUGEKI",
+          "en_US": "Quick Attack",
+          "ru_RU": "Быстрая атака"
+        }
+      ]
+    },
+    "Flash Attack": {
+      "ru": "Атака-вспышка",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_1",
+          "en_US": "Flash Attack",
+          "ru_RU": "Атака-вспышка"
+        },
+        {
+          "key": "COMMON_SENGEKI",
+          "en_US": "Flash Attack",
+          "ru_RU": "Атака-вспышка"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_5",
+          "en_US": "Flash Attack",
+          "ru_RU": "Атака-вспышка"
+        },
+        {
+          "key": "GUIDE_ACT_SENGEKI",
+          "en_US": "Flash Attack",
+          "ru_RU": "Атака-вспышка"
+        },
+        {
+          "key": "BASE_ACT_SENGEKI",
+          "en_US": "Flash Attack",
+          "ru_RU": "Атака-вспышка"
+        }
+      ]
+    },
+    "Signature Move": {
+      "ru": "Коронный приём",
+      "alt": [],
+      "note": "Нормативная «ё» (в ванильном .cat было «Коронный прием»).",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_2",
+          "en_US": "Signature Move",
+          "ru_RU": "Коронный прием"
+        },
+        {
+          "key": "COMMON_UNIQUESKILL",
+          "en_US": "Signature Move",
+          "ru_RU": "Коронный прием"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_8_1",
+          "en_US": "Signature Move",
+          "ru_RU": "Коронный прием"
+        },
+        {
+          "key": "GUIDE_ACT_UNIQUE",
+          "en_US": "Signature Move",
+          "ru_RU": "Коронный прием"
+        },
+        {
+          "key": "BASIC_HEADING_ATTACK_SP_3",
+          "en_US": "Signature Move",
+          "ru_RU": "Коронный прием"
+        }
+      ]
+    },
+    "Breaker": {
+      "ru": "Пробитие",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_5",
+          "en_US": "Breaker",
+          "ru_RU": "Пробитие"
+        },
+        {
+          "key": "COMMON_KUMIUCHI",
+          "en_US": "Breaker",
+          "ru_RU": "Пробитие"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_19",
+          "en_US": "Breaker",
+          "ru_RU": "Пробитие"
+        },
+        {
+          "key": "COMMON_FIGHTINGOFF_1",
+          "en_US": "Breaker",
+          "ru_RU": "Пробитие"
+        },
+        {
+          "key": "GUIDE_ACT_KUMIUCHI",
+          "en_US": "Breaker",
+          "ru_RU": "Пробитие"
+        }
+      ]
+    },
+    "Kikon Move": {
+      "ru": "Приём кикон",
+      "alt": [
+        "Кикон"
+      ],
+      "note": "Нормативная «ё» (в ванильном .cat было «Прием кикон» / «Кикон»).",
+      "vanilla_evidence": [
+        {
+          "key": "COMMON_KIKON",
+          "en_US": "Kikon Move",
+          "ru_RU": "Кикон"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_2",
+          "en_US": "Kikon Move",
+          "ru_RU": "Прием кикон"
+        },
+        {
+          "key": "GUIDE_ACT_KIKON",
+          "en_US": "Kikon Move",
+          "ru_RU": "Кикон"
+        },
+        {
+          "key": "BASIC_HEADING_ATTACK_3",
+          "en_US": "Kikon Move",
+          "ru_RU": "Прием кикон"
+        },
+        {
+          "key": "BASE_ACT_KIKON",
+          "en_US": "Kikon Move",
+          "ru_RU": "Прием кикон"
+        }
+      ]
+    },
+    "Hohô": {
+      "ru": "Хохо",
+      "alt": [],
+      "note": "Также для варианта написания Hoho.",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_11",
+          "en_US": "Hohô",
+          "ru_RU": "Хохо"
+        },
+        {
+          "key": "COMMON_HOHOU",
+          "en_US": "Hohô",
+          "ru_RU": "Хохо"
+        },
+        {
+          "key": "GUIDE_ACT_SPI_HOHOU",
+          "en_US": "Hohô",
+          "ru_RU": "Хохо"
+        },
+        {
+          "key": "BASIC_HEADING_HOHOU_1",
+          "en_US": "Hohô",
+          "ru_RU": "Хохо"
+        },
+        {
+          "key": "BASE_ACT_SPI_HOHOU",
+          "en_US": "Hohô",
+          "ru_RU": "Хохо"
+        }
+      ]
+    },
+    "Flash Step": {
+      "ru": "Мгновенный шаг",
+      "alt": [],
+      "note": "Не использовать «Шунпо».",
+      "vanilla_evidence": [
+        {
+          "key": "SKILL_HOHOU01",
+          "en_US": "Flash Step",
+          "ru_RU": "Мгновенный шаг"
+        },
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_60",
+          "en_US": "Flash Step",
+          "ru_RU": "Мгновенный шаг"
+        }
+      ]
+    },
+    "Hakugeki": {
+      "ru": "Хакугэки",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "BASIC_HEADING_ATTACK_2",
+          "en_US": "Hakugeki",
+          "ru_RU": "Хакугэки"
+        },
+        {
+          "key": "counterAction10",
+          "en_US": "Hakugeki",
+          "ru_RU": "Хакугэки"
+        }
+      ]
+    },
+    "Strike Back": {
+      "ru": "Ответный удар",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "strikeBack",
+          "en_US": "Strike Back",
+          "ru_RU": "Ответный удар"
+        }
+      ]
+    },
+    "Step": {
+      "ru": "Шаг",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_3",
+          "en_US": "Step",
+          "ru_RU": "Шаг"
+        },
+        {
+          "key": "TUTORIAL_DIALOG_TITLE_11",
+          "en_US": "Step",
+          "ru_RU": "Шаг"
+        },
+        {
+          "key": "GUIDE_ACT_STEP",
+          "en_US": "Step",
+          "ru_RU": "Шаг"
+        },
+        {
+          "key": "BASIC_HEADING_MOVE_2",
+          "en_US": "Step",
+          "ru_RU": "Шаг"
+        },
+        {
+          "key": "BASE_ACT_STEP",
+          "en_US": "Step",
+          "ru_RU": "Шаг"
+        }
+      ]
+    },
+    "Dash": {
+      "ru": "Рывок",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "TXT_BTLBTN_18",
+          "en_US": "Dash",
+          "ru_RU": "Рывок"
+        },
+        {
+          "key": "GUIDE_ACT_DUSH",
+          "en_US": "Dash",
+          "ru_RU": "Рывок"
+        },
+        {
+          "key": "BASIC_HEADING_MOVE_3",
+          "en_US": "Dash",
+          "ru_RU": "Рывок"
+        },
+        {
+          "key": "BASE_ACT_DUSH",
+          "en_US": "Dash",
+          "ru_RU": "Рывок"
+        }
+      ]
+    },
+    "Soul Crystal": {
+      "ru": "Кристалл души",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "SCREENNAME_HAKUSYOSEKI",
+          "en_US": "Soul Crystal Fusion",
+          "ru_RU": "Слияние кристаллов души"
+        },
+        {
+          "key": "PLAYMENU_CHARACTER",
+          "en_US": "Equip Soul Crystals",
+          "ru_RU": "Надеть кристалл души"
+        },
+        {
+          "key": "PLAYMENU_HAKUSYOSEKI",
+          "en_US": "Enhance Soul Crystals",
+          "ru_RU": "Улучшить кристалл души"
+        }
+      ]
+    },
+    "Spirit Talisman": {
+      "ru": "Духовный талисман",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "SUBMENU_HAKUREIFU",
+          "en_US": "Spirit Talismans",
+          "ru_RU": "Духовные талисманы"
+        },
+        {
+          "key": "COMMON_HAKUREIFU",
+          "en_US": "Spirit Talismans",
+          "ru_RU": "Духовные талисманы"
+        }
+      ]
+    },
+    "Ally Talisman": {
+      "ru": "Талисман союзника",
+      "alt": [],
+      "note": "Новые талисманы ReBalance (HAKUREIFU_*).",
+      "vanilla_evidence": []
+    },
+    "CPU Lv.6": {
+      "ru": "Компьютер ур. 6",
+      "alt": [],
+      "note": "По образцу ванильных CPU_LEVEL_1..5 («Компьютер ур. 1..5»).",
+      "vanilla_evidence": [
+        {
+          "key": "CPU_LEVEL_1",
+          "en_US": "CPU Lv.1",
+          "ru_RU": "Компьютер ур. 1"
+        },
+        {
+          "key": "CPU_LEVEL_5",
+          "en_US": "CPU Lv.5",
+          "ru_RU": "Компьютер ур. 5"
+        }
+      ]
+    },
+    "CPU Lv.7": {
+      "ru": "Компьютер ур. 7",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "CPU_LEVEL_5",
+          "en_US": "CPU Lv.5",
+          "ru_RU": "Компьютер ур. 5"
+        }
+      ]
+    },
+    "CPU Lv.8": {
+      "ru": "Компьютер ур. 8",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "CPU_LEVEL_5",
+          "en_US": "CPU Lv.5",
+          "ru_RU": "Компьютер ур. 5"
+        }
+      ]
+    },
+    "CPU Lv.9": {
+      "ru": "Компьютер ур. 9",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "CPU_LEVEL_5",
+          "en_US": "CPU Lv.5",
+          "ru_RU": "Компьютер ур. 5"
+        }
+      ]
+    },
+    "CPU Lv.X": {
+      "ru": "Компьютер ур. X",
+      "alt": [],
+      "note": "Для CPU_LEVEL_10 (CPU Lv.X).",
+      "vanilla_evidence": [
+        {
+          "key": "CPU_LEVEL_5",
+          "en_US": "CPU Lv.5",
+          "ru_RU": "Компьютер ур. 5"
+        }
+      ]
+    },
+    "On": {
+      "ru": "Вкл.",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "COMMON_ON",
+          "en_US": "On",
+          "ru_RU": "Вкл"
+        },
+        {
+          "key": "COMMON_YUKOU",
+          "en_US": "On",
+          "ru_RU": "Вкл"
+        },
+        {
+          "key": "MATCHRULE_HAKUSYOSEKI_YUKOU",
+          "en_US": "On",
+          "ru_RU": "Вкл"
+        },
+        {
+          "key": "MATCHRULE_HAKUREIFU_YUKOU",
+          "en_US": "On",
+          "ru_RU": "Вкл"
+        },
+        {
+          "key": "ROOMRULE_PASS_ON",
+          "en_US": "On",
+          "ru_RU": "Вкл"
+        }
+      ]
+    },
+    "Off": {
+      "ru": "Выкл.",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "COMMON_OFF",
+          "en_US": "Off",
+          "ru_RU": "Выкл"
+        },
+        {
+          "key": "COMMON_MUKOU",
+          "en_US": "Off",
+          "ru_RU": "Выкл"
+        },
+        {
+          "key": "MATCHRULE_HAKUSYOSEKI_MUKOU",
+          "en_US": "Off",
+          "ru_RU": "Выкл"
+        },
+        {
+          "key": "MATCHRULE_HAKUREIFU_MUKOU",
+          "en_US": "Off",
+          "ru_RU": "Выкл"
+        },
+        {
+          "key": "ROOMRULE_PASS_OFF",
+          "en_US": "Off",
+          "ru_RU": "Выкл"
+        }
+      ]
+    },
+    "Room Match": {
+      "ru": "Матч в комнате",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ONLINE_MENU_ROOMMATCH",
+          "en_US": "ROOM MATCH",
+          "ru_RU": "МАТЧ В КОМНАТЕ"
+        },
+        {
+          "key": "COMMON_ROOM_MATCH",
+          "en_US": "ROOM MATCH",
+          "ru_RU": "МАТЧ В КОМНАТЕ"
+        },
+        {
+          "key": "SCREENGUIDE_DIALOG_TITLE_16",
+          "en_US": "ROOM MATCH",
+          "ru_RU": "МАТЧ В КОМНАТЕ"
+        }
+      ]
+    },
+    "Free Match": {
+      "ru": "Свободный матч",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ONLINE_MENU_FREEMATCH",
+          "en_US": "FREE MATCH",
+          "ru_RU": "СВОБОДНЫЙ МАТЧ"
+        },
+        {
+          "key": "COMMON_FREE_MATCH",
+          "en_US": "FREE MATCH",
+          "ru_RU": "СВОБОДНЫЙ МАТЧ"
+        },
+        {
+          "key": "SCREENGUIDE_DIALOG_TITLE_14",
+          "en_US": "FREE MATCH",
+          "ru_RU": "СВОБОДНЫЙ МАТЧ"
+        }
+      ]
+    },
+    "Ranked Match": {
+      "ru": "Ранговый матч",
+      "alt": [],
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "ONLINE_MENU_RANKMATCH",
+          "en_US": "RANKED MATCH",
+          "ru_RU": "РАНГОВЫЙ МАТЧ"
+        },
+        {
+          "key": "PLAYJ_ETC_RANKMATCH",
+          "en_US": "RANKED MATCH",
+          "ru_RU": "РАНГОВЫЙ МАТЧ"
+        }
+      ]
+    }
+  },
+  "bleach_canon": {
+    "Soul Reaper": {
+      "ru": "Синигами",
+      "note": "Строго «Синигами», НЕ «Шинигами».",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_2",
+          "en_US": "Soul Reaper",
+          "ru_RU": "Синигами"
+        },
+        {
+          "key": "COMMON_CHARANAME_GRIM_REAPER_A",
+          "en_US": "Soul Reaper",
+          "ru_RU": "Синигами"
+        },
+        {
+          "key": "COMMON_CHARANAME_GRIM_REAPER_B",
+          "en_US": "Soul Reaper",
+          "ru_RU": "Синигами"
+        },
+        {
+          "key": "MAIN_TITLE_CHAP5_21",
+          "en_US": "Soul Reaper",
+          "ru_RU": "Синигами"
+        },
+        {
+          "key": "ad600_name",
+          "en_US": "Soul Reaper",
+          "ru_RU": "Синигами"
+        }
+      ]
+    },
+    "Zanpakuto": {
+      "ru": "Дзанпакто",
+      "note": "Строго «Дзанпакто», НЕ «Занпакто».",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_5",
+          "en_US": "Zanpakuto",
+          "ru_RU": "Дзанпакто"
+        }
+      ]
+    },
+    "Shikai": {
+      "ru": "Сикай",
+      "note": "Строго «Сикай», НЕ «Шикай».",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_72",
+          "en_US": "Shikai",
+          "ru_RU": "Сикай"
+        },
+        {
+          "key": "skillNamePl022_02",
+          "en_US": "Shikai",
+          "ru_RU": "Сикай"
+        }
+      ]
+    },
+    "Bankai": {
+      "ru": "Банкай",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_70",
+          "en_US": "Bankai",
+          "ru_RU": "Банкай"
+        }
+      ]
+    },
+    "Resurrección": {
+      "ru": "Ресуррексион",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_133",
+          "en_US": "Resurrección",
+          "ru_RU": "Ресуррексион"
+        },
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_146",
+          "en_US": "Resurrección",
+          "ru_RU": "Ресуррексион"
+        }
+      ]
+    },
+    "Hollow": {
+      "ru": "Пустой",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_11",
+          "en_US": "Hollow",
+          "ru_RU": "Пустой"
+        },
+        {
+          "key": "SECRET_TITLE_HARRIBEL_4",
+          "en_US": "Hollow",
+          "ru_RU": "Пустой"
+        },
+        {
+          "key": "en004_name",
+          "en_US": "Hollow",
+          "ru_RU": "Пустой"
+        }
+      ]
+    },
+    "Arrancar": {
+      "ru": "Арранкар",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_104",
+          "en_US": "Arrancar",
+          "ru_RU": "Арранкар"
+        },
+        {
+          "key": "COMMON_CHARANAME_ARRANCAR",
+          "en_US": "Arrancar",
+          "ru_RU": "Арранкар"
+        },
+        {
+          "key": "ex_name_033",
+          "en_US": "Arrancar",
+          "ru_RU": "Арранкар"
+        }
+      ]
+    },
+    "Espada": {
+      "ru": "Эспада",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_117",
+          "en_US": "Espada",
+          "ru_RU": "Эспада"
+        }
+      ]
+    },
+    "Quincy": {
+      "ru": "Квинси",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_22",
+          "en_US": "Quincy",
+          "ru_RU": "Квинси"
+        },
+        {
+          "key": "MAIN_TITLE_CHAP1_05",
+          "en_US": "Quincy",
+          "ru_RU": "Квинси"
+        }
+      ]
+    },
+    "Soul Society": {
+      "ru": "Сообщество Душ",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_4",
+          "en_US": "Soul Society",
+          "ru_RU": "Сообщество Душ"
+        },
+        {
+          "key": "COMMON_SOULSOCIETY",
+          "en_US": "Soul Society",
+          "ru_RU": "Сообщество Душ"
+        },
+        {
+          "key": "FUNCTION_SHINIGAMI",
+          "en_US": "Soul Society",
+          "ru_RU": "Сообщество Душ"
+        },
+        {
+          "key": "RANKING_SOULSOCIETY",
+          "en_US": "Soul Society",
+          "ru_RU": "Сообщество душ"
+        },
+        {
+          "key": "EXTRAS_GLOSSARY_CATEGORY_2",
+          "en_US": "Soul Society",
+          "ru_RU": "Сообщество душ"
+        }
+      ]
+    },
+    "Seireitei": {
+      "ru": "Сэйрэйтэй",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_35",
+          "en_US": "Seireitei",
+          "ru_RU": "Сэйрэйтэй"
+        }
+      ]
+    },
+    "Hueco Mundo": {
+      "ru": "Уэко Мундо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_109",
+          "en_US": "Hueco Mundo",
+          "ru_RU": "Уэко Мундо"
+        },
+        {
+          "key": "COMMON_WECOMUND",
+          "en_US": "Hueco Mundo",
+          "ru_RU": "Уэко Мундо"
+        },
+        {
+          "key": "FUNCTION_WECOMUND",
+          "en_US": "Hueco Mundo",
+          "ru_RU": "Уэко Мундо"
+        },
+        {
+          "key": "SECRET_WECOMUND",
+          "en_US": "Hueco Mundo",
+          "ru_RU": "Уэко Мундо"
+        },
+        {
+          "key": "RANKING_WEKOMUND",
+          "en_US": "Hueco Mundo",
+          "ru_RU": "Уэко Мундо"
+        }
+      ]
+    },
+    "Karakura": {
+      "ru": "Каракура",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "STORY_MENU_THUMBNAIL_5",
+          "en_US": "Chapter 5 - The Battle for Karakura Arc",
+          "ru_RU": "Глава 5 — арка Битвы за Каракуру"
+        },
+        {
+          "key": "STATUS_EXP_GENSE",
+          "en_US": "View characters from Karakura Town.",
+          "ru_RU": "Просмотр персонажей из Каракуры."
+        }
+      ]
+    },
+    "Karakura Town": {
+      "ru": "Каракура",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "battle_stage_name_1",
+          "en_US": "[Karakura Town] Intersection - Evening",
+          "ru_RU": "[Каракура] Перекресток - вечер"
+        },
+        {
+          "key": "STATUS_EXP_GENSE",
+          "en_US": "View characters from Karakura Town.",
+          "ru_RU": "Просмотр персонажей из Каракуры."
+        }
+      ]
+    },
+    "Getsugatensho": {
+      "ru": "Гецугатэнсё",
+      "note": "Нормативная «ё».",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_84",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        },
+        {
+          "key": "skillNamePl000_10",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        },
+        {
+          "key": "skillNamePl001_02",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        },
+        {
+          "key": "SKILL_SPECIAL_ACT08",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        },
+        {
+          "key": "skillNamePl051_01_3",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        }
+      ]
+    },
+    "Getsuga Tensho": {
+      "ru": "Гецугатэнсё",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_84",
+          "en_US": "Getsugatensho",
+          "ru_RU": "Гецугатэнсё"
+        }
+      ]
+    },
+    "Zangetsu": {
+      "ru": "Дзангэцу",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_55",
+          "en_US": "Zangetsu",
+          "ru_RU": "Дзангэцу"
+        },
+        {
+          "key": "COMMON_CHARANAME_ZANGETSU",
+          "en_US": "Zangetsu",
+          "ru_RU": "Дзангэцу"
+        },
+        {
+          "key": "TITLE_NAME_051",
+          "en_US": "Zangetsu",
+          "ru_RU": "Дзангэцу"
+        },
+        {
+          "key": "sp000_name",
+          "en_US": "Zangetsu",
+          "ru_RU": "Дзангэцу"
+        }
+      ]
+    },
+    "Tensa Zangetsu": {
+      "ru": "Тэнса Дзангэцу",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_85",
+          "en_US": "Tensa Zangetsu",
+          "ru_RU": "Тэнса Дзангэцу"
+        },
+        {
+          "key": "ad616_name",
+          "en_US": "Tensa Zangetsu",
+          "ru_RU": "Тэнса Дзангэцу"
+        }
+      ]
+    },
+    "Garganta": {
+      "ru": "Гарганта",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_130",
+          "en_US": "Garganta",
+          "ru_RU": "Гарганта"
+        }
+      ]
+    },
+    "Senkaimon": {
+      "ru": "Сэнкаймон",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_96",
+          "en_US": "Senkaimon",
+          "ru_RU": "Сэнкаймон"
+        }
+      ]
+    },
+    "Hôgyoku": {
+      "ru": "Хогьёку",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_92",
+          "en_US": "Hôgyoku",
+          "ru_RU": "Хогьёку"
+        }
+      ]
+    },
+    "Kido": {
+      "ru": "Кидо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_6",
+          "en_US": "Kido",
+          "ru_RU": "Кидо"
+        }
+      ]
+    },
+    "Hado": {
+      "ru": "Хадо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_7",
+          "en_US": "Hado",
+          "ru_RU": "Хадо"
+        }
+      ]
+    },
+    "Bakudo": {
+      "ru": "Бакудо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_8",
+          "en_US": "Bakudo",
+          "ru_RU": "Бакудо"
+        }
+      ]
+    },
+    "Kaido": {
+      "ru": "Кайдо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_9",
+          "en_US": "Kaido",
+          "ru_RU": "Кайдо"
+        },
+        {
+          "key": "skillNamePl019_04_1",
+          "en_US": "Kaido",
+          "ru_RU": "Кайдо"
+        },
+        {
+          "key": "skillNamePl019_04_1_1",
+          "en_US": "Kaido",
+          "ru_RU": "Кайдо"
+        }
+      ]
+    },
+    "Sonído": {
+      "ru": "Сонидо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_131",
+          "en_US": "Sonído",
+          "ru_RU": "Сонидо"
+        },
+        {
+          "key": "SKILL_HOHOU02",
+          "en_US": "Sonído",
+          "ru_RU": "Сонидо"
+        }
+      ]
+    },
+    "Hirenkyaku": {
+      "ru": "Хирэн Кяку",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_67",
+          "en_US": "Hirenkyaku",
+          "ru_RU": "Хирэн Кяку"
+        },
+        {
+          "key": "SKILL_HOHOU03",
+          "en_US": "Hirenkyaku",
+          "ru_RU": "Хирэн Кяку"
+        }
+      ]
+    },
+    "The Visored": {
+      "ru": "Вайзарды",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_100",
+          "en_US": "The Visored",
+          "ru_RU": "Вайзарды"
+        },
+        {
+          "key": "MAIN_TITLE_CHAP5_11",
+          "en_US": "The Visored",
+          "ru_RU": "Вайзарды"
+        }
+      ]
+    },
+    "Las Noches": {
+      "ru": "Лас Ночес",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_110",
+          "en_US": "Las Noches",
+          "ru_RU": "Лас Ночес"
+        }
+      ]
+    },
+    "Sokyoku": {
+      "ru": "Сокёку",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_44",
+          "en_US": "Sokyoku",
+          "ru_RU": "Сокёку"
+        }
+      ]
+    },
+    "Soul King": {
+      "ru": "Король Душ",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_122",
+          "en_US": "Soul King",
+          "ru_RU": "Король Душ"
+        },
+        {
+          "key": "UNLOCK_TITLE_012",
+          "en_US": "Soul King",
+          "ru_RU": "Король Душ"
+        },
+        {
+          "key": "EXTRAS_ACHIEVEMENT_TROP002",
+          "en_US": "Soul King",
+          "ru_RU": "Король Душ"
+        },
+        {
+          "key": "TITLE_NAME_012",
+          "en_US": "Soul King",
+          "ru_RU": "Король Душ"
+        }
+      ]
+    },
+    "Dangai": {
+      "ru": "Дангай",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_128",
+          "en_US": "Dangai",
+          "ru_RU": "Дангай"
+        }
+      ]
+    },
+    "Muken": {
+      "ru": "Мукэн",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_152",
+          "en_US": "Muken",
+          "ru_RU": "Мукэн"
+        }
+      ]
+    },
+    "Blut Arterie": {
+      "ru": "Блут Артерие",
+      "note": "Утверждённый термин ТКВ.",
+      "vanilla_evidence": [
+        {
+          "key": "skillNamePl052_02_3",
+          "en_US": "Blut Vene Anhaben",
+          "ru_RU": "Блут Вене Анхабен"
+        }
+      ]
+    },
+    "Blut Vene": {
+      "ru": "Блут Вене",
+      "note": "Ср. ванильный skillNamePl052_02_3: «Блут Вене Анхабен».",
+      "vanilla_evidence": [
+        {
+          "key": "skillNamePl052_02_3",
+          "en_US": "Blut Vene Anhaben",
+          "ru_RU": "Блут Вене Анхабен"
+        }
+      ]
+    },
+    "Hierro": {
+      "ru": "Йерро",
+      "note": "Утверждённое написание «Йерро» (в ванильном глоссарии встречалось «Иерро»).",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_114",
+          "en_US": "Hierro",
+          "ru_RU": "Иерро"
+        },
+        {
+          "key": "skillNamePl037_02",
+          "en_US": "Hierro",
+          "ru_RU": "Иерро"
+        }
+      ]
+    },
+    "Cero": {
+      "ru": "Серо",
+      "note": "",
+      "vanilla_evidence": [
+        {
+          "key": "EXTRAS_GLOSSARY_YOUGO_129",
+          "en_US": "Cero",
+          "ru_RU": "Серо"
+        },
+        {
+          "key": "skillNamePl001_07",
+          "en_US": "Cero",
+          "ru_RU": "Серо"
+        },
+        {
+          "key": "skillNamePl032_05",
+          "en_US": "Cero",
+          "ru_RU": "Серо"
+        },
+        {
+          "key": "skillNamePl036_01",
+          "en_US": "Cero",
+          "ru_RU": "Серо"
+        },
+        {
+          "key": "skillNamePl036_02",
+          "en_US": "Cero",
+          "ru_RU": "Серо"
+        }
+      ]
+    },
+    "Sublimation": {
+      "ru": "Сублимация",
+      "note": "Утверждённый термин (ReBalance / TYBW).",
+      "vanilla_evidence": []
+    },
+    "Schatten Bereich": {
+      "ru": "Шаттен Берайх",
+      "note": "Утверждённый термин ТКВ.",
+      "vanilla_evidence": []
+    },
+    "Lichtreich": {
+      "ru": "Лихтрайх",
+      "note": "Утверждённый термин ТКВ.",
+      "vanilla_evidence": []
+    },
+    "Wahrwelt": {
+      "ru": "Варвельт",
+      "note": "Утверждённый термин ТКВ.",
+      "vanilla_evidence": []
+    },
+    "Kaiser Gesang": {
+      "ru": "Кайзер Гезанг",
+      "note": "Утверждённое название ТКВ (в ванильном skillNamePl052_00 было «Кровь Короля»).",
+      "vanilla_evidence": [
+        {
+          "key": "skillNamePl052_00",
+          "en_US": "Kaiser Gesang",
+          "ru_RU": "Кровь Короля"
+        }
+      ]
+    }
+  },
+  "characters": {
+    "Ichigo Kurosaki": "Ичиго Куросаки",
+    "Ichigo Kurosaki (Bankai)": "Ичиго Куросаки (банкай)",
+    "Ichigo Kurosaki (Final Getsugatensho)": "Ичиго Куросаки (последний Гецугатэнсё)",
+    "Ichigo Kurosaki (Thousand-Year Blood War)": "Ичиго Куросаки (арка Тысячелетней кровавой войны)",
+    "Ichigo Kurosaki (The True Zangetsu)": "Ичиго Куросаки (настоящий Дзангэцу)",
+    "Ichigo Kurosaki (Hollowfied)": "Ичиго Куросаки (пустофицированный)",
+    "Ichigo Kurosaki (Awakening)": "Ичиго Куросаки (пробудившийся)",
+    "White Ichigo": "Белый Ичиго",
+    "White Ichigo (Bankai)": "Белый Ичиго (банкай)",
+    "Uryu Ishida": "Урю Исида",
+    "Ryuken Ishida": "Рюкэн Исида",
+    "Soken Ishida": "Сокэн Исида",
+    "Yasutora Sado": "Ясутора Садо",
+    "Orihime Inoue": "Орихимэ Иноуэ",
+    "Kisuke Urahara": "Кискэ Урахара",
+    "Yoruichi Shihoin": "Ёруити Сихоин",
+    "Renji Abarai": "Рэндзи Абараи",
+    "Rukia Kuchiki": "Рукия Кучики",
+    "Byakuya Kuchiki": "Бякуя Кучики",
+    "Shuhei Hisagi": "Сюхэй Хисаги",
+    "Rangiku Matsumoto": "Рангику Мацумото",
+    "Izuru Kira": "Идзуру Кира",
+    "Ikkaku Madarame": "Иккаку Мадарамэ",
+    "Yumichika Ayasegawa": "Юмитика Аясэгава",
+    "Shigekuni Genryusai Yamamoto": "Сигэкуни Гэнрюсай Ямамото",
+    "Soi Fon": "Сой Фон",
+    "Soi-Fon": "Сой Фон",
+    "Gin Ichimaru": "Гин Итимару",
+    "Retsu Unohana": "Рэцу Унохана",
+    "Isane Kotetsu": "Исанэ Котэцу",
+    "Hanataro Yamada": "Ханатаро Ямада",
+    "Sosuke Aizen": "Соскэ Айдзэн",
+    "Sosuke Aizen (Transcended)": "Соскэ Айдзэн (Возвысившийся)",
+    "Sosuke Aizen (Awakened)": "Соскэ Айдзэн (пробуждённый)",
+    "Sajin Komamura": "Сэйдзин Комамура",
+    "Shunsui Kyoraku": "Сюнсуй Кёраку",
+    "Nanao Ise": "Нанао Исэ",
+    "Kaname Tosen": "Канамэ Тосэн",
+    "Toshiro Hitsugaya": "Тосиро Хицугая",
+    "Kenpachi Zaraki": "Кэнпати Дзараки",
+    "Mayuri Kurotsuchi": "Маюри Куроцути",
+    "Nemu Kurotsuchi": "Нэму Куроцути",
+    "Jushiro Ukitake": "Дзюсиро Укитакэ",
+    "Kaien Shiba": "Кайэн Сиба",
+    "Kukaku Shiba": "Кукаку Сиба",
+    "Ganju Shiba": "Гандзю Сиба",
+    "Momo Hinamori": "Момо Хинамори",
+    "Shinji Hirako": "Синдзи Хирако",
+    "Hiyori Sarugaki": "Хиёри Саругаки",
+    "Ichibe Hyosube": "Итибэ Хёсубэ",
+    "Yhwach": "Яхве",
+    "Zangetsu": "Дзангэцу",
+    "Tensa Zangetsu": "Тэнса Дзангэцу",
+    "Zangetsu (Fused)": "Дзангэцу (слияние)",
+    "Zangetsu (Fusion)": "Дзангэцу (слияние)",
+    "Young Zangetsu": "Молодой Дзангэцу",
+    "Stark": "Старк",
+    "Coyote Stark": "Койот Старк",
+    "Coyote Starrk": "Койот Старк",
+    "Lilinette": "Лилинетт",
+    "Halibel": "Харрибэл",
+    "Tier Halibel": "Тия Харрибэл",
+    "Tier Harribel": "Тия Харрибэл",
+    "Ulquiorra": "Улькиорра",
+    "Ulquiorra Cifer": "Улькиорра Сифер",
+    "Ulquiorra Shifar": "Улькиорра Сифер",
+    "Nnoitora": "Ннойтора",
+    "Nnoitora Gilga": "Ннойтора Дзируга",
+    "Grimmjow": "Гриммджоу",
+    "Grimmjow Jaegerjaquez": "Гриммджоу Джагерджак",
+    "Grimmjow Jeagerjaques": "Гриммджоу Джагерджак",
+    "Szayelaporro": "Заэляпорро",
+    "Szayelaporro Granz": "Заэляпорро Гранц",
+    "Szayelaporro Grantz": "Заэляпорро Гранц",
+    "Aaroniero": "Аарониро",
+    "Aaroniero Aaruruerie": "Аарониро Арруруэри",
+    "Aaroniero Arruruerie": "Аарониро Арруруэри",
+    "Nelliel": "Неллиель",
+    "Nelliel Tu Odelschwanck": "Неллиель Ту Одершванк",
+    "Nel": "Нелл",
+    "Barragan": "Барагган",
+    "Yammy": "Ямми",
+    "Zommari Rureaux": "Зоммари Леру",
+    "Luppi": "Луппи",
+    "Dordoni": "Дордони",
+    "Cirucci": "Чируччи",
+    "Gantenbainne": "Гантенбейн",
+    "Wonderweiss": "Вандервайс",
+    "Pesche": "Пеше",
+    "Dondochakka": "Дондочакка",
+    "Ayon": "Айон",
+    "Kon": "Кон"
+  },
+  "fgc_slang": {
+    "frame data": "фреймдата",
+    "framedata": "фреймдата",
+    "hitboxes": "хитбоксы",
+    "hitbox": "хитбокс",
+    "hurtboxes": "хёртбоксы",
+    "hurtbox": "хёртбокс",
+    "pushboxes": "пушбоксы",
+    "pushbox": "пушбокс",
+    "backdash": "бэкдэш",
+    "sidestep": "сайдстеп",
+    "option select": "опшн-селект",
+    "whiff punish": "вифф-паниш",
+    "frame trap": "фрейм-трап",
+    "startup": "стартап",
+    "active frames": "активные кадры",
+    "recovery": "восстановление",
+    "on block": "на блоке",
+    "on hit": "на хите",
+    "super armor": "суперброня"
+  },
+  "do_not_translate": {
+    "rule": "NEVER translate songs, OST/BGM track titles, song lyrics, music band/group names, open-source licenses, or decorative uppercase EN graphic character headers.",
+    "cat_key_prefixes": [
+      "EXTRAS_SOUNDS_",
+      "UNLOCK_BGM_",
+      "EXTRAS_LICENCE_",
+      "COMMON_CHARANAME_EN_"
+    ],
+    "cat_categories": [
+      "bgm_title",
+      "legal_license",
+      "en_graphic_header"
+    ],
+    "dcreborn_directives": [
+      "lyric",
+      "bgmtrack"
+    ],
+    "dcreborn_keep_exact": [
+      "ReBalance of Souls V2.0"
+    ]
+  },
+  "forbidden_mistranslations": [
+    {
+      "pattern": "\\bр[эе]й[сш]и\\b",
+      "canonical": "духовные частицы",
+      "severity": "error",
+      "reason": "Official game term for Reishi is 'Духовные частицы' (never Рэйси/Рейши/Рэйши/Рейси)."
+    },
+    {
+      "pattern": "\\bшинигами\\b",
+      "canonical": "Синигами",
+      "severity": "error",
+      "reason": "Official release spelling is 'Синигами'."
+    },
+    {
+      "pattern": "\\bзанпакт\\w*",
+      "canonical": "Дзанпакто",
+      "severity": "error",
+      "reason": "Official release spelling is 'Дзанпакто'."
+    },
+    {
+      "pattern": "\\bзанпакут\\w*",
+      "canonical": "Дзанпакто",
+      "severity": "error",
+      "reason": "Official release spelling is 'Дзанпакто'."
+    },
+    {
+      "pattern": "\\bшика[йяею]\\b",
+      "canonical": "Сикай",
+      "severity": "error",
+      "reason": "Official release spelling is 'Сикай'."
+    },
+    {
+      "pattern": "\\bшунпо\\b",
+      "canonical": "Хохо / Мгновенный шаг",
+      "severity": "error",
+      "reason": "Official game terms are 'Хохо' (Hohô) and 'Мгновенный шаг' (Flash Step)."
+    },
+    {
+      "pattern": "\\bс[эе]йрейте\\w*",
+      "canonical": "Сэйрэйтэй",
+      "severity": "error",
+      "reason": "Official release spelling is 'Сэйрэйтэй'."
+    },
+    {
+      "pattern": "\\bхуэко\\s+мундо\\b",
+      "canonical": "Уэко Мундо",
+      "severity": "error",
+      "reason": "Official release spelling is 'Уэко Мундо'."
+    },
+    {
+      "pattern": "\\bхьюэко\\s+мундо\\b",
+      "canonical": "Уэко Мундо",
+      "severity": "error",
+      "reason": "Official release spelling is 'Уэко Мундо'."
+    },
+    {
+      "pattern": "\\bкенпачи\\b",
+      "canonical": "Кэнпати",
+      "severity": "error",
+      "reason": "Official release spelling is 'Кэнпати Дзараки'."
+    },
+    {
+      "pattern": "\\bзараки\\b",
+      "canonical": "Дзараки",
+      "severity": "error",
+      "reason": "Official release spelling is 'Кэнпати Дзараки'."
+    },
+    {
+      "pattern": "\\bтоширо\\b",
+      "canonical": "Тосиро",
+      "severity": "error",
+      "reason": "Official release spelling is 'Тосиро Хицугая'."
+    },
+    {
+      "pattern": "\\bшунсу[йяею]\\b",
+      "canonical": "Сюнсуй",
+      "severity": "error",
+      "reason": "Official release spelling is 'Сюнсуй Кёраку'."
+    },
+    {
+      "pattern": "\\bкиске\\b",
+      "canonical": "Кискэ",
+      "severity": "error",
+      "reason": "Official release spelling is 'Кискэ Урахара'."
+    },
+    {
+      "pattern": "\\bйоруич\\w*|\\bёруич\\w*",
+      "canonical": "Ёруити",
+      "severity": "error",
+      "reason": "Official release spelling is 'Ёруити Сихоин'."
+    },
+    {
+      "pattern": "\\bюмичик\\w*",
+      "canonical": "Юмитика",
+      "severity": "error",
+      "reason": "Official release spelling is 'Юмитика Аясэгава'."
+    },
+    {
+      "pattern": "\\bичиб[еэ]й?\\b",
+      "canonical": "Итибэ",
+      "severity": "error",
+      "reason": "Official release spelling is 'Итибэ Хёсубэ'."
+    },
+    {
+      "pattern": "\\bгетсуг\\w*",
+      "canonical": "Гецугатэнсё",
+      "severity": "error",
+      "reason": "Official release spelling is 'Гецугатэнсё'."
+    },
+    {
+      "pattern": "\\bгецугат[еэ]ншо\\w*",
+      "canonical": "Гецугатэнсё",
+      "severity": "error",
+      "reason": "Official release spelling is 'Гецугатэнсё'."
+    },
+    {
+      "pattern": "\\bзанг[еэ]цу\\b",
+      "canonical": "Дзангэцу",
+      "severity": "error",
+      "reason": "Official release spelling is 'Дзангэцу'."
+    },
+    {
+      "pattern": "\\bайзен\\w*",
+      "canonical": "Айдзэн",
+      "severity": "error",
+      "reason": "Official release spelling is 'Соскэ Айдзэн'."
+    },
+    {
+      "pattern": "\\bсосук[еэ]\\b|\\bсоске\\b",
+      "canonical": "Соскэ",
+      "severity": "error",
+      "reason": "Official release spelling is 'Соскэ Айдзэн'."
+    },
+    {
+      "pattern": "\\bулькиор[ауеыо]\\b|\\bулькиорой\\b",
+      "canonical": "Улькиорра",
+      "severity": "error",
+      "reason": "Official release spelling has double 'р': 'Улькиорра Сифер'."
+    },
+    {
+      "pattern": "\\bишид[ауеыой]\\b",
+      "canonical": "Исида",
+      "severity": "error",
+      "reason": "Official release spelling is 'Урю/Рюкэн Исида'."
+    },
+    {
+      "pattern": "\\bрюкен\\w*",
+      "canonical": "Рюкэн",
+      "severity": "error",
+      "reason": "Official release spelling is 'Рюкэн Исида'."
+    },
+    {
+      "pattern": "\\bисане\\b|\\bкотецу\\b",
+      "canonical": "Исанэ Котэцу",
+      "severity": "error",
+      "reason": "Official release spelling is 'Исанэ Котэцу'."
+    },
+    {
+      "pattern": "\\bя[х]?вач\\w*|\\bюха\\s+бах\\w*",
+      "canonical": "Яхве",
+      "severity": "error",
+      "reason": "Official release spelling is 'Яхве'."
+    },
+    {
+      "pattern": "\\bрецу\\b",
+      "canonical": "Рэцу",
+      "severity": "error",
+      "reason": "Official release spelling is 'Рэцу Унохана'."
+    },
+    {
+      "pattern": "\\bрендж\\w*|\\bрендз\\w*",
+      "canonical": "Рэндзи",
+      "severity": "error",
+      "reason": "Official release spelling is 'Рэндзи Абараи'."
+    },
+    {
+      "pattern": "\\bхиртбокс\\w*|\\bхартбокс\\w*|\\bхертбокс\\w*",
+      "canonical": "хёртбоксы",
+      "severity": "error",
+      "reason": "Approved FGC term with normative 'ё' is 'хёртбокс(ы)'."
+    },
+    {
+      "pattern": "\\bдуховн\\w+\\s+давлени\\w+",
+      "canonical": "Духовная энергия",
+      "severity": "error",
+      "reason": "Official game term for Spiritual Pressure is 'Духовная энергия'."
+    },
+    {
+      "pattern": "\\bсигнатурн\\w+\\s+при[её]м\\w*",
+      "canonical": "Коронный приём",
+      "severity": "error",
+      "reason": "Official game term for Signature Move is 'Коронный приём'."
+    },
+    {
+      "pattern": "\\bшкал\\w+\\s+разворот\\w+|\\bразворотн\\w+\\s+действ\\w+",
+      "canonical": "Обратная шкала / Обратное действие",
+      "severity": "error",
+      "reason": "Official game terms for Reverse Gauge / Reverse Action are 'Обратная шкала' / 'Обратное действие'."
+    },
+    {
+      "pattern": "\\bповторн\\w+\\s+пробуждени\\w+",
+      "canonical": "Второе пробуждение",
+      "severity": "error",
+      "reason": "Official game term for Reawakening is 'Второе пробуждение'."
+    },
+    {
+      "pattern": "\\bбоев\\w+\\s+ярост\\w+",
+      "canonical": "Боевой дух",
+      "severity": "error",
+      "reason": "Official game term for Fighting Spirit is 'Боевой дух'."
+    }
+  ],
+  "normative_yo": {
+    "required": true,
+    "policy": "Full normative Russian ё/Ё MUST be used everywhere in our translations.",
+    "common_examples": {
+      "прием": "приём",
+      "пробужденный": "пробуждённый",
+      "еще": "ещё",
+      "перекресток": "перекрёсток",
+      "тяжелый": "тяжёлый",
+      "черный": "чёрный",
+      "темный": "тёмный",
+      "идет": "идёт",
+      "дает": "даёт",
+      "берет": "берёт",
+      "убьет": "убьёт",
+      "умрет": "умрёт",
+      "произойдет": "произойдёт",
+      "вернется": "вернётся",
+      "вперед": "вперёд",
+      "твое": "твоё",
+      "мое": "моё",
+      "свое": "своё",
+      "все (в значении everything)": "всё"
+    }
+  },
+  "vanilla_official_encyclopedia": {
+    "EXTRAS_GLOSSARY_YOUGO_1": {
+      "en_US": "World of the Living",
+      "ru_RU": "Мир живых"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_10": {
+      "en_US": "Konso",
+      "ru_RU": "Консо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_100": {
+      "en_US": "The Visored",
+      "ru_RU": "Вайзарды"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_101": {
+      "en_US": "Gintô",
+      "ru_RU": "Серебряная капсула"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_102": {
+      "en_US": "Instant Regeneration",
+      "ru_RU": "Мгновенная регенерация"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_103": {
+      "en_US": "Quincy Cross",
+      "ru_RU": "Крест Квинси"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_104": {
+      "en_US": "Arrancar",
+      "ru_RU": "Арранкар"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_105": {
+      "en_US": "Santenkesshun",
+      "ru_RU": "Сантэнкэссюн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_106": {
+      "en_US": "Sotenkishun",
+      "ru_RU": "Сотэнкисюн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_107": {
+      "en_US": "Adjuchas",
+      "ru_RU": "Адьюкас"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_108": {
+      "en_US": "Vasto Lordes",
+      "ru_RU": "Васто Лорде"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_109": {
+      "en_US": "Hueco Mundo",
+      "ru_RU": "Уэко Мундо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_11": {
+      "en_US": "Hollow",
+      "ru_RU": "Пустой"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_110": {
+      "en_US": "Las Noches",
+      "ru_RU": "Лас Ночес"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_111": {
+      "en_US": "Pesquisa",
+      "ru_RU": "Пескиса"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_112": {
+      "en_US": "Chappy",
+      "ru_RU": "Чаппи"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_113": {
+      "en_US": "Sodenoshirayuki",
+      "ru_RU": "Содэ но Сираюки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_114": {
+      "en_US": "Hierro",
+      "ru_RU": "Иерро"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_115": {
+      "en_US": "Akon",
+      "ru_RU": "Акон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_116": {
+      "en_US": "Ryumon Hozukimaru",
+      "ru_RU": "Рюмон Ходзукимару"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_117": {
+      "en_US": "Espada",
+      "ru_RU": "Эспада"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_118": {
+      "en_US": "Gentei Kaijo",
+      "ru_RU": "Снять ограничение"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_119": {
+      "en_US": "Fracciónes",
+      "ru_RU": "Фрасьон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_12": {
+      "en_US": "Yuzu Kurosaki",
+      "ru_RU": "Юдзу Куросаки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_120": {
+      "en_US": "Hollowfication",
+      "ru_RU": "Пустофикация"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_121": {
+      "en_US": "Ôken",
+      "ru_RU": "Окэн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_122": {
+      "en_US": "Soul King",
+      "ru_RU": "Король Душ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_123": {
+      "en_US": "Enriched Spirit Zone",
+      "ru_RU": "Область с высокой концентрацией духовных частиц"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_124": {
+      "en_US": "Shunshunrikka",
+      "ru_RU": "Сюнсюн Рикка"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_125": {
+      "en_US": "Quincy Letz Stile",
+      "ru_RU": "Лецт Штиль квинси"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_126": {
+      "en_US": "Seireitei Bulletin",
+      "ru_RU": "«Вестник Сэйрэйтэя»"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_127": {
+      "en_US": "Kido Expert",
+      "ru_RU": "Мастер кидо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_128": {
+      "en_US": "Dangai",
+      "ru_RU": "Дангай"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_129": {
+      "en_US": "Cero",
+      "ru_RU": "Серо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_13": {
+      "en_US": "Karin Kurosaki",
+      "ru_RU": "Карин Куросаки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_130": {
+      "en_US": "Garganta",
+      "ru_RU": "Гарганта"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_131": {
+      "en_US": "Sonído",
+      "ru_RU": "Сонидо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_132": {
+      "en_US": "Exequias",
+      "ru_RU": "Экзекиас"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_133": {
+      "en_US": "Resurrección",
+      "ru_RU": "Ресуррексион"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_134": {
+      "en_US": "Seeleschneider",
+      "ru_RU": "Зелешнайдер"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_135": {
+      "en_US": "Canopy",
+      "ru_RU": "Купол"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_136": {
+      "en_US": "Double Incantation",
+      "ru_RU": "Двойное заклинание"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_137": {
+      "en_US": "Soul Reaper Academy",
+      "ru_RU": "Центральная духовная академия"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_138": {
+      "en_US": "Caja de Negación",
+      "ru_RU": "Каха Негасьон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_139": {
+      "en_US": "Tenkaiketchu",
+      "ru_RU": "Тэнкай Кетчу"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_14": {
+      "en_US": "Kon",
+      "ru_RU": "Кон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_140": {
+      "en_US": "Murcielago",
+      "ru_RU": "Мурсьелаго"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_141": {
+      "en_US": "Resurrección Segunda Etapa",
+      "ru_RU": "Ресуррексион Сегунда Этапа"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_142": {
+      "en_US": "Kirio Hikifune",
+      "ru_RU": "Кирио Хикифуне"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_143": {
+      "en_US": "Tessai Tsukabishi",
+      "ru_RU": "Тэссай Цукабиси"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_144": {
+      "en_US": "Tensokaiki",
+      "ru_RU": "Тэнсокайки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_145": {
+      "en_US": "The Ten Deaths",
+      "ru_RU": "Десять смертей"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_146": {
+      "en_US": "Resurrección",
+      "ru_RU": "Ресуррексион"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_147": {
+      "en_US": "Quimera Parca",
+      "ru_RU": "Химера Парка"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_148": {
+      "en_US": "Ice Flowers",
+      "ru_RU": "Ледяные цветы"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_149": {
+      "en_US": "Captain's Robe",
+      "ru_RU": "Накидка капитана"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_15": {
+      "en_US": "Konpaku",
+      "ru_RU": "Душа"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_150": {
+      "en_US": "The Cleaner",
+      "ru_RU": "Чистильщик"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_151": {
+      "en_US": "Restrictive Current",
+      "ru_RU": "Сдерживающий поток"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_152": {
+      "en_US": "Muken",
+      "ru_RU": "Мукэн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_153": {
+      "en_US": "Hanging Dog",
+      "ru_RU": "Инудзури"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_154": {
+      "en_US": "Sora Inoue",
+      "ru_RU": "Сора Иноуэ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_155": {
+      "en_US": "Konpaku Disappearances",
+      "ru_RU": "Исчезновения душ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_156": {
+      "en_US": "Soul Pager",
+      "ru_RU": "Приемник синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_157": {
+      "en_US": "Kakyô",
+      "ru_RU": "Какё"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_158": {
+      "en_US": "Inner Battle",
+      "ru_RU": "Внутренний бой"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_159": {
+      "en_US": "Artificial Soul Reaper",
+      "ru_RU": "Искусственный синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_16": {
+      "en_US": "Mod Soul",
+      "ru_RU": "Модифицированная душа"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_160": {
+      "en_US": "Maggot's Nest",
+      "ru_RU": "Гнездо личинок"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_161": {
+      "en_US": "Project Nemuri",
+      "ru_RU": "Проект Нэму"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_162": {
+      "en_US": "Gin Tonbo",
+      "ru_RU": "Гин Тонбо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_163": {
+      "en_US": "Women's Soul Reaper Association",
+      "ru_RU": "Ассоциация женщин-синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_17": {
+      "en_US": "Yuichi Shibata",
+      "ru_RU": "Юити Сибата"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_18": {
+      "en_US": "National TV Debut",
+      "ru_RU": "Дебют на ТВ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_19": {
+      "en_US": "Tatsuki Arisawa",
+      "ru_RU": "Тацуки Арасава"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_2": {
+      "en_US": "Soul Reaper",
+      "ru_RU": "Синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_20": {
+      "en_US": "Masaki Kurosaki",
+      "ru_RU": "Масаки Куросаки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_21": {
+      "en_US": "Soul Pager",
+      "ru_RU": "Приемник синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_22": {
+      "en_US": "Quincy",
+      "ru_RU": "Квинси"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_23": {
+      "en_US": "Spirit Ribbon",
+      "ru_RU": "Духовные нити"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_24": {
+      "en_US": "Far Bank of Rubicon",
+      "ru_RU": "Дальний берег Рубикона"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_25": {
+      "en_US": "Abuelo",
+      "ru_RU": "Абуэло"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_26": {
+      "en_US": "Gigai",
+      "ru_RU": "Гигай"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_27": {
+      "en_US": "Menos Grande",
+      "ru_RU": "Менос Гранде"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_28": {
+      "en_US": "Spiritual Power",
+      "ru_RU": "Духовная сила"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_29": {
+      "en_US": "Spirit Weapon",
+      "ru_RU": "Духовное оружие"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_3": {
+      "en_US": "Shihakusho",
+      "ru_RU": "Сихакусё"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_30": {
+      "en_US": "Kojaku",
+      "ru_RU": "Кодзяку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_31": {
+      "en_US": "Hell Butterfly",
+      "ru_RU": "Адская бабочка"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_32": {
+      "en_US": "Visual Department",
+      "ru_RU": "Служба видеоинформации"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_33": {
+      "en_US": "Soul Chain",
+      "ru_RU": "Цепь души"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_34": {
+      "en_US": "Hakusui Soul Sleep",
+      "ru_RU": "Хакусуй, Сон души"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_35": {
+      "en_US": "Seireitei",
+      "ru_RU": "Сэйрэйтэй"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_36": {
+      "en_US": "Rukon District",
+      "ru_RU": "Квартал Рукон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_37": {
+      "en_US": "Kukaku Shiba",
+      "ru_RU": "Кукаку Сиба"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_38": {
+      "en_US": "Flower-Crane Cannon",
+      "ru_RU": "Пушка Какаку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_39": {
+      "en_US": "Thirteen Court Guard Squads",
+      "ru_RU": "Отряды Готэй 13"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_4": {
+      "en_US": "Soul Society",
+      "ru_RU": "Сообщество Душ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_40": {
+      "en_US": "Ryoka",
+      "ru_RU": "Рёка"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_41": {
+      "en_US": "Seireimon",
+      "ru_RU": "Сэйрэймон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_42": {
+      "en_US": "Spiritual Pressure",
+      "ru_RU": "Духовная энергия"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_43": {
+      "en_US": "Senzaikyu",
+      "ru_RU": "Башня раскаяния"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_44": {
+      "en_US": "Sokyoku",
+      "ru_RU": "Сокёку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_45": {
+      "en_US": "Execution",
+      "ru_RU": "Казнь"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_46": {
+      "en_US": "Captains' Meeting",
+      "ru_RU": "Собрание капитанов"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_47": {
+      "en_US": "Squad 4 Treatment Room",
+      "ru_RU": "Лазарет 4-го отряда"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_48": {
+      "en_US": "Capital Offender",
+      "ru_RU": "Кёкусю"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_49": {
+      "en_US": "Seats",
+      "ru_RU": "Места"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_5": {
+      "en_US": "Zanpakuto",
+      "ru_RU": "Дзанпакто"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_50": {
+      "en_US": "Reishi",
+      "ru_RU": "Духовные частицы"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_51": {
+      "en_US": "Tsubaki",
+      "ru_RU": "Цубаки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_52": {
+      "en_US": "Kotenzanshun",
+      "ru_RU": "Котэндзансюн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_53": {
+      "en_US": "Wartime Exemption",
+      "ru_RU": "Чрезвычайные исключения"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_54": {
+      "en_US": "Central 46",
+      "ru_RU": "Совет Сорока шести"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_55": {
+      "en_US": "Zangetsu",
+      "ru_RU": "Дзангэцу"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_56": {
+      "en_US": "Asauchi",
+      "ru_RU": "Асаути"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_57": {
+      "en_US": "Spirit Energy",
+      "ru_RU": "Духовная сила"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_58": {
+      "en_US": "Stealth Force",
+      "ru_RU": "Пятый отряд службы разведки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_59": {
+      "en_US": "Sekkiseki",
+      "ru_RU": "Сэкки-сэки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_6": {
+      "en_US": "Kido",
+      "ru_RU": "Кидо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_60": {
+      "en_US": "Flash Step",
+      "ru_RU": "Мгновенный шаг"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_61": {
+      "en_US": "Stealth Force",
+      "ru_RU": "Служба разведки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_62": {
+      "en_US": "Punishment Force",
+      "ru_RU": "Карательный отряд"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_63": {
+      "en_US": "Gaten",
+      "ru_RU": "Гатэн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_64": {
+      "en_US": "Chase the Devil",
+      "ru_RU": "Догонялки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_65": {
+      "en_US": "Company Badge",
+      "ru_RU": "Эмблема отряда"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_66": {
+      "en_US": "Department of Research and Development",
+      "ru_RU": "Научно-исследовательский институт"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_67": {
+      "en_US": "Hirenkyaku",
+      "ru_RU": "Хирэн Кяку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_68": {
+      "en_US": "Soken Ishida",
+      "ru_RU": "Сокэн Исида"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_69": {
+      "en_US": "Reishi Glove",
+      "ru_RU": "Духовная перчатка"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_7": {
+      "en_US": "Hado",
+      "ru_RU": "Хадо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_70": {
+      "en_US": "Bankai",
+      "ru_RU": "Банкай"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_71": {
+      "en_US": "Ransotengai",
+      "ru_RU": "Рансо Тэнгаи"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_72": {
+      "en_US": "Shikai",
+      "ru_RU": "Сикай"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_73": {
+      "en_US": "Tenshintai",
+      "ru_RU": "Тэнсинтай"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_74": {
+      "en_US": "Hakufuku",
+      "ru_RU": "Хакуфуку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_75": {
+      "en_US": "Miyako Shiba",
+      "ru_RU": "Мияко Сиба"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_76": {
+      "en_US": "Hisana Kuchiki",
+      "ru_RU": "Хисана Кучики"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_77": {
+      "en_US": "Benihiko",
+      "ru_RU": "Бэнихико"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_78": {
+      "en_US": "Suzumushi Tsuishiki, Enma Korogi",
+      "ru_RU": "Судзумуси Цуйсики, Эмма Короги"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_79": {
+      "en_US": "Kokujo Tengen Myo-oh",
+      "ru_RU": "Кокудзё Тенгенмёо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_8": {
+      "en_US": "Bakudo",
+      "ru_RU": "Бакудо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_80": {
+      "en_US": "Hihio Zabimaru",
+      "ru_RU": "Хихио Дзабимару"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_81": {
+      "en_US": "Eishohaki",
+      "ru_RU": "Эйсёхаки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_82": {
+      "en_US": "Senbonzakura Kageyoshi",
+      "ru_RU": "Сэнбондзакура Кагэёси"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_83": {
+      "en_US": "Kiko Oh",
+      "ru_RU": "Кико О"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_84": {
+      "en_US": "Getsugatensho",
+      "ru_RU": "Гецугатэнсё"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_85": {
+      "en_US": "Tensa Zangetsu",
+      "ru_RU": "Тэнса Дзангэцу"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_86": {
+      "en_US": "Kyôka Suigetsu",
+      "ru_RU": "Кёка Суйгэцу"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_87": {
+      "en_US": "Tentoken",
+      "ru_RU": "Тэнтокэн"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_88": {
+      "en_US": "Tenshi Heisô",
+      "ru_RU": "Тэнси Хэйсо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_89": {
+      "en_US": "Hakuda",
+      "ru_RU": "Хакуда"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_9": {
+      "en_US": "Kaido",
+      "ru_RU": "Кайдо"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_90": {
+      "en_US": "Zan Ken So Ki",
+      "ru_RU": "Дза Кэн Со Ки"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_91": {
+      "en_US": "Seirei Wall",
+      "ru_RU": "Стена Сэйрэйтэй"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_92": {
+      "en_US": "Hôgyoku",
+      "ru_RU": "Хогьёку"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_93": {
+      "en_US": "Daireisho Archive",
+      "ru_RU": "Великая библиотека душ"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_94": {
+      "en_US": "Gillian",
+      "ru_RU": "Гиллиан"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_95": {
+      "en_US": "Negación",
+      "ru_RU": "Негасьон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_96": {
+      "en_US": "Senkaimon",
+      "ru_RU": "Сэнкаймон"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_97": {
+      "en_US": "Reishihenkanki",
+      "ru_RU": "Преобразователь духовных частиц"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_98": {
+      "en_US": "Substitute Soul Reaper Combat Pass",
+      "ru_RU": "Жетон исполняющего обязанности синигами"
+    },
+    "EXTRAS_GLOSSARY_YOUGO_99": {
+      "en_US": "Gikongan",
+      "ru_RU": "Гиконган"
+    }
+  },
+  "vanilla_charanames_raw": {
+    "COMMON_CHARANAME_AARONIERO_ARRURUERIE": {
+      "en_US": "Aaroniero",
+      "ru_RU": "Аарониро"
+    },
+    "COMMON_CHARANAME_ABIRAMA_REDDER": {
+      "en_US": "Abirama (Resurrección)",
+      "ru_RU": "Абирама (ресуррексион)"
+    },
+    "COMMON_CHARANAME_AIZEN": {
+      "en_US": "Sosuke Aizen",
+      "ru_RU": "Соскэ Айдзэн"
+    },
+    "COMMON_CHARANAME_ARRANCAR": {
+      "en_US": "Arrancar",
+      "ru_RU": "Арранкар"
+    },
+    "COMMON_CHARANAME_AYON": {
+      "en_US": "Ayon",
+      "ru_RU": "Айон"
+    },
+    "COMMON_CHARANAME_BARAGGAN_LOUISENBAIRN": {
+      "en_US": "Barragan (Resurrección)",
+      "ru_RU": "Барагган (ресуррексион)"
+    },
+    "COMMON_CHARANAME_BLADERIPPER": {
+      "en_US": "Blade Ripper",
+      "ru_RU": "Терзатель клинков"
+    },
+    "COMMON_CHARANAME_BYAKUYA": {
+      "en_US": "Byakuya Kuchiki",
+      "ru_RU": "Бякуя Кучики"
+    },
+    "COMMON_CHARANAME_CIRUCCI_SANDERWICCI": {
+      "en_US": "Cirucci (Resurrección)",
+      "ru_RU": "Чируччи (ресуррексион)"
+    },
+    "COMMON_CHARANAME_DIROY_RINKER": {
+      "en_US": "D Roy",
+      "ru_RU": "Ди Рой"
+    },
+    "COMMON_CHARANAME_DORDONI_ALESSANDRO_DEL_SOCACCIO": {
+      "en_US": "Dordoni (Resurrección)",
+      "ru_RU": "Дордони (ресуррексион)"
+    },
+    "COMMON_CHARANAME_EDRAD_LIONES": {
+      "en_US": "Edrad (Resurrección)",
+      "ru_RU": "Эдрад (ресуррексион)"
+    },
+    "COMMON_CHARANAME_FISHBONE_D": {
+      "en_US": "Fishbone D",
+      "ru_RU": "Фишбон"
+    },
+    "COMMON_CHARANAME_GANTEN_BAINNE": {
+      "en_US": "Gantenbainne (Resurrección)",
+      "ru_RU": "Гантенбейн (ресуррексион)"
+    },
+    "COMMON_CHARANAME_GIN": {
+      "en_US": "Gin Ichimaru",
+      "ru_RU": "Гин Итимару"
+    },
+    "COMMON_CHARANAME_GRAND_FISHER": {
+      "en_US": "Grand Fisher",
+      "ru_RU": "Гранд Фишер"
+    },
+    "COMMON_CHARANAME_GRIMMJOW": {
+      "en_US": "Grimmjow",
+      "ru_RU": "Гриммджоу"
+    },
+    "COMMON_CHARANAME_GRIM_REAPER_A": {
+      "en_US": "Soul Reaper",
+      "ru_RU": "Синигами"
+    },
+    "COMMON_CHARANAME_GRIM_REAPER_B": {
+      "en_US": "Soul Reaper",
+      "ru_RU": "Синигами"
+    },
+    "COMMON_CHARANAME_HARRIBEL": {
+      "en_US": "Halibel",
+      "ru_RU": "Харрибэл"
+    },
+    "COMMON_CHARANAME_HEXIPODAS": {
+      "en_US": "Hexipodas",
+      "ru_RU": "Гексаподас"
+    },
+    "COMMON_CHARANAME_HISAGI": {
+      "en_US": "Shuhei Hisagi",
+      "ru_RU": "Сюхэй Хисаги"
+    },
+    "COMMON_CHARANAME_HITSUGAYA": {
+      "en_US": "Toshiro Hitsugaya",
+      "ru_RU": "Тосиро Хицугая"
+    },
+    "COMMON_CHARANAME_HIYORI_SARUGAKI": {
+      "en_US": "Hiyori Sarugaki",
+      "ru_RU": "Хиёри Саругаки"
+    },
+    "COMMON_CHARANAME_HUOUSUBE": {
+      "en_US": "Ichibe Hyosube",
+      "ru_RU": "Итибэ Хёсубэ"
+    },
+    "COMMON_CHARANAME_ICHIGO_1": {
+      "en_US": "Ichigo Kurosaki",
+      "ru_RU": "Ичиго Куросаки"
+    },
+    "COMMON_CHARANAME_ICHIGO_2": {
+      "en_US": "Ichigo Kurosaki (Bankai)",
+      "ru_RU": "Ичиго Куросаки (банкай)"
+    },
+    "COMMON_CHARANAME_ICHIGO_3": {
+      "en_US": "Ichigo Kurosaki (Final Getsugatensho)",
+      "ru_RU": "Ичиго Куросаки (последний Гецугатэнсё)"
+    },
+    "COMMON_CHARANAME_ICHIGO_4": {
+      "en_US": "Ichigo Kurosaki (Thousand-Year Blood War)",
+      "ru_RU": "Ичиго Куросаки (арка Тысячелетней кровавой войны)"
+    },
+    "COMMON_CHARANAME_ICHIGO_KUROSAKI": {
+      "en_US": "White Ichigo",
+      "ru_RU": "Белый Ичиго"
+    },
+    "COMMON_CHARANAME_ICHIGO_KUROSAKI_BANKAI": {
+      "en_US": "White Ichigo (Bankai)",
+      "ru_RU": "Белый Ичиго (банкай)"
+    },
+    "COMMON_CHARANAME_IDURU": {
+      "en_US": "Izuru Kira",
+      "ru_RU": "Идзуру Кира"
+    },
+    "COMMON_CHARANAME_IKKAKU": {
+      "en_US": "Ikkaku Madarame",
+      "ru_RU": "Иккаку Мадарамэ"
+    },
+    "COMMON_CHARANAME_JIDANBO": {
+      "en_US": "Jidanbo",
+      "ru_RU": "Дзиданбо"
+    },
+    "COMMON_CHARANAME_KAIEN": {
+      "en_US": "Kaien Shiba",
+      "ru_RU": "Кайэн Сиба"
+    },
+    "COMMON_CHARANAME_KANAME_TOSEN": {
+      "en_US": "Kaname Tosen (Resurrección)",
+      "ru_RU": "Канамэ Тосэн (ресуррексион)"
+    },
+    "COMMON_CHARANAME_KOMAMURA": {
+      "en_US": "Sajin Komamura",
+      "ru_RU": "Сэйдзин Комамура"
+    },
+    "COMMON_CHARANAME_KYORAKU": {
+      "en_US": "Shunsui Kyoraku",
+      "ru_RU": "Сюнсуй Кёраку"
+    },
+    "COMMON_CHARANAME_LILYNETTE_GINGERBUCK": {
+      "en_US": "Lilinette",
+      "ru_RU": "Лилинетт"
+    },
+    "COMMON_CHARANAME_LUPPI_ANTENOR": {
+      "en_US": "Luppi (Resurrección)",
+      "ru_RU": "Луппи (ресуррексион)"
+    },
+    "COMMON_CHARANAME_MAYURI": {
+      "en_US": "Mayuri Kurotsuchi",
+      "ru_RU": "Маюри Куроцути"
+    },
+    "COMMON_CHARANAME_MENOS_GRANDE": {
+      "en_US": "Menos Grande",
+      "ru_RU": "Менос Гранде"
+    },
+    "COMMON_CHARANAME_MOMO_HINAMORI": {
+      "en_US": "Momo Hinamori",
+      "ru_RU": "Момо Хинамори"
+    },
+    "COMMON_CHARANAME_NELLIEL": {
+      "en_US": "Nelliel",
+      "ru_RU": "Неллиель"
+    },
+    "COMMON_CHARANAME_NEMU": {
+      "en_US": "Nemu Kurotsuchi",
+      "ru_RU": "Нэму Куроцути"
+    },
+    "COMMON_CHARANAME_NNOITRA": {
+      "en_US": "Nnoitora",
+      "ru_RU": "Ннойтора"
+    },
+    "COMMON_CHARANAME_RANGIKU": {
+      "en_US": "Rangiku Matsumoto",
+      "ru_RU": "Рангику Мацумото"
+    },
+    "COMMON_CHARANAME_RENJI": {
+      "en_US": "Renji Abarai",
+      "ru_RU": "Рэндзи Абараи"
+    },
+    "COMMON_CHARANAME_RUDOBON_(SUBORDINATE)": {
+      "en_US": "Rudobon (Subordinate)",
+      "ru_RU": "Рудобон (подчиненный)"
+    },
+    "COMMON_CHARANAME_RUKIA": {
+      "en_US": "Rukia Kuchiki",
+      "ru_RU": "Рукия Кучики"
+    },
+    "COMMON_CHARANAME_RYUKEN_ISHIDA": {
+      "en_US": "Ryuken Ishida",
+      "ru_RU": "Рюкэн Исида"
+    },
+    "COMMON_CHARANAME_SADO": {
+      "en_US": "Yasutora Sado",
+      "ru_RU": "Ясутора Садо"
+    },
+    "COMMON_CHARANAME_SHAWLONG_KOUFANG": {
+      "en_US": "Shawlong (Resurrección)",
+      "ru_RU": "Шаулун (ресуррексион)"
+    },
+    "COMMON_CHARANAME_SHINJI": {
+      "en_US": "Shinji Hirako",
+      "ru_RU": "Синдзи Хирако"
+    },
+    "COMMON_CHARANAME_SHRIEKER": {
+      "en_US": "Shrieker",
+      "ru_RU": "Визгун"
+    },
+    "COMMON_CHARANAME_SOUSUKE_AIZEN": {
+      "en_US": "Sosuke Aizen (Awakened)",
+      "ru_RU": "Соскэ Айдзэн (пробужденный)"
+    },
+    "COMMON_CHARANAME_STARRK": {
+      "en_US": "Stark",
+      "ru_RU": "Старк"
+    },
+    "COMMON_CHARANAME_SUIFENG": {
+      "en_US": "Soi Fon",
+      "ru_RU": "Сой Фон"
+    },
+    "COMMON_CHARANAME_SZAYELAPORRO": {
+      "en_US": "Szayelaporro",
+      "ru_RU": "Заэляпорро"
+    },
+    "COMMON_CHARANAME_TOSEN": {
+      "en_US": "Kaname Tosen",
+      "ru_RU": "Канамэ Тосэн"
+    },
+    "COMMON_CHARANAME_ULQUIORRA": {
+      "en_US": "Ulquiorra",
+      "ru_RU": "Улькиорра"
+    },
+    "COMMON_CHARANAME_UNOHANA": {
+      "en_US": "Retsu Unohana",
+      "ru_RU": "Рэцу Унохана"
+    },
+    "COMMON_CHARANAME_URAHARA": {
+      "en_US": "Kisuke Urahara",
+      "ru_RU": "Кискэ Урахара"
+    },
+    "COMMON_CHARANAME_URYU": {
+      "en_US": "Uryu Ishida",
+      "ru_RU": "Урю Исида"
+    },
+    "COMMON_CHARANAME_YAMAMOTO": {
+      "en_US": "Shigekuni Genryusai Yamamoto",
+      "ru_RU": "Сигэкуни Гэнрюсай Ямамото"
+    },
+    "COMMON_CHARANAME_YAMMY": {
+      "en_US": "Yammy",
+      "ru_RU": "Ямми"
+    },
+    "COMMON_CHARANAME_YHWACH": {
+      "en_US": "Yhwach",
+      "ru_RU": "Яхве"
+    },
+    "COMMON_CHARANAME_YORUICHI": {
+      "en_US": "Yoruichi Shihoin",
+      "ru_RU": "Ёруити Сихоин"
+    },
+    "COMMON_CHARANAME_YUMICHIKA": {
+      "en_US": "Yumichika Ayasegawa",
+      "ru_RU": "Юмитика Аясэгава"
+    },
+    "COMMON_CHARANAME_ZANGETSU": {
+      "en_US": "Zangetsu",
+      "ru_RU": "Дзангэцу"
+    },
+    "COMMON_CHARANAME_ZANGETSU(FUSED)": {
+      "en_US": "Zangetsu (Fusion)",
+      "ru_RU": "Дзангэцу (слияние)"
+    },
+    "COMMON_CHARANAME_ZARAKI": {
+      "en_US": "Kenpachi Zaraki",
+      "ru_RU": "Кэнпати Дзараки"
+    },
+    "COMMON_CHARANAME_ZOMMARI_RUREAUX": {
+      "en_US": "Zommari (Resurrección)",
+      "ru_RU": "Зоммари (ресуррексион)"
+    },
+    "ad000_name": {
+      "en_US": "Kon",
+      "ru_RU": "Кон"
+    },
+    "ad001_name": {
+      "en_US": "Yoruichi",
+      "ru_RU": "Ёруити"
+    },
+    "ad002_name": {
+      "en_US": "Hanataro Yamada",
+      "ru_RU": "Ханатаро Ямада"
+    },
+    "ad003_name": {
+      "en_US": "Zabimaru",
+      "ru_RU": "Дзабимару"
+    },
+    "ad004_name": {
+      "en_US": "Edrad",
+      "ru_RU": "Эдрад"
+    },
+    "ad005_name": {
+      "en_US": "Luppi",
+      "ru_RU": "Луппи"
+    },
+    "ad006_name": {
+      "en_US": "Nel",
+      "ru_RU": "Нелл"
+    },
+    "ad007_name": {
+      "en_US": "Pesche",
+      "ru_RU": "Пеше"
+    },
+    "ad008_name": {
+      "en_US": "Dondochakka",
+      "ru_RU": "Дондочакка"
+    },
+    "ad009_name": {
+      "en_US": "Dordoni",
+      "ru_RU": "Дордони"
+    },
+    "ad010_name": {
+      "en_US": "Cirucci",
+      "ru_RU": "Чируччи"
+    },
+    "ad011_name": {
+      "en_US": "Gantenbainne",
+      "ru_RU": "Гантенбейн"
+    },
+    "ad012_name": {
+      "en_US": "Zommari Rureaux",
+      "ru_RU": "Зоммари Леру"
+    },
+    "ad016_name": {
+      "en_US": "Wonderweiss",
+      "ru_RU": "Вандервайс"
+    },
+    "ad017_name": {
+      "en_US": "Young Zangetsu",
+      "ru_RU": "Молодой Дзангэцу"
+    },
+    "ad021_name": {
+      "en_US": "Soul Reaper A",
+      "ru_RU": "Синигами 1"
+    },
+    "ad022_name": {
+      "en_US": "Soul Reaper B",
+      "ru_RU": "Синигами 2"
+    },
+    "ad023_name": {
+      "en_US": "Soul Reaper C",
+      "ru_RU": "Синигами 3"
+    },
+    "ad024_name": {
+      "en_US": "Isane Kotetsu",
+      "ru_RU": "Исанэ Котэцу"
+    },
+    "ad025_name": {
+      "en_US": "Nanao Ise",
+      "ru_RU": "Нанао Исэ"
+    },
+    "ad026_name": {
+      "en_US": "Ganju Shiba",
+      "ru_RU": "Гандзю Сиба"
+    },
+    "ad027_name": {
+      "en_US": "Masaki (Grand Fisher)",
+      "ru_RU": "Масаки (Гранд Фишер)"
+    },
+    "ad028_name": {
+      "en_US": "Orihime Inoue",
+      "ru_RU": "Орихимэ Иноуэ"
+    },
+    "ad029_name": {
+      "en_US": "Yumichika Ayasegawa",
+      "ru_RU": "Юмитика Аясэгава"
+    },
+    "ad030_name": {
+      "en_US": "Jushiro Ukitake",
+      "ru_RU": "Дзюсиро Укитакэ"
+    },
+    "ad032_name": {
+      "en_US": "Lumina",
+      "ru_RU": "Люмина"
+    },
+    "ad033_name": {
+      "en_US": "Verona",
+      "ru_RU": "Верона"
+    },
+    "ad600_name": {
+      "en_US": "Soul Reaper",
+      "ru_RU": "Синигами"
+    },
+    "ad601_name": {
+      "en_US": "Soken Ishida",
+      "ru_RU": "Сокэн Исида"
+    },
+    "ad602_name": {
+      "en_US": "Masaki Kurosaki",
+      "ru_RU": "Масаки Куросаки"
+    },
+    "ad603_name": {
+      "en_US": "Narration",
+      "ru_RU": "Повествование"
+    },
+    "ad604_name": {
+      "en_US": "Delinquent",
+      "ru_RU": "Преступник"
+    },
+    "ad605_name": {
+      "en_US": "Young Female Ghost",
+      "ru_RU": "Призрак молодой девушки"
+    },
+    "ad606_name": {
+      "en_US": "Elderly Ghost",
+      "ru_RU": "Старый призрак"
+    },
+    "ad607_name": {
+      "en_US": "Yuzu Kurosaki",
+      "ru_RU": "Юдзу Куросаки"
+    },
+    "ad608_name": {
+      "en_US": "Karin Kurosaki",
+      "ru_RU": "Карин Куросаки"
+    },
+    "ad609_name": {
+      "en_US": "Resident",
+      "ru_RU": "Житель"
+    },
+    "ad610_name": {
+      "en_US": "Paramedic",
+      "ru_RU": "Врач"
+    },
+    "ad611_name": {
+      "en_US": "Male Ghost",
+      "ru_RU": "Призрак мужчины"
+    },
+    "ad612_name": {
+      "en_US": "Chappy",
+      "ru_RU": "Чаппи"
+    },
+    "ad613_name": {
+      "en_US": "Soul Reapers",
+      "ru_RU": "Синигами"
+    },
+    "ad614_name": {
+      "en_US": "System",
+      "ru_RU": "Система"
+    },
+    "ad615_name": {
+      "en_US": "Substitute Badge",
+      "ru_RU": "Жетон исполняющего обязанности"
+    },
+    "ad616_name": {
+      "en_US": "Tensa Zangetsu",
+      "ru_RU": "Тэнса Дзангэцу"
+    },
+    "ad617_name": {
+      "en_US": "Metastacia",
+      "ru_RU": "Метастазия"
+    },
+    "ad618_name": {
+      "en_US": "Sora Inoue",
+      "ru_RU": "Сора Иноуэ"
+    },
+    "ad619_name": {
+      "en_US": "Brewer",
+      "ru_RU": "Пивовар"
+    },
+    "ad620_name": {
+      "en_US": "Crowd",
+      "ru_RU": "Толпа"
+    },
+    "ad621_name": {
+      "en_US": "Old Lady",
+      "ru_RU": "Бабушка"
+    },
+    "ad622_name": {
+      "en_US": "Student A",
+      "ru_RU": "Ученик 1"
+    },
+    "ad623_name": {
+      "en_US": "Shopkeeper A",
+      "ru_RU": "Хозяин магазина 1"
+    },
+    "ad624_name": {
+      "en_US": "Shopkeeper B",
+      "ru_RU": "Хозяин магазина 2"
+    },
+    "ad625_name": {
+      "en_US": "Shopkeeper C",
+      "ru_RU": "Хозяин магазина 3"
+    },
+    "ad626_name": {
+      "en_US": "Shopkeeper D",
+      "ru_RU": "Хозяин магазина 4"
+    },
+    "ad627_name": {
+      "en_US": "Suspicious Man",
+      "ru_RU": "Подозрительный человек"
+    },
+    "ad628_name": {
+      "en_US": "Goro",
+      "ru_RU": "Горо"
+    },
+    "ad629_name": {
+      "en_US": "Ghost",
+      "ru_RU": "Призрак"
+    },
+    "ad630_name": {
+      "en_US": "Woman A",
+      "ru_RU": "Девушка 1"
+    },
+    "ad631_name": {
+      "en_US": "Woman B",
+      "ru_RU": "Девушка 2"
+    },
+    "ad632_name": {
+      "en_US": "Staff",
+      "ru_RU": "Персонал"
+    },
+    "ad633_name": {
+      "en_US": "No Voice",
+      "ru_RU": "Без голоса"
+    },
+    "ad634_name": {
+      "en_US": "Alarm",
+      "ru_RU": "Тревога"
+    },
+    "ad635_name": {
+      "en_US": "Man A",
+      "ru_RU": "Мужчина 1"
+    },
+    "ad636_name": {
+      "en_US": "Kukkapuro",
+      "ru_RU": "Куккапуро"
+    },
+    "ad637_name": {
+      "en_US": "Merchant",
+      "ru_RU": "Торговец"
+    },
+    "ad638_name": {
+      "en_US": "Civilian A",
+      "ru_RU": "Горожанин 1"
+    },
+    "ad639_name": {
+      "en_US": "Civilian B",
+      "ru_RU": "Горожанин 2"
+    },
+    "ad640_name": {
+      "en_US": "Young Gin Ichimaru",
+      "ru_RU": "Молодой Гин Итимару"
+    },
+    "ad641_name": {
+      "en_US": "Chatter",
+      "ru_RU": "Болтун"
+    },
+    "ad642_name": {
+      "en_US": "Yasutora Sado (Chad) et al.",
+      "ru_RU": "Ясутора Садо (Чад) и другие"
+    },
+    "ad643_name": {
+      "en_US": "Newbie Members",
+      "ru_RU": "Солдаты-новички"
+    },
+    "ad644_name": {
+      "en_US": "Toshiro Hitsugaya & Rangiku Matsumoto",
+      "ru_RU": "Тосиро Хицугая и Рангику Мацумото"
+    },
+    "ad645_name": {
+      "en_US": "Ichigo Kurosaki & White Ichigo",
+      "ru_RU": "Ичиго Куросаки и Белый Ичиго"
+    },
+    "ad646_name": {
+      "en_US": "Ichigo Kurosaki & Rukia Kuchiki",
+      "ru_RU": "Ичиго Куросаки и Рукия Кучики"
+    },
+    "ad647_name": {
+      "en_US": "Rangiku Matsumoto et al.",
+      "ru_RU": "Рангику Мацумото и другие"
+    },
+    "ad648_name": {
+      "en_US": "Shuhei Hisagi & Renji Abarai",
+      "ru_RU": "Сюхэй Хисаги и Рэндзи Абараи"
+    },
+    "ad649_name": {
+      "en_US": "Nel et al.",
+      "ru_RU": "Нелл и другие"
+    },
+    "ad650_name": {
+      "en_US": "Uryu Ishida & Renji Abarai",
+      "ru_RU": "Урю Исида и Рэндзи Абараи"
+    },
+    "ad651_name": {
+      "en_US": "Ichigo Kurosaki et al.",
+      "ru_RU": "Ичиго Куросаки и другие"
+    },
+    "ad652_name": {
+      "en_US": "Apache et al.",
+      "ru_RU": "Апаччи и другие"
+    },
+    "ad653_name": {
+      "en_US": "Apache & Mila Rose",
+      "ru_RU": "Апаччи и Мила Роза"
+    },
+    "ad654_name": {
+      "en_US": "Ikkaku Madarame et al.",
+      "ru_RU": "Иккаку Мадарамэ и другие"
+    },
+    "ad655_name": {
+      "en_US": "Ichigo Kurosaki & Renji Abarai",
+      "ru_RU": "Ичиго Куросаки и Рэндзи Абараи"
+    },
+    "ad656_name": {
+      "en_US": "Sajin Komamura & Kaname Tosen",
+      "ru_RU": "Сэйдзин Комамура и Канамэ Тосэн"
+    },
+    "ad657_name": {
+      "en_US": "Orihime and others",
+      "ru_RU": "Орихимэ и другие"
+    },
+    "ad658_name": {
+      "en_US": "Synopsis",
+      "ru_RU": "Краткий обзор"
+    },
+    "pl000_name": {
+      "en_US": "Ichigo Kurosaki",
+      "ru_RU": "Ичиго Куросаки"
+    },
+    "pl001_name": {
+      "en_US": "Ichigo Kurosaki (Hollowfied)",
+      "ru_RU": "Ичиго Куросаки (пустофицированный)"
+    },
+    "pl002_name": {
+      "en_US": "Ichigo Kurosaki (Awakening)",
+      "ru_RU": "Ичиго Куросаки (пробудившийся)"
+    },
+    "pl003_name": {
+      "en_US": "Uryu Ishida",
+      "ru_RU": "Урю Исида"
+    },
+    "pl004_name": {
+      "en_US": "Yasutora Sado",
+      "ru_RU": "Ясутора Садо"
+    },
+    "pl006_name": {
+      "en_US": "Kisuke Urahara",
+      "ru_RU": "Кискэ Урахара"
+    },
+    "pl007_name": {
+      "en_US": "Yoruichi Shihoin",
+      "ru_RU": "Ёруити Сихоин"
+    },
+    "pl008_name": {
+      "en_US": "Renji Abarai",
+      "ru_RU": "Рэндзи Абараи"
+    },
+    "pl010_name": {
+      "en_US": "Rukia Kuchiki",
+      "ru_RU": "Рукия Кучики"
+    },
+    "pl011_name": {
+      "en_US": "Shuhei Hisagi",
+      "ru_RU": "Сюхэй Хисаги"
+    },
+    "pl012_name": {
+      "en_US": "Rangiku Matsumoto",
+      "ru_RU": "Рангику Мацумото"
+    },
+    "pl013_name": {
+      "en_US": "Izuru Kira",
+      "ru_RU": "Идзуру Кира"
+    },
+    "pl014_name": {
+      "en_US": "Ikkaku Madarame",
+      "ru_RU": "Иккаку Мадарамэ"
+    },
+    "pl016_name": {
+      "en_US": "Shigekuni Genryusai Yamamoto",
+      "ru_RU": "Сигэкуни Гэнрюсай Ямамото"
+    },
+    "pl017_name": {
+      "en_US": "Soi Fon",
+      "ru_RU": "Сой Фон"
+    },
+    "pl018_name": {
+      "en_US": "Gin Ichimaru",
+      "ru_RU": "Гин Итимару"
+    },
+    "pl019_name": {
+      "en_US": "Retsu Unohana",
+      "ru_RU": "Рэцу Унохана"
+    },
+    "pl020_name": {
+      "en_US": "Sosuke Aizen",
+      "ru_RU": "Соскэ Айдзэн"
+    },
+    "pl021_name": {
+      "en_US": "Sosuke Aizen (Awakened)",
+      "ru_RU": "Соскэ Айдзэн (пробужденный)"
+    },
+    "pl022_name": {
+      "en_US": "Byakuya Kuchiki",
+      "ru_RU": "Бякуя Кучики"
+    },
+    "pl023_name": {
+      "en_US": "Sajin Komamura",
+      "ru_RU": "Сэйдзин Комамура"
+    },
+    "pl024_name": {
+      "en_US": "Shunsui Kyoraku",
+      "ru_RU": "Сюнсуй Кёраку"
+    },
+    "pl025_name": {
+      "en_US": "Kaname Tosen",
+      "ru_RU": "Канамэ Тосэн"
+    },
+    "pl026_name": {
+      "en_US": "Toshiro Hitsugaya",
+      "ru_RU": "Тосиро Хицугая"
+    },
+    "pl027_name": {
+      "en_US": "Kenpachi Zaraki",
+      "ru_RU": "Кэнпати Дзараки"
+    },
+    "pl029_name": {
+      "en_US": "Mayuri Kurotsuchi",
+      "ru_RU": "Маюри Куроцути"
+    },
+    "pl031_name": {
+      "en_US": "Kaien Shiba",
+      "ru_RU": "Кайэн Сиба"
+    },
+    "pl032_name": {
+      "en_US": "Shinji Hirako",
+      "ru_RU": "Синдзи Хирако"
+    },
+    "pl033_name": {
+      "en_US": "Stark",
+      "ru_RU": "Старк"
+    },
+    "pl035_name": {
+      "en_US": "Halibel",
+      "ru_RU": "Харрибэл"
+    },
+    "pl036_name": {
+      "en_US": "Ulquiorra",
+      "ru_RU": "Улькиорра"
+    },
+    "pl037_name": {
+      "en_US": "Nnoitora",
+      "ru_RU": "Ннойтора"
+    },
+    "pl038_name": {
+      "en_US": "Grimmjow",
+      "ru_RU": "Гриммджоу"
+    },
+    "pl039_name": {
+      "en_US": "Szayelaporro",
+      "ru_RU": "Заэляпорро"
+    },
+    "pl042_name": {
+      "en_US": "Nelliel",
+      "ru_RU": "Неллиель"
+    },
+    "pl043_name": {
+      "en_US": "Stark",
+      "ru_RU": "Старк"
+    },
+    "pl044_name": {
+      "en_US": "Sosuke Aizen",
+      "ru_RU": "Соскэ Айдзэн"
+    },
+    "pl050_name": {
+      "en_US": "Ichibe Hyosube",
+      "ru_RU": "Итибэ Хёсубэ"
+    },
+    "pl051_name": {
+      "en_US": "Ichigo Kurosaki (The True Zangetsu)",
+      "ru_RU": "Ичиго Куросаки (настоящий Дзангэцу)"
+    },
+    "pl052_name": {
+      "en_US": "Yhwach",
+      "ru_RU": "Яхве"
+    }
+  },
+  "vanilla_stages_raw": {
+    "battle_stage_name_1": {
+      "en_US": "[Karakura Town] Intersection - Evening",
+      "ru_RU": "[Каракура] Перекресток - вечер"
+    },
+    "battle_stage_name_11": {
+      "en_US": "[Karakura Town] Karakura General Hospital, Training Ground",
+      "ru_RU": "[Каракура] Центральная больница Каракуры, тренировочная площадка"
+    },
+    "battle_stage_name_12": {
+      "en_US": "[Karakura Town] Urahara's Shop - Day",
+      "ru_RU": "[Каракура] Магазин Урахары - день"
+    },
+    "battle_stage_name_13": {
+      "en_US": "[Karakura Town] Urahara's Shop - Evening",
+      "ru_RU": "[Каракура] Магазин Урахары - вечер"
+    },
+    "battle_stage_name_14": {
+      "en_US": "[Karakura Town] Urahara's Shop - Night",
+      "ru_RU": "[Каракура] Магазин Урахары - ночь"
+    },
+    "battle_stage_name_16": {
+      "en_US": "[Hueco Mundo] Las Noches, Inside the Fifth Tower",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, в Пятой башне"
+    },
+    "battle_stage_name_19": {
+      "en_US": "[Hueco Mundo] Las Noches, Dordoni's Room",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, комната Дордони"
+    },
+    "battle_stage_name_2": {
+      "en_US": "[Karakura Town] Intersection - Day",
+      "ru_RU": "[Каракура] Перекресток - день"
+    },
+    "battle_stage_name_21": {
+      "en_US": "[Hueco Mundo] Las Noches, Cirucci's Room",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, комната Чируччи"
+    },
+    "battle_stage_name_22": {
+      "en_US": "[Hueco Mundo] Las Noches, Aaroniero's Room",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, комната Аарониро"
+    },
+    "battle_stage_name_24": {
+      "en_US": "[Hueco Mundo] Las Noches, Szayelaporro's Room",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, комната Заэляпорро"
+    },
+    "battle_stage_name_26": {
+      "en_US": "[Hueco Mundo] Desert",
+      "ru_RU": "[Уэко Мундо] Пустыня"
+    },
+    "battle_stage_name_27": {
+      "en_US": "[Hueco Mundo] Las Noches, Desert",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, пустыня"
+    },
+    "battle_stage_name_28": {
+      "en_US": "[Hueco Mundo] Las Noches, Tres Cifras",
+      "ru_RU": "[Уэко Мундо] Лас Ночес, Трес Сифрас"
+    },
+    "battle_stage_name_3": {
+      "en_US": "[Karakura Town] Intersection - Night",
+      "ru_RU": "[Каракура] Перекресток - ночь"
+    },
+    "battle_stage_name_30": {
+      "en_US": "[Seireitei] Pathway - Day",
+      "ru_RU": "[Сэйрэйтэй] Проход - день"
+    },
+    "battle_stage_name_32": {
+      "en_US": "[Seireitei] Pathway - Evening",
+      "ru_RU": "[Сэйрэйтэй] Проход - вечер"
+    },
+    "battle_stage_name_33": {
+      "en_US": "[Seireitei] Sokyoku Underground Square",
+      "ru_RU": "[Сэйрэйтэй] Подземная площадь Сокёку"
+    },
+    "battle_stage_name_34": {
+      "en_US": "[Seireitei] Sokyoku - Day",
+      "ru_RU": "[Сэйрэйтэй] Сокёку - день"
+    },
+    "battle_stage_name_36": {
+      "en_US": "[Seireitei] Sokyoku - Evening",
+      "ru_RU": "[Сэйрэйтэй] Сокёку - вечер"
+    },
+    "battle_stage_name_37": {
+      "en_US": "[Seireitei] Plaza",
+      "ru_RU": "[Сэйрэйтэй] Двор"
+    },
+    "battle_stage_name_38": {
+      "en_US": "[Seireitei] Barracks - Day",
+      "ru_RU": "[Сэйрэйтэй] Казармы - день"
+    },
+    "battle_stage_name_39": {
+      "en_US": "[Seireitei] Underground Rocky Terrain",
+      "ru_RU": "[Сэйрэйтэй] Каменистое подземелье"
+    },
+    "battle_stage_name_4": {
+      "en_US": "[Karakura Town] Forest Park - Day",
+      "ru_RU": "[Каракура] Лесопарк - день"
+    },
+    "battle_stage_name_40": {
+      "en_US": "[Seireitei] Forest - Day",
+      "ru_RU": "[Сэйрэйтэй] Лес - день"
+    },
+    "battle_stage_name_41": {
+      "en_US": "[Seireitei] Outskirts - Collapsed",
+      "ru_RU": "[Сэйрэйтэй] Окраина (разрушенная)"
+    },
+    "battle_stage_name_42": {
+      "en_US": "[Seireitei] Seijôtô Kyorin",
+      "ru_RU": "[Сэйрэйтэй] Сэёдзето Кёрин"
+    },
+    "battle_stage_name_43": {
+      "en_US": "[Seireitei] Forest - Night",
+      "ru_RU": "[Сэйрэйтэй] Лес - ночь"
+    },
+    "battle_stage_name_44": {
+      "en_US": "[Seireitei] Barracks - Night",
+      "ru_RU": "[Сэйрэйтэй] Казармы - ночь"
+    },
+    "battle_stage_name_45": {
+      "en_US": "[Fake Karakura Town] Urban Area, Tenkaiketchu Pillar",
+      "ru_RU": "[Поддельная Каракура] Городской район, колонна Тэнкай Кетчу"
+    },
+    "battle_stage_name_47": {
+      "en_US": "[Fake Karakura Town] Urban Area",
+      "ru_RU": "[Поддельная Каракура] Городской район"
+    },
+    "battle_stage_name_48": {
+      "en_US": "[Fake Karakura Town] Urban Area, Destroyed",
+      "ru_RU": "[Поддельная Каракура] Городской район, уничтожен"
+    },
+    "battle_stage_name_49": {
+      "en_US": "[Soul Society] Final Battleground",
+      "ru_RU": "[Сообщество Душ] Поле последней битвы"
+    },
+    "battle_stage_name_5": {
+      "en_US": "[Karakura Town] Forest Park - Night",
+      "ru_RU": "[Каракура] Лесопарк - ночь"
+    },
+    "battle_stage_name_50": {
+      "en_US": "[???] Inner World",
+      "ru_RU": "[???] Внутренний Мир"
+    },
+    "battle_stage_name_51": {
+      "en_US": "[???] Grid Stage",
+      "ru_RU": "[???] Сеть"
+    },
+    "battle_stage_name_6": {
+      "en_US": "[Karakura Town] Forest Park - Evening",
+      "ru_RU": "[Каракура] Лесопарк - вечер"
+    },
+    "battle_stage_name_7": {
+      "en_US": "[Karakura Town] Urahara Shop, Underground",
+      "ru_RU": "[Каракура] Магазин Урахары, подземелье"
+    },
+    "battle_stage_name_8": {
+      "en_US": "[Karakura Town] Visored Hideout, Underground",
+      "ru_RU": "[Каракура] Убежище Вайзардов, подземелье"
+    }
+  },
+  "vanilla_ui_terms_raw": {
+    "COMMON_FREE_MATCH": {
+      "en_US": "FREE MATCH",
+      "ru_RU": "СВОБОДНЫЙ МАТЧ"
+    },
+    "COMMON_GUARD": {
+      "en_US": "Guard",
+      "ru_RU": "Защита"
+    },
+    "COMMON_HAKUREIFU": {
+      "en_US": "Spirit Talismans",
+      "ru_RU": "Духовные талисманы"
+    },
+    "COMMON_HAKUREIFU_EQUIPMENT": {
+      "en_US": "Equip Talismans",
+      "ru_RU": "Надеть талисманы"
+    },
+    "COMMON_HOHOU": {
+      "en_US": "Hohô",
+      "ru_RU": "Хохо"
+    },
+    "COMMON_KAKUSEI": {
+      "en_US": "Awakening",
+      "ru_RU": "Пробуждение"
+    },
+    "COMMON_KIKON": {
+      "en_US": "Kikon Move",
+      "ru_RU": "Кикон"
+    },
+    "COMMON_OFF": {
+      "en_US": "Off",
+      "ru_RU": "Выкл"
+    },
+    "COMMON_ON": {
+      "en_US": "On",
+      "ru_RU": "Вкл"
+    },
+    "COMMON_REVERSEACTION": {
+      "en_US": "Reverse Action",
+      "ru_RU": "Обратное действие"
+    },
+    "COMMON_ROOM_MATCH": {
+      "en_US": "ROOM MATCH",
+      "ru_RU": "МАТЧ В КОМНАТЕ"
+    },
+    "CPU_LEVEL_1": {
+      "en_US": "CPU Lv.1",
+      "ru_RU": "Компьютер ур. 1"
+    },
+    "CPU_LEVEL_2": {
+      "en_US": "CPU Lv.2",
+      "ru_RU": "Компьютер ур. 2"
+    },
+    "CPU_LEVEL_3": {
+      "en_US": "CPU Lv.3",
+      "ru_RU": "Компьютер ур. 3"
+    },
+    "CPU_LEVEL_4": {
+      "en_US": "CPU Lv.4",
+      "ru_RU": "Компьютер ур. 4"
+    },
+    "CPU_LEVEL_5": {
+      "en_US": "CPU Lv.5",
+      "ru_RU": "Компьютер ур. 5"
+    },
+    "OFFLINE_MENU_EXP_EXMISSION": {
+      "en_US": "Challenge a string of high-level CPU opponents.",
+      "ru_RU": "Бросить вызов череде высокоуровневых противников по управлением компьютера."
+    },
+    "OFFLINE_MENU_EXP_TRAINING": {
+      "en_US": "Train in battles with your own custom settings.",
+      "ru_RU": "Тренируйтесь в боях с собственными настройками."
+    },
+    "OFFLINE_MENU_EXP_VERSUS": {
+      "en_US": "Take part in offline battles.",
+      "ru_RU": "Принять участие в боях офлайн."
+    },
+    "OFFLINE_MENU_NMISSION": {
+      "en_US": "MISSIONS",
+      "ru_RU": "МИССИИ"
+    },
+    "OFFLINE_MENU_TRAINING": {
+      "en_US": "TRAINING",
+      "ru_RU": "ТРЕНИРОВКА"
+    },
+    "OFFLINE_MENU_VERSUS": {
+      "en_US": "VERSUS",
+      "ru_RU": "ПРОТИВ"
+    },
+    "ONLINE_MENU_BATTLESETTING": {
+      "en_US": "BATTLE SETTINGS",
+      "ru_RU": "НАСТРОЙКИ БОЯ"
+    },
+    "ONLINE_MENU_EXP_BATTLESETTING": {
+      "en_US": "Modify battle settings.",
+      "ru_RU": "Изменить настройки боя."
+    },
+    "ONLINE_MENU_EXP_FREEMATCH": {
+      "en_US": "Take part in free matches.",
+      "ru_RU": "Сразиться в свободных матчах."
+    },
+    "ONLINE_MENU_EXP_RANKING": {
+      "en_US": "Check various rankings.",
+      "ru_RU": "Проверить рейтинг."
+    },
+    "ONLINE_MENU_EXP_RANKMATCH": {
+      "en_US": "Take part in ranked matches. <color 00bfff>Note: Results will affect your ranking.</color 00bfff>",
+      "ru_RU": "Сразитесь в ранговых боях. <color 00bfff>Внимание: результат повлияет на ваш духовный класс.</color 00bfff>"
+    },
+    "ONLINE_MENU_EXP_ROOMMATCH": {
+      "en_US": "Take part in matches with custom settings.",
+      "ru_RU": "Участвуйте в матчах с индивидуальными настройками."
+    },
+    "ONLINE_MENU_FREEMATCH": {
+      "en_US": "FREE MATCH",
+      "ru_RU": "СВОБОДНЫЙ МАТЧ"
+    },
+    "ONLINE_MENU_RANKING": {
+      "en_US": "RANKINGS",
+      "ru_RU": "РЕЙТИНГ"
+    },
+    "ONLINE_MENU_RANKMATCH": {
+      "en_US": "RANKED MATCH",
+      "ru_RU": "РАНГОВЫЙ МАТЧ"
+    },
+    "ONLINE_MENU_ROOMMATCH": {
+      "en_US": "ROOM MATCH",
+      "ru_RU": "МАТЧ В КОМНАТЕ"
+    },
+    "PAUSEMENU_ADVANCE": {
+      "en_US": "To Advanced Challenges",
+      "ru_RU": "Продвинутые испытания"
+    },
+    "PAUSEMENU_BASIC": {
+      "en_US": "To Basic Challenges",
+      "ru_RU": "Основные испытания"
+    },
+    "PAUSEMENU_BATTLE_BUTTON": {
+      "en_US": "Input Settings",
+      "ru_RU": "Настройки управления"
+    },
+    "PAUSEMENU_BATTLE_PRE": {
+      "en_US": "Return to Battle Preparation",
+      "ru_RU": "Вернуться к подготовке к бою"
+    },
+    "PAUSEMENU_BATTLE_REDO": {
+      "en_US": "Try Again",
+      "ru_RU": "Попробовать снова"
+    },
+    "PAUSEMENU_BATTLE_REDO_2": {
+      "en_US": "Restart Battle",
+      "ru_RU": "Начать бой заново"
+    },
+    "PAUSEMENU_BATTLE_RETURN": {
+      "en_US": "Resume Battle",
+      "ru_RU": "Продолжить бой"
+    },
+    "PAUSEMENU_CHAPTER": {
+      "en_US": "Return to Chapter Screen",
+      "ru_RU": "Вернуться к меню глав"
+    },
+    "PAUSEMENU_CHARA_SELECT": {
+      "en_US": "Character Selection",
+      "ru_RU": "Выбор персонажа"
+    },
+    "PAUSEMENU_COMMAND": {
+      "en_US": "Record Inputs",
+      "ru_RU": "Записать команду"
+    },
+    "PAUSEMENU_COMMANDLIST": {
+      "en_US": "Character Control Guide",
+      "ru_RU": "Руководство по управлению"
+    },
+    "PAUSEMENU_DISPLAY": {
+      "en_US": "Display Settings",
+      "ru_RU": "Настройки экрана"
+    },
+    "PAUSEMENU_EVENT_RESUME": {
+      "en_US": "Resume Event",
+      "ru_RU": "Продолжить событие"
+    },
+    "PAUSEMENU_EVENT_SKIP": {
+      "en_US": "Skip Event",
+      "ru_RU": "Пропустить событие"
+    },
+    "PAUSEMENU_EXP_BATTLE_BUTTON": {
+      "en_US": "Modify battle controls.",
+      "ru_RU": "Изменить управление в бою."
+    },
+    "PAUSEMENU_EXP_BATTLE_PRE": {
+      "en_US": "Quit the current battle and return to the battle preparation screen.",
+      "ru_RU": "Покинуть бой и вернуться в меню подготовки к бою."
+    },
+    "PAUSEMENU_EXP_BATTLE_PRE_2": {
+      "en_US": "Quit battle and return to the battle preparation screen. Any Spirit Talismans used will be lost.",
+      "ru_RU": "Выйти из боя и вернуться на экран подготовки к бою. Все использованные духовные талисманы будут потеряны."
+    },
+    "PAUSEMENU_EXP_BATTLE_REDO": {
+      "en_US": "Quit the current battle and restart it from the beginning.",
+      "ru_RU": "Покинуть бой и начать его с начала."
+    },
+    "PAUSEMENU_EXP_BATTLE_REDO_2": {
+      "en_US": "Restart battle from the beginning. Any Spirit Talismans used will be lost.",
+      "ru_RU": "Начать бой заново. Все использованные духовные талисманы будут потеряны."
+    },
+    "PAUSEMENU_EXP_BATTLE_RETURN": {
+      "en_US": "Close the pause menu and resume the battle.",
+      "ru_RU": "Закрыть меню паузы и продолжить бой."
+    },
+    "PAUSEMENU_EXP_CHAPTER": {
+      "en_US": "Quit the current event and return to the chapter screen.",
+      "ru_RU": "Покинуть событие и вернуться в меню выбора глав."
+    },
+    "PAUSEMENU_EXP_CHAPTER_2": {
+      "en_US": "Quit event and return to the chapter screen. Any Spirit Talismans used will be lost.",
+      "ru_RU": "Выйти из события и вернуться на экран глав. Все использованные духовные талисманы будут потеряны."
+    },
+    "PAUSEMENU_EXP_CHARA_SELECT": {
+      "en_US": "Return to the character selection screen.",
+      "ru_RU": "Вернуться в меню выбора персонажа."
+    },
+    "PAUSEMENU_EXP_COMMAND": {
+      "en_US": "Take control of the CPU character and record input for it to repeat.",
+      "ru_RU": "Взять под контроль персонажа Компьютера и записать команду, которую он будет повторять."
+    },
+    "PAUSEMENU_EXP_COMMANDLIST": {
+      "en_US": "Display the character control guide.",
+      "ru_RU": "Показать управление персонажем."
+    },
+    "PAUSEMENU_EXP_DISPLAY": {
+      "en_US": "Configure visual settings like hitbox display.",
+      "ru_RU": "Изменить визуальные настройки, такие как отображение хитбоксов."
+    },
+    "PAUSEMENU_EXP_EVENT_RESUME": {
+      "en_US": "Resume Event",
+      "ru_RU": "Продолжить текущее событие."
+    },
+    "PAUSEMENU_EXP_EVENT_SKIP": {
+      "en_US": "Skip the event that is currently playing.",
+      "ru_RU": "Пропустить текущее событие."
+    },
+    "PAUSEMENU_EXP_GLOSSARY": {
+      "en_US": "View a glossary of terms from the world of BLEACH.",
+      "ru_RU": "Ознакомьтесь с глоссарием терминов из мира BLEACH."
+    },
+    "PAUSEMENU_EXP_MATCHING_CANCEL": {
+      "en_US": "Canceling matching.",
+      "ru_RU": "Отмена поиска матча."
+    },
+    "PAUSEMENU_EXP_MATCHING_CANCEL_MSS": {
+      "en_US": "Canceling matchmaking.",
+      "ru_RU": "Отмена подбора игроков."
+    },
+    "PAUSEMENU_EXP_MISSIONMAINMENU": {
+      "en_US": "Return to the mission menu.",
+      "ru_RU": "Вернуться в меню миссий."
+    },
+    "PAUSEMENU_EXP_OFFLINE": {
+      "en_US": "Return to the Offline menu.",
+      "ru_RU": "Вернуться в офлайн-меню."
+    },
+    "PAUSEMENU_EXP_OPTION": {
+      "en_US": "Modify game settings.",
+      "ru_RU": "Изменить настройки игры."
+    },
+    "PAUSEMENU_EXP_POSITION_RESET": {
+      "en_US": "Reset to initial position.",
+      "ru_RU": "Сбросить расположение."
+    },
+    "PAUSEMENU_EXP_RESUMEGAME": {
+      "en_US": "Close the pause menu and resume the game.",
+      "ru_RU": "Закрыть меню паузы и продолжить игру."
+    },
+    "PAUSEMENU_EXP_RETIREMENT": {
+      "en_US": "Quit the current mission.",
+      "ru_RU": "Покинуть задание."
+    },
+    "PAUSEMENU_EXP_RETURN_TREINING": {
+      "en_US": "Returning to Training.",
+      "ru_RU": "Вернуться к тренировке."
+    },
+    "PAUSEMENU_EXP_STANDBY_SETTING": {
+      "en_US": "Open the matching settings menu.",
+      "ru_RU": "Открыть меню настроек поиска матча."
+    },
+    "PAUSEMENU_EXP_STANDBY_SETTING_MSS": {
+      "en_US": "Open the matchmaking settings menu.",
+      "ru_RU": "Открыть меню настроек подбора игроков."
+    },
+    "PAUSEMENU_EXP_TREINING": {
+      "en_US": "Modify various training settings.",
+      "ru_RU": "Изменить настройки тренировки."
+    },
+    "PAUSEMENU_EXP_TUTORIAL": {
+      "en_US": "Return to the Tutorials screen.",
+      "ru_RU": "Вернуться в меню обучения."
+    },
+    "PAUSEMENU_GLOSSARY": {
+      "en_US": "Glossary",
+      "ru_RU": "Глоссарий"
+    },
+    "PAUSEMENU_MATCHING_CANCEL": {
+      "en_US": "Cancel Matching",
+      "ru_RU": "Отменить поиск матча"
+    },
+    "PAUSEMENU_MATCHING_CANCEL_MSS": {
+      "en_US": "Cancel Matchmaking",
+      "ru_RU": "Отменить подбор игроков"
+    },
+    "PAUSEMENU_MISSIONMAINMENU": {
+      "en_US": "Return to Mission Menu",
+      "ru_RU": "Вернуться в меню миссий"
+    },
+    "PAUSEMENU_NEXT": {
+      "en_US": "Go to Next Mission",
+      "ru_RU": "К следующей миссии"
+    },
+    "PAUSEMENU_OFFLINE": {
+      "en_US": "Return to Offline Menu",
+      "ru_RU": "Вернуться в меню Офлайн"
+    },
+    "PAUSEMENU_ONCEAGAIN": {
+      "en_US": "Restart Mission",
+      "ru_RU": "Начать миссию заново"
+    },
+    "PAUSEMENU_OPTION": {
+      "en_US": "Options",
+      "ru_RU": "Настройки"
+    },
+    "PAUSEMENU_POSITION_RESET": {
+      "en_US": "Reset Position",
+      "ru_RU": "Сбросить позицию"
+    },
+    "PAUSEMENU_RESUMEGAME": {
+      "en_US": "Resume Game",
+      "ru_RU": "Продолжить игру"
+    },
+    "PAUSEMENU_RETIREMENT": {
+      "en_US": "Give Up",
+      "ru_RU": "Сдаться"
+    },
+    "PAUSEMENU_RETURN_TREINING": {
+      "en_US": "Return to Training",
+      "ru_RU": "Вернуться к тренировке"
+    },
+    "PAUSEMENU_STANDBY_SETTING": {
+      "en_US": "Configure Matching Settings",
+      "ru_RU": "Настроить поиск матча"
+    },
+    "PAUSEMENU_STANDBY_SETTING_MSS": {
+      "en_US": "Configure Matchmaking Settings",
+      "ru_RU": "Настроить подбор игроков"
+    },
+    "PAUSEMENU_TREINING": {
+      "en_US": "Training Settings",
+      "ru_RU": "Настройки тренировки"
+    },
+    "PAUSEMENU_TUTORIAL": {
+      "en_US": "Tutorial",
+      "ru_RU": "Обучение"
+    },
+    "SUBMENU_1": {
+      "en_US": "From #1",
+      "ru_RU": "С #1"
+    },
+    "SUBMENU_100": {
+      "en_US": "From #100",
+      "ru_RU": "С #100"
+    },
+    "SUBMENU_150": {
+      "en_US": "From #150",
+      "ru_RU": "С #150"
+    },
+    "SUBMENU_200": {
+      "en_US": "From #200",
+      "ru_RU": "С #200"
+    },
+    "SUBMENU_250": {
+      "en_US": "From #250",
+      "ru_RU": "С #250"
+    },
+    "SUBMENU_300": {
+      "en_US": "From #300",
+      "ru_RU": "С #300"
+    },
+    "SUBMENU_50": {
+      "en_US": "From #50",
+      "ru_RU": "С #50"
+    },
+    "SUBMENU_ADVANCE": {
+      "en_US": "ADVANCED",
+      "ru_RU": "ПРОДВИНУТЫЙ"
+    },
+    "SUBMENU_ALL": {
+      "en_US": "All",
+      "ru_RU": "Все"
+    },
+    "SUBMENU_ATTACK": {
+      "en_US": "Offense",
+      "ru_RU": "Атака"
+    },
+    "SUBMENU_BARGAIN": {
+      "en_US": "Bargains",
+      "ru_RU": "Сделки"
+    },
+    "SUBMENU_BASIC": {
+      "en_US": "BASIC",
+      "ru_RU": "ОСНОВЫ"
+    },
+    "SUBMENU_COSTUME": {
+      "en_US": "Costumes",
+      "ru_RU": "Костюмы"
+    },
+    "SUBMENU_COSTUME_CHANGE": {
+      "en_US": "Change Costume",
+      "ru_RU": "Изменить костюм"
+    },
+    "SUBMENU_DEFENSE": {
+      "en_US": "Defense",
+      "ru_RU": "Защита"
+    },
+    "SUBMENU_FRAGMENT": {
+      "en_US": "Fragments",
+      "ru_RU": "Фрагменты"
+    },
+    "SUBMENU_HAKUREIFU": {
+      "en_US": "Spirit Talismans",
+      "ru_RU": "Духовные талисманы"
+    },
+    "SUBMENU_HAKUSYOSEKI": {
+      "en_US": "Soul Crystals",
+      "ru_RU": "Кристаллы души"
+    },
+    "SUBMENU_HAKUSYOSEKI_EQ": {
+      "en_US": "Soul Crystal Equipment",
+      "ru_RU": "Снаряжение за кристаллы души"
+    },
+    "SUBMENU_ICON": {
+      "en_US": "Icons",
+      "ru_RU": "Значки"
+    },
+    "SUBMENU_PLATE": {
+      "en_US": "Plates",
+      "ru_RU": "Таблички"
+    },
+    "SUBMENU_SPECIAL": {
+      "en_US": "Special",
+      "ru_RU": "Особое"
+    },
+    "SUBMENU_SPIRIT": {
+      "en_US": "Spiritual Pressure",
+      "ru_RU": "Духовная энергия"
+    },
+    "SUBMENU_STICKER": {
+      "en_US": "Stickers",
+      "ru_RU": "Стикеры"
+    },
+    "SUBMENU_STORE_BARGAIN": {
+      "en_US": "Bargains",
+      "ru_RU": "Сделки"
+    },
+    "SUBMENU_STORE_HAKUREIFU": {
+      "en_US": "Spirit Talismans",
+      "ru_RU": "Духовные талисманы"
+    },
+    "SUBMENU_STORE_HAKUSYOSEKI": {
+      "en_US": "Soul Crystals",
+      "ru_RU": "Кристаллы души"
+    },
+    "SUBMENU_STORE_ICON": {
+      "en_US": "Icon (Konpaku Certificate)",
+      "ru_RU": "Значок (сертификат души)"
+    },
+    "SUBMENU_STORE_PLATE": {
+      "en_US": "Plate (Konpaku Certificate)",
+      "ru_RU": "Табличка (сертификат души)"
+    },
+    "SUBMENU_STORE_TITLE": {
+      "en_US": "Title (Konpaku Certificate)",
+      "ru_RU": "Титул (сертификат души)"
+    },
+    "SUBMENU_SYOUGO": {
+      "en_US": "Titles",
+      "ru_RU": "Титулы"
+    },
+    "TXT_BTLBTN_0": {
+      "en_US": "Quick Attack",
+      "ru_RU": "Быстрая атака"
+    },
+    "TXT_BTLBTN_1": {
+      "en_US": "Flash Attack",
+      "ru_RU": "Атака-вспышка"
+    },
+    "TXT_BTLBTN_10": {
+      "en_US": "Reverse Mode activation",
+      "ru_RU": "Активация обратного режима"
+    },
+    "TXT_BTLBTN_11": {
+      "en_US": "Hohô",
+      "ru_RU": "Хохо"
+    },
+    "TXT_BTLBTN_12": {
+      "en_US": "Awakening",
+      "ru_RU": "Пробуждение"
+    },
+    "TXT_BTLBTN_13": {
+      "en_US": "Forward",
+      "ru_RU": "Вперед"
+    },
+    "TXT_BTLBTN_14": {
+      "en_US": "Back",
+      "ru_RU": "Назад"
+    },
+    "TXT_BTLBTN_15": {
+      "en_US": "Left",
+      "ru_RU": "Влево"
+    },
+    "TXT_BTLBTN_16": {
+      "en_US": "Right",
+      "ru_RU": "Вправо"
+    },
+    "TXT_BTLBTN_17": {
+      "en_US": "Move",
+      "ru_RU": "Движение"
+    },
+    "TXT_BTLBTN_18": {
+      "en_US": "Dash",
+      "ru_RU": "Рывок"
+    },
+    "TXT_BTLBTN_19": {
+      "en_US": "<color ff0000>Hakugeki</color>",
+      "ru_RU": "<color ff0000>Хакугэки</color>"
+    },
+    "TXT_BTLBTN_2": {
+      "en_US": "Signature Move",
+      "ru_RU": "Коронный прием"
+    },
+    "TXT_BTLBTN_20": {
+      "en_US": "Follow-up Hohô from a Quick Attack",
+      "ru_RU": "Завершающие хохо после быстрой атаки"
+    },
+    "TXT_BTLBTN_21": {
+      "en_US": "Follow-up Hohô from a Flash Attack",
+      "ru_RU": "Завершающие хохо после атаки-вспышки"
+    },
+    "TXT_BTLBTN_22": {
+      "en_US": "Hakugeki from a Quick Attack",
+      "ru_RU": "Хакугэки после быстрой атаки"
+    },
+    "TXT_BTLBTN_23": {
+      "en_US": "Hakugeki from a Flash Attack",
+      "ru_RU": "Хакугэки после атаки-вспышки"
+    },
+    "TXT_BTLBTN_24": {
+      "en_US": "Quick Attack Combo",
+      "ru_RU": "Комбо с быстрой атакой"
+    },
+    "TXT_BTLBTN_25": {
+      "en_US": "Flash Attack Combo",
+      "ru_RU": "Комбо с атакой-вспышкой"
+    },
+    "TXT_BTLBTN_26": {
+      "en_US": "Guide: ON/OFF",
+      "ru_RU": "Руководство: ВКЛ./ВЫКЛ."
+    },
+    "TXT_BTLBTN_3": {
+      "en_US": "Step",
+      "ru_RU": "Шаг"
+    },
+    "TXT_BTLBTN_4": {
+      "en_US": "Guard",
+      "ru_RU": "Защита"
+    },
+    "TXT_BTLBTN_5": {
+      "en_US": "Breaker",
+      "ru_RU": "Пробитие"
+    },
+    "TXT_BTLBTN_6": {
+      "en_US": "<color ff0000>Kikon Move</color>",
+      "ru_RU": "<color ff0000>Прием кикон</color>"
+    },
+    "TXT_BTLBTN_7": {
+      "en_US": "Spiritual Pressure Move Trigger",
+      "ru_RU": "Активация приема духовной энергии"
+    },
+    "TXT_BTLBTN_8": {
+      "en_US": "<color ffff00>Spiritual Pressure Move 1</color>",
+      "ru_RU": "<color ffff00>Прием духовной энергии 1</color>"
+    },
+    "TXT_BTLBTN_9": {
+      "en_US": "<color ffff00>Spiritual Pressure Move 2</color>",
+      "ru_RU": "<color ffff00>Прием духовной энергии 2</color>"
+    }
+  }
+}

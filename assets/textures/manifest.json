@@ -1,0 +1,1058 @@
+{
+  "version": 1,
+  "pzzecat_named": [
+    {
+      "target_rel": "ReBalanceOfSouls\\dcbossrush_mission_tex.cat",
+      "cache_rel": "ReBalanceOfSouls\\dcbossrush_mission_tex.cat",
+      "entries": [
+        {
+          "name": "mission_menu_logo_adventure",
+          "file": "mission_menu_logo_adventure.dds.z",
+          "width": 284,
+          "height": 1528,
+          "dxgi": 98,
+          "dds_bytes": 434100
+        },
+        {
+          "name": "title_adventure01",
+          "file": "title_adventure01.dds.z",
+          "width": 172,
+          "height": 708,
+          "dxgi": 98,
+          "dds_bytes": 121924
+        },
+        {
+          "name": "title_adventure01_mask",
+          "file": "title_adventure01_mask.dds.z",
+          "width": 172,
+          "height": 1416,
+          "dxgi": 98,
+          "dds_bytes": 243700
+        },
+        {
+          "name": "mission_menu_logo_modes",
+          "file": "mission_menu_logo_modes.dds.z",
+          "width": 284,
+          "height": 1528,
+          "dxgi": 98,
+          "dds_bytes": 434100
+        },
+        {
+          "name": "title_modes01",
+          "file": "title_modes01.dds.z",
+          "width": 172,
+          "height": 708,
+          "dxgi": 98,
+          "dds_bytes": 121924
+        },
+        {
+          "name": "title_modes01_mask",
+          "file": "title_modes01_mask.dds.z",
+          "width": 172,
+          "height": 1416,
+          "dxgi": 98,
+          "dds_bytes": 243700
+        }
+      ]
+    }
+  ],
+  "pzzecat_dds_hash": [
+    {
+      "target_rel": "00HIGH\\ui\\ui_Results_mdl.cat",
+      "cache_rel": "00HIGH\\ui\\ui_Results_mdl.cat",
+      "lazy": false,
+      "entries": [
+        {
+          "id": "res_vanquished_hi",
+          "file": "res_vanquished_hi.dds.z",
+          "width": 4528,
+          "height": 452,
+          "dxgi": 98,
+          "dds_bytes": 2046804,
+          "src_fnv1a64": "e908b48e0bf8541a",
+          "src_crc32": "16269409"
+        },
+        {
+          "id": "res_victor_hi",
+          "file": "res_victor_hi.dds.z",
+          "width": 4528,
+          "height": 780,
+          "dxgi": 98,
+          "dds_bytes": 3531988,
+          "src_fnv1a64": "244c4bdbddd53e20",
+          "src_crc32": "34088fd9"
+        }
+      ]
+    },
+    {
+      "target_rel": "01MIDDLE\\ui\\ui_Results_mdl.cat",
+      "cache_rel": "01MIDDLE\\ui\\ui_Results_mdl.cat",
+      "lazy": false,
+      "entries": [
+        {
+          "id": "res_vanquished_mid",
+          "file": "res_vanquished_mid.dds.z",
+          "width": 2264,
+          "height": 228,
+          "dxgi": 98,
+          "dds_bytes": 516340,
+          "src_fnv1a64": "96384bf43575ea83",
+          "src_crc32": "111941dc"
+        },
+        {
+          "id": "res_victor_mid",
+          "file": "res_victor_mid.dds.z",
+          "width": 2264,
+          "height": 388,
+          "dxgi": 98,
+          "dds_bytes": 878580,
+          "src_fnv1a64": "196ade81d2669d99",
+          "src_crc32": "ad0f29ba"
+        }
+      ]
+    }
+  ],
+  "raw_cat_dds_hash": [
+    {
+      "target_rels": [
+        "00HIGH\\ui\\ui_Character_Select_mdl.cat",
+        "01MIDDLE\\ui\\ui_Character_Select_mdl.cat"
+      ],
+      "cache_rel_shared": "ui\\ui_Character_Select_mdl.cat",
+      "entries": [
+        {
+          "id": "p1_ready",
+          "file": "p1_ready.dds.z",
+          "width": 2992,
+          "height": 272,
+          "dxgi": 98,
+          "dds_bytes": 813972,
+          "src_fnv1a64": "28c96f65d7bcaefb",
+          "src_crc32": "8eb94894"
+        },
+        {
+          "id": "p2_ready",
+          "file": "p2_ready.dds.z",
+          "width": 2992,
+          "height": 272,
+          "dxgi": 98,
+          "dds_bytes": 813972,
+          "src_fnv1a64": "aaf337c9870ad03e",
+          "src_crc32": "cd8e5a3b"
+        },
+        {
+          "id": "cs_bg_char_vert",
+          "file": "cs_bg_char_vert.dds.z",
+          "width": 708,
+          "height": 1344,
+          "dxgi": 98,
+          "dds_bytes": 951700,
+          "src_fnv1a64": "b045f1c43b5af4c7",
+          "src_crc32": "a579c95a"
+        },
+        {
+          "id": "cs_bg_select_vert",
+          "file": "cs_bg_select_vert.dds.z",
+          "width": 708,
+          "height": 848,
+          "dxgi": 98,
+          "dds_bytes": 600532,
+          "src_fnv1a64": "0cd6a48289efb12f",
+          "src_crc32": "f0e1d2fa"
+        },
+        {
+          "id": "cs_bg_stage_vert",
+          "file": "cs_bg_stage_vert.dds.z",
+          "width": 708,
+          "height": 848,
+          "dxgi": 98,
+          "dds_bytes": 600532,
+          "src_fnv1a64": "7630483d15023bb8",
+          "src_crc32": "8d68bb4a"
+        },
+        {
+          "id": "cs_bg_char_select_horiz",
+          "file": "cs_bg_char_select_horiz.dds.z",
+          "width": 2992,
+          "height": 272,
+          "dxgi": 98,
+          "dds_bytes": 813972,
+          "src_fnv1a64": "84c97e44c94bf8e0",
+          "src_crc32": "08369309"
+        },
+        {
+          "id": "cs_bg_stage_select_horiz",
+          "file": "cs_bg_stage_select_horiz.dds.z",
+          "width": 2100,
+          "height": 272,
+          "dxgi": 98,
+          "dds_bytes": 571348,
+          "src_fnv1a64": "80bc4560a811c2a0",
+          "src_crc32": "2615409c"
+        }
+      ]
+    },
+    {
+      "target_rels": [
+        "00HIGH\\ui\\ui_Action_mdl.cat"
+      ],
+      "cache_rel_shared": "00HIGH\\ui\\ui_Action_mdl.cat",
+      "lazy": true,
+      "entries": [
+        {
+          "id": "act_never_hi",
+          "file": "act_never_hi.dds.z",
+          "width": 2604,
+          "height": 640,
+          "dxgi": 98,
+          "dds_bytes": 1666708,
+          "src_fnv1a64": "996c90b89140f139",
+          "src_crc32": "68cd1e54"
+        },
+        {
+          "id": "act_now_or_hi",
+          "file": "act_now_or_hi.dds.z",
+          "width": 2604,
+          "height": 640,
+          "dxgi": 98,
+          "dds_bytes": 1666708,
+          "src_fnv1a64": "9f576757f5bd09f7",
+          "src_crc32": "b2dab838"
+        },
+        {
+          "id": "act_soul_dest_top_hi",
+          "file": "act_soul_dest_top_hi.dds.z",
+          "width": 3520,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 2196628,
+          "src_fnv1a64": "313e42b510525b2d",
+          "src_crc32": "b30e0b01"
+        },
+        {
+          "id": "act_soul_dest_bot_hi",
+          "file": "act_soul_dest_bot_hi.dds.z",
+          "width": 4536,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 2830612,
+          "src_fnv1a64": "fe0ddc6c96fdf75a",
+          "src_crc32": "74def62e"
+        },
+        {
+          "id": "act_soul_dest_small_hi",
+          "file": "act_soul_dest_small_hi.dds.z",
+          "width": 2828,
+          "height": 136,
+          "dxgi": 98,
+          "dds_bytes": 384756,
+          "src_fnv1a64": "8371b13b9c0788bc",
+          "src_crc32": "c0852800"
+        },
+        {
+          "id": "act_time_up_solid_hi",
+          "file": "act_time_up_solid_hi.dds.z",
+          "width": 2264,
+          "height": 316,
+          "dxgi": 98,
+          "dds_bytes": 715572,
+          "src_fnv1a64": "e73ed8430fc90320",
+          "src_crc32": "1c91bfe7"
+        },
+        {
+          "id": "act_time_up_outline_hi",
+          "file": "act_time_up_outline_hi.dds.z",
+          "width": 2264,
+          "height": 316,
+          "dxgi": 98,
+          "dds_bytes": 715572,
+          "src_fnv1a64": "0864e78037e376d8",
+          "src_crc32": "79b8bd7e"
+        },
+        {
+          "id": "act_evolution_hi",
+          "file": "act_evolution_hi.dds.z",
+          "width": 568,
+          "height": 184,
+          "dxgi": 98,
+          "dds_bytes": 104660,
+          "src_fnv1a64": "c57a792084f2bad1",
+          "src_crc32": "565ce958"
+        },
+        {
+          "id": "act_hits_hi",
+          "file": "act_hits_hi.dds.z",
+          "width": 232,
+          "height": 172,
+          "dxgi": 98,
+          "dds_bytes": 40052,
+          "src_fnv1a64": "bd3bbdfe58266ee1",
+          "src_crc32": "f4ec2ff9"
+        },
+        {
+          "id": "act_rev_l_full_hi",
+          "file": "act_rev_l_full_hi.dds.z",
+          "width": 452,
+          "height": 184,
+          "dxgi": 98,
+          "dds_bytes": 83316,
+          "src_fnv1a64": "fe714ee3ee1c8126",
+          "src_crc32": "728e9f18"
+        },
+        {
+          "id": "act_rev_r_full_hi",
+          "file": "act_rev_r_full_hi.dds.z",
+          "width": 452,
+          "height": 184,
+          "dxgi": 98,
+          "dds_bytes": 83316,
+          "src_fnv1a64": "1e438530fee84219",
+          "src_crc32": "38fa7412"
+        },
+        {
+          "id": "act_rev_l_dim_hi",
+          "file": "act_rev_l_dim_hi.dds.z",
+          "width": 216,
+          "height": 104,
+          "dxgi": 98,
+          "dds_bytes": 22612,
+          "src_fnv1a64": "0d1d1babc228fd33",
+          "src_crc32": "e3c2de7f"
+        },
+        {
+          "id": "act_rev_r_dim_hi",
+          "file": "act_rev_r_dim_hi.dds.z",
+          "width": 216,
+          "height": 104,
+          "dxgi": 98,
+          "dds_bytes": 22612,
+          "src_fnv1a64": "a7eff3154551f45e",
+          "src_crc32": "dc28c229"
+        },
+        {
+          "id": "act_spirit_drive_hi",
+          "file": "act_spirit_drive_hi.dds.z",
+          "width": 340,
+          "height": 80,
+          "dxgi": 98,
+          "dds_bytes": 27348,
+          "src_fnv1a64": "e0bc5b797282b755",
+          "src_crc32": "14b8d2b3"
+        },
+        {
+          "id": "act_sublimation_hi",
+          "file": "act_sublimation_hi.dds.z",
+          "width": 340,
+          "height": 80,
+          "dxgi": 98,
+          "dds_bytes": 27348,
+          "src_fnv1a64": "a9a153e406904356",
+          "src_crc32": "8c31364d"
+        },
+        {
+          "id": "act_readygo_188_hi",
+          "file": "act_readygo_188_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "5ed41869e0c8794b",
+          "src_crc32": "607b30c7"
+        },
+        {
+          "id": "act_readygo_189_hi",
+          "file": "act_readygo_189_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "9d07265c869c358c",
+          "src_crc32": "62a24637"
+        },
+        {
+          "id": "act_readygo_191_hi",
+          "file": "act_readygo_191_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "f641b60af553b240",
+          "src_crc32": "e337898d"
+        },
+        {
+          "id": "act_readygo_190_hi",
+          "file": "act_readygo_190_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "68a0e0e312aabe77",
+          "src_crc32": "adbf7679"
+        },
+        {
+          "id": "act_readygo_192_hi",
+          "file": "act_readygo_192_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "1f889a7e6e7e654c",
+          "src_crc32": "2ef3cf33"
+        },
+        {
+          "id": "act_readygo_193_hi",
+          "file": "act_readygo_193_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "67bd98152bea68fa",
+          "src_crc32": "efb67ba1"
+        },
+        {
+          "id": "act_readygo_194_hi",
+          "file": "act_readygo_194_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "0e891cb81f9b3fa2",
+          "src_crc32": "f5e0f730"
+        },
+        {
+          "id": "act_readygo_197_hi",
+          "file": "act_readygo_197_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "73962098e06f6438",
+          "src_crc32": "53c03f3b"
+        },
+        {
+          "id": "act_readygo_198_hi",
+          "file": "act_readygo_198_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "747b36c2b013083f",
+          "src_crc32": "c221aaf5"
+        },
+        {
+          "id": "act_readygo_202_hi",
+          "file": "act_readygo_202_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "9b135206aca14be7",
+          "src_crc32": "0824019c"
+        },
+        {
+          "id": "act_readygo_195_hi",
+          "file": "act_readygo_195_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "e3c122bb88810511",
+          "src_crc32": "3c7ce9a5"
+        },
+        {
+          "id": "act_readygo_196_hi",
+          "file": "act_readygo_196_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "84fd7355dfee836d",
+          "src_crc32": "358f9d0e"
+        },
+        {
+          "id": "act_readygo_200_hi",
+          "file": "act_readygo_200_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "d16badbcebd35710",
+          "src_crc32": "4f4dd025"
+        },
+        {
+          "id": "act_readygo_201_hi",
+          "file": "act_readygo_201_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "ca9b5207153aee42",
+          "src_crc32": "4fdb7ac3"
+        },
+        {
+          "id": "act_readygo_199_hi",
+          "file": "act_readygo_199_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "4a541ec3a38c2119",
+          "src_crc32": "249776c3"
+        },
+        {
+          "id": "act_readygo_203_hi",
+          "file": "act_readygo_203_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "22e62b78949d0df0",
+          "src_crc32": "dcf54611"
+        },
+        {
+          "id": "act_readygo_204_hi",
+          "file": "act_readygo_204_hi.dds.z",
+          "width": 2716,
+          "height": 624,
+          "dxgi": 98,
+          "dds_bytes": 1694932,
+          "src_fnv1a64": "60da9e00f7159177",
+          "src_crc32": "c7ca695d"
+        },
+        {
+          "id": "act_readygo_205_hi",
+          "file": "act_readygo_205_hi.dds.z",
+          "width": 2716,
+          "height": 284,
+          "dxgi": 98,
+          "dds_bytes": 771492,
+          "src_fnv1a64": "ac446d62f83b5a93",
+          "src_crc32": "16e0cc0e"
+        },
+        {
+          "id": "act_readygo_206_hi",
+          "file": "act_readygo_206_hi.dds.z",
+          "width": 2716,
+          "height": 284,
+          "dxgi": 98,
+          "dds_bytes": 771492,
+          "src_fnv1a64": "2b48cda77010f35e",
+          "src_crc32": "8312080a"
+        },
+        {
+          "id": "act_bigcounter_l_white_hi",
+          "file": "act_bigcounter_l_white_hi.dds.z",
+          "width": 2828,
+          "height": 4528,
+          "dxgi": 98,
+          "dds_bytes": 12805332,
+          "src_fnv1a64": "f000ae2e73930d5b",
+          "src_crc32": "43bd5ef0"
+        },
+        {
+          "id": "act_bigcounter_l_rgb_hi",
+          "file": "act_bigcounter_l_rgb_hi.dds.z",
+          "width": 2828,
+          "height": 4528,
+          "dxgi": 98,
+          "dds_bytes": 12805332,
+          "src_fnv1a64": "eda1635dc82eaf0c",
+          "src_crc32": "909da12d"
+        },
+        {
+          "id": "act_bigcounter_r_white_hi",
+          "file": "act_bigcounter_r_white_hi.dds.z",
+          "width": 2828,
+          "height": 4528,
+          "dxgi": 98,
+          "dds_bytes": 12805332,
+          "src_fnv1a64": "649a1afd07a3ee50",
+          "src_crc32": "876da646"
+        },
+        {
+          "id": "act_bigcounter_r_rgb_hi",
+          "file": "act_bigcounter_r_rgb_hi.dds.z",
+          "width": 2828,
+          "height": 4528,
+          "dxgi": 98,
+          "dds_bytes": 12805332,
+          "src_fnv1a64": "9d14f73abd76468a",
+          "src_crc32": "11ecebfe"
+        }
+      ],
+      "tmd_patches": [
+        {
+          "id": "tmd_beat_up00",
+          "sub_name": "beat_up00",
+          "file": "tmd_beat_up00.tmd.z",
+          "bytes": 256256,
+          "src_fnv1a64": "0a5c39ea20458b52",
+          "src_crc32": "c951d058"
+        },
+        {
+          "id": "tmd_soul_crazy00",
+          "sub_name": "soul_crazy00",
+          "file": "tmd_soul_crazy00.tmd.z",
+          "bytes": 327936,
+          "src_fnv1a64": "a48b373d3f4d569a",
+          "src_crc32": "8978b68c"
+        },
+        {
+          "id": "tmd_soul_reverse00",
+          "sub_name": "soul_reverse00",
+          "file": "tmd_soul_reverse00.tmd.z",
+          "bytes": 321792,
+          "src_fnv1a64": "8df5caf09d1fe589",
+          "src_crc32": "618ca5b2"
+        },
+        {
+          "id": "tmd_soul_breaking00",
+          "sub_name": "soul_breaking00",
+          "file": "tmd_soul_breaking00.tmd.z",
+          "bytes": 201984,
+          "src_fnv1a64": "a580fc17ac43f4a5",
+          "src_crc32": "b98c3891"
+        },
+        {
+          "id": "tmd_soul_destruction00",
+          "sub_name": "soul_destruction00",
+          "file": "tmd_soul_destruction00.tmd.z",
+          "bytes": 354048,
+          "src_fnv1a64": "0c81605540f44206",
+          "src_crc32": "6f67c34d"
+        }
+      ]
+    },
+    {
+      "target_rels": [
+        "01MIDDLE\\ui\\ui_Action_mdl.cat"
+      ],
+      "cache_rel_shared": "01MIDDLE\\ui\\ui_Action_mdl.cat",
+      "lazy": true,
+      "entries": [
+        {
+          "id": "act_never_mid",
+          "file": "act_never_mid.dds.z",
+          "width": 1304,
+          "height": 320,
+          "dxgi": 98,
+          "dds_bytes": 417428,
+          "src_fnv1a64": "12c74198a4d52e51",
+          "src_crc32": "c1c19984"
+        },
+        {
+          "id": "act_now_or_mid",
+          "file": "act_now_or_mid.dds.z",
+          "width": 1304,
+          "height": 320,
+          "dxgi": 98,
+          "dds_bytes": 417428,
+          "src_fnv1a64": "7e4c47d78dc15e4b",
+          "src_crc32": "cfe3385a"
+        },
+        {
+          "id": "act_soul_dest_top_mid",
+          "file": "act_soul_dest_top_mid.dds.z",
+          "width": 1760,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 549268,
+          "src_fnv1a64": "4e4e43096aaae14b",
+          "src_crc32": "504c94b0"
+        },
+        {
+          "id": "act_soul_dest_bot_mid",
+          "file": "act_soul_dest_bot_mid.dds.z",
+          "width": 2268,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 707764,
+          "src_fnv1a64": "272fff83de45c30b",
+          "src_crc32": "dca37ce4"
+        },
+        {
+          "id": "act_soul_dest_small_mid",
+          "file": "act_soul_dest_small_mid.dds.z",
+          "width": 1416,
+          "height": 68,
+          "dxgi": 98,
+          "dds_bytes": 96436,
+          "src_fnv1a64": "69cd0fa310b7c489",
+          "src_crc32": "dc53694c"
+        },
+        {
+          "id": "act_time_up_solid_mid",
+          "file": "act_time_up_solid_mid.dds.z",
+          "width": 1132,
+          "height": 160,
+          "dxgi": 98,
+          "dds_bytes": 181268,
+          "src_fnv1a64": "c50dbf26c5d40f20",
+          "src_crc32": "681c28c8"
+        },
+        {
+          "id": "act_time_up_outline_mid",
+          "file": "act_time_up_outline_mid.dds.z",
+          "width": 1132,
+          "height": 160,
+          "dxgi": 98,
+          "dds_bytes": 181268,
+          "src_fnv1a64": "fa403a467d38b476",
+          "src_crc32": "a8a5909c"
+        },
+        {
+          "id": "act_evolution_mid",
+          "file": "act_evolution_mid.dds.z",
+          "width": 284,
+          "height": 92,
+          "dxgi": 98,
+          "dds_bytes": 26276,
+          "src_fnv1a64": "59b386a858b78489",
+          "src_crc32": "bf048765"
+        },
+        {
+          "id": "act_hits_mid",
+          "file": "act_hits_mid.dds.z",
+          "width": 116,
+          "height": 84,
+          "dxgi": 98,
+          "dds_bytes": 9892,
+          "src_fnv1a64": "46a0f41ef7024dfa",
+          "src_crc32": "e9bc1bc3"
+        },
+        {
+          "id": "act_rev_l_full_mid",
+          "file": "act_rev_l_full_mid.dds.z",
+          "width": 228,
+          "height": 92,
+          "dxgi": 98,
+          "dds_bytes": 21124,
+          "src_fnv1a64": "ac6c256dc7b12fc8",
+          "src_crc32": "55902805"
+        },
+        {
+          "id": "act_rev_r_full_mid",
+          "file": "act_rev_r_full_mid.dds.z",
+          "width": 228,
+          "height": 92,
+          "dxgi": 98,
+          "dds_bytes": 21124,
+          "src_fnv1a64": "2153ed264dac56e0",
+          "src_crc32": "e04069d3"
+        },
+        {
+          "id": "act_rev_l_dim_mid",
+          "file": "act_rev_l_dim_mid.dds.z",
+          "width": 108,
+          "height": 52,
+          "dxgi": 98,
+          "dds_bytes": 5764,
+          "src_fnv1a64": "8484608b742b24c6",
+          "src_crc32": "e80593a3"
+        },
+        {
+          "id": "act_rev_r_dim_mid",
+          "file": "act_rev_r_dim_mid.dds.z",
+          "width": 108,
+          "height": 52,
+          "dxgi": 98,
+          "dds_bytes": 5764,
+          "src_fnv1a64": "5a91c56245a9ae18",
+          "src_crc32": "33857231"
+        },
+        {
+          "id": "act_spirit_drive_mid",
+          "file": "act_spirit_drive_mid.dds.z",
+          "width": 172,
+          "height": 40,
+          "dxgi": 98,
+          "dds_bytes": 7028,
+          "src_fnv1a64": "279cbce0c195e16f",
+          "src_crc32": "f217204f"
+        },
+        {
+          "id": "act_sublimation_mid",
+          "file": "act_sublimation_mid.dds.z",
+          "width": 172,
+          "height": 40,
+          "dxgi": 98,
+          "dds_bytes": 7028,
+          "src_fnv1a64": "065648fd45137517",
+          "src_crc32": "4b2404d2"
+        },
+        {
+          "id": "act_readygo_188_mid",
+          "file": "act_readygo_188_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "4079cee4568a454e",
+          "src_crc32": "4d01af61"
+        },
+        {
+          "id": "act_readygo_189_mid",
+          "file": "act_readygo_189_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "290c08b729488277",
+          "src_crc32": "07451239"
+        },
+        {
+          "id": "act_readygo_191_mid",
+          "file": "act_readygo_191_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "226995ec371be278",
+          "src_crc32": "41862676"
+        },
+        {
+          "id": "act_readygo_190_mid",
+          "file": "act_readygo_190_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "070a6b42eaf4d920",
+          "src_crc32": "a1aa9273"
+        },
+        {
+          "id": "act_readygo_192_mid",
+          "file": "act_readygo_192_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "6f73d870956e3ad6",
+          "src_crc32": "ad2d1b64"
+        },
+        {
+          "id": "act_readygo_193_mid",
+          "file": "act_readygo_193_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "4f4587a398b932c2",
+          "src_crc32": "a7bf8b94"
+        },
+        {
+          "id": "act_readygo_194_mid",
+          "file": "act_readygo_194_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "e932a6a363c6c0fe",
+          "src_crc32": "d7bbab16"
+        },
+        {
+          "id": "act_readygo_197_mid",
+          "file": "act_readygo_197_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "f013f0dc24202b4a",
+          "src_crc32": "5c02a020"
+        },
+        {
+          "id": "act_readygo_198_mid",
+          "file": "act_readygo_198_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "a1cc16f19c4d2693",
+          "src_crc32": "2ff077c7"
+        },
+        {
+          "id": "act_readygo_202_mid",
+          "file": "act_readygo_202_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "28df432d52c24af8",
+          "src_crc32": "d0254a7e"
+        },
+        {
+          "id": "act_readygo_195_mid",
+          "file": "act_readygo_195_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "a0a82857b511056e",
+          "src_crc32": "b9b77480"
+        },
+        {
+          "id": "act_readygo_196_mid",
+          "file": "act_readygo_196_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "391525eca2b0725e",
+          "src_crc32": "897987e5"
+        },
+        {
+          "id": "act_readygo_200_mid",
+          "file": "act_readygo_200_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "9719d75c55e5b446",
+          "src_crc32": "f78a021e"
+        },
+        {
+          "id": "act_readygo_201_mid",
+          "file": "act_readygo_201_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "a72952ad7cab1f9a",
+          "src_crc32": "913d6b73"
+        },
+        {
+          "id": "act_readygo_199_mid",
+          "file": "act_readygo_199_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "c86fde53007a0243",
+          "src_crc32": "153caeb2"
+        },
+        {
+          "id": "act_readygo_203_mid",
+          "file": "act_readygo_203_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "81869e6ffdc65688",
+          "src_crc32": "78111dee"
+        },
+        {
+          "id": "act_readygo_204_mid",
+          "file": "act_readygo_204_mid.dds.z",
+          "width": 1360,
+          "height": 312,
+          "dxgi": 98,
+          "dds_bytes": 424468,
+          "src_fnv1a64": "3c1f1de572a6500f",
+          "src_crc32": "11e4e87c"
+        },
+        {
+          "id": "act_readygo_205_mid",
+          "file": "act_readygo_205_mid.dds.z",
+          "width": 1360,
+          "height": 144,
+          "dxgi": 98,
+          "dds_bytes": 195988,
+          "src_fnv1a64": "f53f9b726f2e3110",
+          "src_crc32": "2ae1828e"
+        },
+        {
+          "id": "act_readygo_206_mid",
+          "file": "act_readygo_206_mid.dds.z",
+          "width": 1360,
+          "height": 144,
+          "dxgi": 98,
+          "dds_bytes": 195988,
+          "src_fnv1a64": "995e5d5a897c8d94",
+          "src_crc32": "b70dccc9"
+        },
+        {
+          "id": "act_bigcounter_l_white_mid",
+          "file": "act_bigcounter_l_white_mid.dds.z",
+          "width": 1416,
+          "height": 2264,
+          "dxgi": 98,
+          "dds_bytes": 3205972,
+          "src_fnv1a64": "9c06851e13b9b83d",
+          "src_crc32": "0655f7cd"
+        },
+        {
+          "id": "act_bigcounter_l_rgb_mid",
+          "file": "act_bigcounter_l_rgb_mid.dds.z",
+          "width": 1416,
+          "height": 2264,
+          "dxgi": 98,
+          "dds_bytes": 3205972,
+          "src_fnv1a64": "9a90876f3d73d723",
+          "src_crc32": "7a4795d4"
+        },
+        {
+          "id": "act_bigcounter_r_white_mid",
+          "file": "act_bigcounter_r_white_mid.dds.z",
+          "width": 1416,
+          "height": 2264,
+          "dxgi": 98,
+          "dds_bytes": 3205972,
+          "src_fnv1a64": "54a99811cd37199e",
+          "src_crc32": "089c5bbc"
+        },
+        {
+          "id": "act_bigcounter_r_rgb_mid",
+          "file": "act_bigcounter_r_rgb_mid.dds.z",
+          "width": 1416,
+          "height": 2264,
+          "dxgi": 98,
+          "dds_bytes": 3205972,
+          "src_fnv1a64": "ed22feb01526024f",
+          "src_crc32": "c5c6d8cb"
+        }
+      ],
+      "tmd_patches": [
+        {
+          "id": "tmd_beat_up00",
+          "sub_name": "beat_up00",
+          "file": "tmd_beat_up00.tmd.z",
+          "bytes": 256256,
+          "src_fnv1a64": "0a5c39ea20458b52",
+          "src_crc32": "c951d058"
+        },
+        {
+          "id": "tmd_soul_crazy00",
+          "sub_name": "soul_crazy00",
+          "file": "tmd_soul_crazy00.tmd.z",
+          "bytes": 327936,
+          "src_fnv1a64": "a48b373d3f4d569a",
+          "src_crc32": "8978b68c"
+        },
+        {
+          "id": "tmd_soul_reverse00",
+          "sub_name": "soul_reverse00",
+          "file": "tmd_soul_reverse00.tmd.z",
+          "bytes": 321792,
+          "src_fnv1a64": "8df5caf09d1fe589",
+          "src_crc32": "618ca5b2"
+        },
+        {
+          "id": "tmd_soul_breaking00",
+          "sub_name": "soul_breaking00",
+          "file": "tmd_soul_breaking00.tmd.z",
+          "bytes": 201984,
+          "src_fnv1a64": "a580fc17ac43f4a5",
+          "src_crc32": "b98c3891"
+        },
+        {
+          "id": "tmd_soul_destruction00",
+          "sub_name": "soul_destruction00",
+          "file": "tmd_soul_destruction00.tmd.z",
+          "bytes": 354048,
+          "src_fnv1a64": "0c81605540f44206",
+          "src_crc32": "6f67c34d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "target_file": "ReBalanceOfSouls/gamemodes.txt",
+  "mode": "kv_exact",
+  "entries": {
+    "4-5": "4-5",
+    "First kill: 4 Konpaku at most|Until your opponent has lost a Konpaku, your Kikon destroys at most 4 of them, never 5. After that first kill, a Sublimation Kikon destroys its full 5 again. Kill one is always 4, kill two always 5, whoever gets there first.": "Первое добивание — не более 4 Конпаку|Пока противник не потерял ни одного Конпаку, ваш приём кикон уничтожает максимум 4 из них, а не 5. После первого добивания приём кикон в Сублимации снова снимает все 5. Первое добивание всегда на 4, второе всегда на 5 — независимо от того, кто успел первым.",
+    "Who it applies to|Ichigo (Bankai and TYBW), Uryu, Chad, Kisuke, Yoruichi, Rukia, Rangiku, Yamamoto, Gin, Aizen, Byakuya, Shunsui, Tosen, Toshiro, Mayuri, Kaien, Shinji, Halibel, Ulquiorra, Grimmjow, Nelliel and Yhwach.": "На кого действует|Ичиго (банкай и ТКВ), Урю, Чад, Кискэ, Ёруити, Рукия, Рангику, Ямамото, Гин, Айдзэн, Бякуя, Сюнсуй, Тосэн, Тосиро, Маюри, Кайэн, Синдзи, Харрибэл, Улькиорра, Гриммджоу, Неллиель и Яхве.",
+    "Nnoitora: Six Arms with Spirit Drive|Nnoitora grows his Six Arms when he enters Spirit Drive, whatever his Konpaku, instead of at 4 Konpaku or less. His Awakened Kikon Channel to Spirit Drive gauge is 0.5 longer.": "Ннойтора: Шесть рук в Духовном наступлении|Ннойтора отращивает Шесть рук при входе в Духовное наступление при любом числе Конпаку, а не при 4 Конпаку и меньше. Его шкала перехода из Канала кикон в Духовное наступление в Пробуждении длиннее на 0,5.",
+    "Base Only": "Только базовая форма",
+    "6 Konpaku|Every character starts with 6 Konpaku.": "6 Конпаку|Каждый персонаж начинает бой с 6 Конпаку.",
+    "No Awakening|The base form's Fighting Spirit gauge is 0: nobody Awakens, the whole match is played in base form.": "Без Пробуждения|Шкала боевого духа базовой формы равна 0: никто не пробуждается, весь матч проходит в базовой форме.",
+    "Aizen stays in base form|Aizen's base form timer (the wait before his cocoon form) never runs out.": "Айдзэн остаётся в базовой форме|Таймер базовой формы Айдзэна (ожидание перед формой кокона) никогда не истекает.",
+    "8 Konpakus": "8 Конпаку",
+    "One Konpaku less|Every character has one Konpaku less in base and Awakened form: 8 instead of 9.": "На один Конпаку меньше|У каждого персонажа на один Конпаку меньше в базовой форме и Пробуждении: 8 вместо 9.",
+    "Exceptions|Ichigo (Bankai) and Aizen have one less in every form, Reawakening included. Szayelaporro has 8 instead of 5. Aizen's third slot keeps his own count.": "Исключения|У Ичиго (банкай) и Айдзэна на один меньше в каждой форме, включая Второе пробуждение. У Заэляпорро 8 вместо 5. Третий слот Айдзэна сохраняет собственное значение.",
+    "Extra Konpaku": "Дополнительные Конпаку",
+    "12 Konpaku|Every character has 12 Konpaku in every form.": "12 Конпаку|У каждого персонажа по 12 Конпаку во всех формах.",
+    "Exceptions|Ichigo (Bankai) and Aizen have 10 in base and Awakened form, 12 in Reawakening. Szayelaporro has 8, Yhwach 9.": "Исключения|У Ичиго (банкай) и Айдзэна по 10 в базовой форме и Пробуждении и 12 во Втором пробуждении. У Заэляпорро — 8, у Яхве — 9.",
+    "Instant Evo": "Мгновенное пробуждение",
+    "Start Awakened|Every character starts the match already Awakened.": "Старт в Пробуждении|Каждый персонаж начинает матч уже в Пробуждении.",
+    "Sublimation as usual|The Awakened form's Fighting Spirit gauge fills at its normal rate.": "Обычная Сублимация|Шкала боевого духа в Пробуждении заполняется с обычной скоростью.",
+    "Reawakened gauge|The Reawakened form's Fighting Spirit gauge is 99: it never fills.": "Шкала Второго пробуждения|Шкала боевого духа Второго пробуждения равна 99: она никогда не заполняется.",
+    "Reawakening Battle": "Бой во Втором пробуждении",
+    "Start Reawakened|Ichigo (Bankai), Uryu, Aizen, Ulquiorra and Yhwach start the match already in their Reawakening.": "Старт во Втором пробуждении|Ичиго (банкай), Урю, Айдзэн, Улькиорра и Яхве начинают матч уже во Втором пробуждении.",
+    "10 Konpaku|Their Reawakening has 10 Konpaku. Everyone else plays as usual.": "10 Конпаку|В их Втором пробуждении 10 Конпаку. Остальные бойцы играют по обычным правилам.",
+    "Sudden Death": "Внезапная смерть",
+    "1 Konpaku|Every character has a single Konpaku in every form.": "1 Конпаку|У каждого персонажа всего один Конпаку во всех формах.",
+    "Exceptions|A few Reawakening forms keep 2.": "Исключения|Некоторые формы Второго пробуждения сохраняют по 2 Конпаку."
+  }
+}

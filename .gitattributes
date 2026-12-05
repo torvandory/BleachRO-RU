@@ -1,0 +1,22 @@
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+*.def text eol=crlf
+
+assets/fonts/font_*.txt text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.otf binary
+*.dds binary
+*.dds.z binary
+*.tmd binary
+*.tmd.z binary
+*.cat binary
+*.bin binary
+*.zip binary
+*.7z binary
+*.dll binary
+*.exe binary

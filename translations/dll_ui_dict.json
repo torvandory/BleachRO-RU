@@ -1,0 +1,2379 @@
+{
+  "version": 1,
+  "exact": {
+    "Yes": "Да",
+    "No": "Нет",
+    "Ask": "Спрашивать",
+    "Save & Quit": "Сохранить и выйти",
+    "Quit": "Выйти",
+    "Resume": "Продолжить",
+    "Shatten Bereich": "Шаттен Берайх",
+    "Living World": "Мир живых",
+    "Karakura Town": "Каракура",
+    "Wandenreich": "Ванденрейх",
+    "Royal Palace": "Дворец Короля душ",
+    "Soul King Palace": "Дворец Короля душ",
+    "Seireitei": "Сэйрэйтэй",
+    "Las Noches": "Лас Ночес",
+    "Mini-Boss": "Мини-босс",
+    "Miniboss": "Мини-босс",
+    "Foe": "Враг",
+    "[ps5_Lupdown]/[ps5_Dupdown] Select|[ps5_Decide] Confirm|[ps5_Cancel] Back": "[ps5_Lupdown]/[ps5_Dupdown] Выбор|[ps5_Decide] Подтвердить|[ps5_Cancel] Назад",
+    "Team battle": "Командный бой",
+    "Tag battle": "Парный бой",
+    "Team Battle": "Командный бой",
+    "Tag Battle": "Парный бой",
+    "Squad Battle": "Бой отрядов",
+    "2D Squad Battle": "2D-бой отрядов",
+    "2D Tag Battle": "2D-парный бой",
+    "2D Team Battle": "2D-командный бой",
+    "Ichigo Kurosaki": "Ичиго Куросаки",
+    "Ichigo Kurosaki (Bankai)": "Ичиго Куросаки (банкай)",
+    "Ichigo Kurosaki (Final Getsugatensho)": "Ичиго Куросаки (последний Гецугатэнсё)",
+    "Ichigo Kurosaki (Thousand-Year Blood War)": "Ичиго Куросаки (арка Тысячелетней кровавой войны)",
+    "Uryu Ishida": "Урю Исида",
+    "Yasutora Sado": "Ясутора Садо",
+    "Zangetsu": "Дзангэцу",
+    "Kisuke Urahara": "Кискэ Урахара",
+    "Yoruichi Shihoin": "Ёруити Сихоин",
+    "Renji Abarai": "Рэндзи Абараи",
+    "Hiyori Sarugaki": "Хиёри Саругаки",
+    "Rukia Kuchiki": "Рукия Кучики",
+    "Shuhei Hisagi": "Сюхэй Хисаги",
+    "Rangiku Matsumoto": "Рангику Мацумото",
+    "Izuru Kira": "Идзуру Кира",
+    "Ikkaku Madarame": "Иккаку Мадарамэ",
+    "Yumichika Ayasegawa": "Юмитика Аясэгава",
+    "Shigekuni Genryusai Yamamoto": "Сигэкуни Гэнрюсай Ямамото",
+    "Genryusai Shigekuni Yamamoto": "Сигэкуни Гэнрюсай Ямамото",
+    "Soi Fon": "Сой Фон",
+    "Gin Ichimaru": "Гин Итимару",
+    "Retsu Unohana": "Рэцу Унохана",
+    "Sosuke Aizen": "Соскэ Айдзэн",
+    "Sosuke Aizen (Awakened)": "Соскэ Айдзэн (пробуждённый)",
+    "Sosuke Aizen (Monster)": "Соскэ Айдзэн (Монстр)",
+    "Byakuya Kuchiki": "Бякуя Кучики",
+    "Sajin Komamura": "Сэйдзин Комамура",
+    "Shunsui Kyoraku": "Сюнсуй Кёраку",
+    "Kaname Tosen": "Канамэ Тосэн",
+    "Toshiro Hitsugaya": "Тосиро Хицугая",
+    "Kenpachi Zaraki": "Кэнпати Дзараки",
+    "Bambietta Basterbine": "Бамбиетта Бастербайн",
+    "Mayuri Kurotsuchi": "Маюри Куроцути",
+    "Barragan Ruizenban": "Барагган Луизенбарн",
+    "Barragan Luisenbarn": "Барагган Луизенбарн",
+    "Kaien Shiba": "Кайэн Сиба",
+    "Shinji Hirako": "Синдзи Хирако",
+    "Stark": "Старк",
+    "Coyote Starrk": "Койот Старк",
+    "Orihime Inoue": "Орихимэ Иноуэ",
+    "Halibel": "Харрибэл",
+    "Tier Halibel": "Тия Харрибэл",
+    "Ulquiorra": "Улькиорра",
+    "Ulquiorra Cifer": "Улькиорра Сифер",
+    "Nnoitora": "Ннойтора",
+    "Nnoitora Gilga": "Ннойтора Дзируга",
+    "Grimmjow": "Гриммджоу",
+    "Grimmjow Jaegerjaquez": "Гриммджоу Джагерджак",
+    "Szayelaporro": "Заэляпорро",
+    "Szayelaporro Granz": "Заэляпорро Гранц",
+    "Isane Kotetsu": "Исанэ Котэцу",
+    "Aaroniero": "Аарониро",
+    "Aaroniero Arruruerie": "Аарониро Арруруэри",
+    "Nelliel": "Неллиель",
+    "Nelliel Tu Odelschwanck": "Неллиель Ту Одершванк",
+    "Ichibe Hyosube": "Итибэ Хёсубэ",
+    "Yhwach": "Яхве",
+    "Ryuken Ishida": "Рюкэн Исида",
+    "Shrieker": "Визгун",
+    "Bladeripper": "Терзатель клинков",
+    "Hexipodas": "Гексаподас",
+    "Menos Grande": "Менос Гранде",
+    "Dordoni": "Дордони",
+    "Cirucci": "Чируччи",
+    "Gantenbainne": "Гантенбейн",
+    "Grand Fisher": "Гранд Фишер",
+    "Arrancar": "Арранкар",
+    "Hollow": "Пустой",
+    "Kukkapuro": "Куккапуро",
+    "Soul Reaper": "Синигами",
+    "No rules.": "Нет правил.",
+    "Aucun changement.": "Нет изменений.",
+    "No changes.": "Нет изменений.",
+    "COMBO": "КОМБО",
+    "OFFENSE": "НАПАДЕНИЕ",
+    "OKIZEME": "ОКИЗЭМЕ",
+    "HITCONFIRM": "ХИТКОНФЕРМ",
+    "ALL": "ВСЕ",
+    "GENERAL": "ОБЩЕЕ",
+    "Hit - confirmed!": "Попадание — хитконферм!",
+    "It was a hit: confirm it!": "Удар прошёл — подтвердите его!",
+    "Blocked - well held": "На блоке — хорошая выдержка",
+    "It was blocked: no follow-up!": "Удар в блок — без продолжения!",
+    "Strike Back!": "Ответный удар!",
+    "Strike Back !": "Ответный удар!",
+    "Too early - blocked": "Слишком рано — в блок",
+    "Too late - mashed": "Слишком поздно — перебито",
+    "Throw teched": "Бросок разорван",
+    "The throw whiffed!": "Бросок ушёл в вифф!",
+    "Le throw est dans le vide !": "Бросок ушёл в вифф!",
+    "Grabbed": "Захват",
+    "Not the setup move": "Не тот приём для сетапа",
+    "Pas le coup du setup": "Не тот приём для сетапа",
+    "Too early": "Слишком рано",
+    "Nothing landed": "Ничего не попало",
+    "nothing landed": "ничего не попало",
+    "Whiff punished!": "Вифф-паниш!",
+    "Whiff punish !": "Вифф-паниш!",
+    "Backdash first": "Сначала бэкдэш",
+    "Backdash d'abord": "Сначала бэкдэш",
+    "Option select!": "Опшн-селект!",
+    "You whiffed a throw!": "Бросок ушёл в вифф!",
+    "Vous avez whiff un throw !": "Бросок ушёл в вифф!",
+    "Not an OS: attack + Throw": "Не ОС: атака + бросок",
+    "Pas un OS : attaque + Throw": "Не ОС: атака + бросок",
+    "Hold guard during the OS": "Удерживайте защиту во время ОС",
+    "Restez en garde pendant l'OS": "Удерживайте защиту во время ОС",
+    "OS too early: Strike Backed": "ОС слишком рано: ответный удар",
+    "OS too late: thrown": "ОС слишком поздно: вас бросили",
+    "OS trop tard : throw": "ОС слишком поздно: вас бросили",
+    "Block the Light 1": "Заблокируйте быструю атаку 1",
+    "Bloquez la Light 1": "Заблокируйте быструю атаку 1",
+    "Teched with the OS!": "Разрыв броска через ОС!",
+    "Light 1 blocked!": "Быстрая атака 1 в блоке!",
+    "Backdash covered!": "Бэкдэш накрыт!",
+    "Backdash couvert !": "Бэкдэш накрыт!",
+    "Hit: hold guard": "Попадание: держите защиту",
+    "Throw backdashed!": "Бросок обойдён бэкдэшем!",
+    "Backdash OS!": "Бэкдэш-ОС!",
+    "Backdash OS !": "Бэкдэш-ОС!",
+    "Not a backdash OS": "Не бэкдэш-ОС",
+    "Pas un backdash OS": "Не бэкдэш-ОС",
+    "No OS": "Нет ОС",
+    "OS beaten!": "ОС перебит!",
+    "OS battu !": "ОС перебит!",
+    "Teched: delay your throw": "Разрыв: задержите бросок",
+    "Hit by her OS Light": "Попались на её ОС-удар",
+    "Too late: she recovered": "Слишком поздно: она восстановилась",
+    "Flash step not perfect": "Мгновенный шаг не идеальный",
+    "Flash step pas parfait": "Мгновенный шаг не идеальный",
+    "Too early: wait for her Light": "Слишком рано: дождитесь её удара",
+    "Not the mission's move": "Не тот приём для задания",
+    "Pas le coup de la mission": "Не тот приём для задания",
+    "Too late: not a Strike Back": "Слишком поздно: не ответный удар",
+    "Trop tard : pas un Strike Back": "Слишком поздно: не ответный удар",
+    "Sidestep stopped!": "Сайдстеп остановлен!",
+    "Well held: nothing to punish": "Хорошая выдержка: наказывать нечего",
+    "It did nothing: don't attack": "Противник бездействовал: не атакуйте",
+    "Il ne faisait rien : n'attaquez pas": "Противник бездействовал: не атакуйте",
+    "Sidestep not stopped": "Сайдстеп не остановлен",
+    "The backdash got away": "Бэкдэш ушёл от удара",
+    "Your heavy whiffed": "Атака-вспышка ушла в вифф",
+    "Votre heavy est dans le vide": "Атака-вспышка ушла в вифф",
+    "Blocked: punish its heavy": "В блок: накажите атаку-вспышку",
+    "Hit by its heavy": "Попались на атаку-вспышку",
+    "Backdash punished!": "Бэкдэш наказан!",
+    "Backdash puni !": "Бэкдэш наказан!",
+    "Stop the run: Light 1, not the dash Light": "Остановите рывок: быстрая атака 1, не с рывка",
+    "Stoppez la course : Light 1, pas la Light en dash": "Остановите рывок: быстрая атака 1, не с рывка",
+    "Hit by her Light": "Попались на её быструю атаку",
+    "Combo Damage": "Урон комбо",
+    "Combo Fighting Spirit": "Боевой дух в комбо",
+    "No picture": "Нет изображения",
+    "HITBOXES ON": "ХИТБОКСЫ ВКЛ.",
+    "HITBOXES OFF": "ХИТБОКСЫ ВЫКЛ.",
+    "Damage": "Урон",
+    "Startup": "Стартап",
+    "Active": "Активные",
+    "Recovery": "Восстановление",
+    "On Block": "На блоке",
+    "On Hit": "На хите",
+    "DP - INVULNERABLE ON STARTUP": "ДП — НЕУЯЗВИМОСТЬ НА СТАРТАПЕ",
+    "GRAB": "БРОСОК",
+    "COMMAND GRAB": "КОМАНДНЫЙ БРОСОК",
+    "Frame meter": "Шкала кадров",
+    "Frame Meter": "Шкала кадров",
+    "Barre des frames": "Шкала кадров",
+    "Awakening": "Пробуждение",
+    "Reawakening": "Второе пробуждение",
+    "Exit video": "Выйти из видео",
+    "Restart video": "Перезапустить видео",
+    "Watch a successful try of this mission.": "Посмотрите успешное выполнение этого задания.",
+    "Check Video": "Смотреть видео",
+    "Aucun replay": "Нет повторов",
+    "No replays": "Нет повторов",
+    "Aucun replay de ce type pour l'instant.\nQ / E : les autres onglets.": "Повторов этого типа пока нет.\nQ / E: другие вкладки.",
+    "No replays of this kind yet.\nQ / E: the other tabs.": "Повторов этого типа пока нет.\nQ / E: другие вкладки.",
+    "REPLAYS": "ПОВТОРЫ",
+    "Replays": "Повторы",
+    "All Replays": "Все повторы",
+    "Tous les replays": "Все повторы",
+    "Online": "Онлайн",
+    "Offline": "Офлайн",
+    "<scale 65%><rep pc_N></scale><scale 50%>Notes</scale>": "<scale 65%><rep pc_N></scale><scale 50%>Заметки</scale>",
+    "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Select</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>View</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Return</scale>": "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Выбрать</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Просмотр</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Назад</scale>",
+    "Aucun coup": "Нет приёмов",
+    "No moves": "Нет приёмов",
+    "Rien dans cette forme.": "В этой форме ничего нет.",
+    "Nothing in this form.": "В этой форме ничего нет.",
+    "Aucun personnage": "Нет персонажей",
+    "No characters": "Нет персонажей",
+    "Aucun guide": "Нет руководств",
+    "No guides": "Нет руководств",
+    "No rules": "Нет правил",
+    "Aucun changement": "Нет изменений",
+    "No changes": "Нет изменений",
+    "Rien dans cet onglet.": "На этой вкладке ничего нет.",
+    "Nothing in this tab.": "На этой вкладке ничего нет.",
+    "GUIDES": "РУКОВОДСТВА",
+    "GAMEMODES RULES": "ПРАВИЛА РЕЖИМОВ",
+    "BALANCE CHANGES": "ПРАВКИ БАЛАНСА",
+    "All": "Все",
+    "Universal": "Общие",
+    "Universels": "Общие",
+    "Characters": "Персонажи",
+    "Personnages": "Персонажи",
+    "Game Modes": "Режимы игры",
+    "Room Options": "Настройки комнаты",
+    "No models": "Нет моделей",
+    "Rien ici pour l'instant.": "Здесь пока ничего нет.",
+    "Nothing here yet.": "Здесь пока ничего нет.",
+    "MODEL GALLERY": "ГАЛЕРЕЯ МОДЕЛЕЙ",
+    "Playable": "Играбельные",
+    "Jouables": "Играбельные",
+    "Boss": "Боссы",
+    "Appuyez sur Confirmer pour le voir en grand.": "Нажмите «Подтвердить» для полноэкранного просмотра.",
+    "Press Confirm to view it full screen.": "Нажмите «Подтвердить» для полноэкранного просмотра.",
+    "Human": "Игрок",
+    "Combattants :": "Бойцы:",
+    "Joueurs :": "Игроки:",
+    "Mode :": "Режим:",
+    "Taille du replay :": "Размер повтора:",
+    "Replay size:": "Размер повтора:",
+    "Notes :": "Заметки:",
+    "Watched as a spectator": "Просмотрено как зритель",
+    "(watched as a spectator)": "(просмотрено как зритель)",
+    "Free Match": "Свободный матч",
+    "Ranked Match": "Ранговый матч",
+    "Versus hors ligne": "Локальный бой",
+    "Offline Versus": "Локальный бой",
+    "Room match": "Матч в комнате",
+    "Room Match": "Матч в комнате",
+    "Coming soon": "Скоро",
+    "Select": "Выбрать",
+    "Frame Data": "Фреймдата",
+    "Guides": "Руководства",
+    "Gamemodes Rules": "Правила режимов",
+    "Balance Changes": "Правки баланса",
+    "Enregistrer le replay de ce match ?": "Сохранить повтор этого матча?",
+    "Save the replay of this match?": "Сохранить повтор этого матча?",
+    "Watch your saved replays.": "Смотрите сохранённые повторы.",
+    "Learn the game's mechanics and each character's tools, mission by mission.": "Изучайте механики игры и арсенал каждого бойца задание за заданием.",
+    "Stats et frame data de chaque personnage, hitboxes comprises.": "Характеристики и фреймдата каждого персонажа, включая хитбоксы.",
+    "Each character's stats and frame data, hitboxes included.": "Характеристики и фреймдата каждого персонажа, включая хитбоксы.",
+    "View the models of every fighter, boss and character up close.": "Рассмотрите вблизи модели всех бойцов, боссов и персонажей.",
+    "Every balance change of this update, character by character.": "Все правки баланса этого обновления по каждому персонажу.",
+    "Ce que fait chaque mode de jeu et option du Room Match.": "Описание всех режимов и настроек матча в комнате.",
+    "What every Room Match game mode and option does.": "Описание всех режимов и настроек матча в комнате.",
+    "Supprimer ce replay ?": "Удалить этот повтор?",
+    "Delete this replay?": "Удалить этот повтор?",
+    "GLOSSARY": "ГЛОССАРИЙ",
+    "Enregistrer les replays": "Сохранять повторы",
+    "Save replays": "Сохранять повторы",
+    "Ask me at the end of a game": "Спрашивать после каждого боя",
+    "Notes": "Заметки",
+    "Rename": "Переименовать",
+    "Stats": "Характеристики",
+    "Basic": "Базовый",
+    "Advanced": "Продвинутый",
+    "Save Replay?": "Сохранить повтор?",
+    "TEAM 1": "КОМАНДА 1",
+    "TEAM 2": "КОМАНДА 2",
+    "Pause": "Пауза",
+    "PAUSE": "ПАУЗА",
+    "Inputs": "Вводы",
+    "Detach": "Открепить",
+    "Dock": "Закрепить",
+    "Return": "Назад",
+    "Cancel": "Отмена",
+    "Back to the replays...": "Возврат к повторам...",
+    "Play": "Воспр.",
+    "Close": "Закрыть",
+    "Menu": "Меню",
+    "No replays here": "Здесь нет повторов",
+    "No replays yet": "Повторов пока нет",
+    "Q / E: the other tabs.": "Q / E: другие вкладки.",
+    "LB / RB: the other tabs.": "LB / RB: другие вкладки.",
+    "Room matches are saved in": "Матчи в комнате сохраняются в",
+    "Turn it on in Options > Game > Save replays.": "Включите в меню Настройки > Игра > Сохранять повторы.",
+    "Confirm": "Подтвердить",
+    "Esc": "Esc",
+    "Page": "Стр.",
+    "Watch": "Смотреть",
+    "Delete": "Удалить",
+    "Player 1": "Игрок 1",
+    "Player 2": "Игрок 2",
+    "This video has no inputs to show": "В этом видео нет вводов для показа",
+    "Inputs: on": "Вводы: вкл.",
+    "Inputs: off": "Вводы: выкл.",
+    "No fight at this point": "В этой точке боя нет",
+    "Not yet: the game is still closing the last one": "Подождите: игра ещё закрывает предыдущий бой",
+    "Frame": "Кадр",
+    "(the fighters' names)": "(имена бойцов)",
+    "Notes du replay": "Заметки к повтору",
+    "Replay notes": "Заметки к повтору",
+    "Renommer le replay": "Переименовать повтор",
+    "Rename replay": "Переименовать повтор",
+    "Une note sur ce replay": "Заметка об этом повторе",
+    "A note about this replay": "Заметка об этом повторе",
+    "Save": "Сохранить",
+    "Vide : les noms des combattants": "Пусто: имена бойцов",
+    "Empty: the fighters' names": "Пусто: имена бойцов",
+    "Rotate": "Вращать",
+    "Zoom": "Масштаб",
+    "Up / Down": "Вверх / Вниз",
+    "Left / Right": "Влево / Вправо",
+    "Play / Pause": "Воспр. / Пауза",
+    "Models": "Модели",
+    "Forms": "Формы",
+    "Outfits": "Костюмы",
+    "Poses": "Позы",
+    "Thumbnail": "Миниатюра",
+    "Green Screen": "Зелёный экран",
+    "Hide UI": "Скрыть интерфейс",
+    "Green Screen Off": "Зелёный экран выкл.",
+    "FORMS": "ФОРМЫ",
+    "OUTFITS": "КОСТЮМЫ",
+    "POSES": "ПОЗЫ",
+    "View": "Просмотр",
+    "Versus": "Против",
+    "Continue": "Продолжить",
+    "Select Mode": "Выбор режима",
+    "Select Adventure Difficulty": "Выберите сложность Приключения",
+    "Select Mission Difficulty": "Выберите сложность миссии",
+    "Opponent": "Противник",
+    "[ps5_Lleftright]/[ps5_Dleftright] Realm|[ps5_Lupdown]/[ps5_Dupdown] Event|[ps5_Cancel] Close": "[ps5_Lleftright]/[ps5_Dleftright] Мир|[ps5_Lupdown]/[ps5_Dupdown] Событие|[ps5_Cancel] Закрыть",
+    "EX": "EX",
+    "Boss Rush": "Натиск боссов",
+    "CLEAR": "ПРОЙДЕНО",
+    "EXTRA MISSION": "ДОП. МИССИЯ",
+    "Time Attack": "Бой на время",
+    "Four equipped. Remove one to equip another.": "Надето 4 предмета. Снимите один, чтобы надеть другой.",
+    "Test Route": "Тестовый маршрут",
+    "[ps5_Lupdown]/[ps5_Dupdown] Select|[ps5_Decide] Equip / Remove|[ps5_Cancel] Back|~[pc_M1] Click": "[ps5_Lupdown]/[ps5_Dupdown] Выбор|[ps5_Decide] Надеть / Снять|[ps5_Cancel] Назад|~[pc_M1] Клик",
+    "[ps5_Decide] Start|": "[ps5_Decide] Старт|",
+    "[ps5_Lupdown]/[ps5_Dupdown] Event|": "[ps5_Lupdown]/[ps5_Dupdown] Событие|",
+    "EX fight": "EX-бой",
+    "Spirit Talisman": "Духовный талисман",
+    "Soul Crystal": "Кристалл души",
+    "Restoration Talisman: HP restored": "Талисман восстановления: здоровье восстановлено",
+    "Konpaku Shard: +1 Konpaku": "Осколок конпаку: +1 конпаку",
+    "Adventure": "Приключение",
+    "Events: New first": "События: сначала новые",
+    "Events: All": "События: все",
+    "Enter Seed": "Ввести сид",
+    "ENTER SEED": "ВВЕСТИ СИД",
+    "The same seed, Level and way in give everyone the same route, foes and drops.": "Один и тот же сид, уровень и вход дают всем одинаковый маршрут, врагов и награды.",
+    "[ps5_Dleftright] Character|[ps5_Dupdown] Change|[ps5_Decide] Use this seed|[ps5_Cancel] Back|~[0-9]/[A-F] Type": "[ps5_Dleftright] Символ|[ps5_Dupdown] Изменить|[ps5_Decide] Применить сид|[ps5_Cancel] Назад|~[0-9]/[A-F] Ввод",
+    "RUN MENU": "МЕНЮ ЗАБЕГА",
+    "NOT FOR ADVENTURES": "НЕ ДЛЯ ПРИКЛЮЧЕНИЙ",
+    "Choose another fighter.": "Выберите другого бойца.",
+    "CPU": "Компьютер",
+    "Custom": "Свой",
+    "[ps5_Lupdown]/[ps5_Dupdown] Row|[ps5_Lleftright]/[ps5_Dleftright] Change|[ps5_Decide] Character Select|[ps5_Cancel] Plain Versus": "[ps5_Lupdown]/[ps5_Dupdown] Строка|[ps5_Lleftright]/[ps5_Dleftright] Изменить|[ps5_Decide] Выбор бойца|[ps5_Cancel] Обычный бой",
+    "[ps5_Lupdown]/[ps5_Dupdown] Row|[ps5_Lleftright]/[ps5_Dleftright] Change|[ps5_Decide] Character Select|[ps5_Cancel] Back": "[ps5_Lupdown]/[ps5_Dupdown] Строка|[ps5_Lleftright]/[ps5_Dleftright] Изменить|[ps5_Decide] Выбор бойца|[ps5_Cancel] Назад",
+    "Kikon Channel": "Проводник кикона",
+    "Spirit Drive": "Духовное наступление",
+    "Awakened": "Пробуждённый",
+    "Adventure Endless": "Бесконечное приключение",
+    "Adventure Event": "Событие Приключения",
+    "Survive and slay wave after wave of Hollows for 600 seconds.  |  Regular Hollows give 1 point. Boss Hollows give 3 points.": "Выживайте и уничтожайте волны Пустых 600 секунд.  |  Обычные Пустые дают 1 очко. Боссы Пустых - 3 очка.",
+    "Consecutive wins against Story Mode Bosses": "Серия побед над боссами сюжетного режима",
+    "Survival": "Выживание",
+    "An unknown foe": "Неизвестный враг",
+    "TIME ATTACK": "БОЙ НА ВРЕМЯ",
+    "ADVENTURE": "ПРИКЛЮЧЕНИЕ",
+    "LOCATION": "ЛОКАЦИЯ",
+    "ENCOUNTER": "ВСТРЕЧА",
+    "ARCHIVE": "АРХИВ",
+    "EVENTS": "СОБЫТИЯ",
+    "COLLECTION": "КОЛЛЕКЦИЯ",
+    "ROUTE LOG": "ЖУРНАЛ МАРШРУТА",
+    "Nothing yet -- your route starts here.": "Пока пусто - ваш маршрут начинается здесь.",
+    "HUMAN": "ИГРОК",
+    "PICK": "ВЫБОР",
+    "LOG": "ЖУРНАЛ",
+    "Mouse": "Мышь",
+    "Choose Opponent": "Выбор противника",
+    "Unidentified. Explore this realm more to discover it.": "Не опознано. Исследуйте этот мир дальше, чтобы открыть.",
+    "EVENTS ARCHIVE": "АРХИВ СОБЫТИЙ",
+    "Every Event there has been. Play any of them to claim a reward you missed.": "Все когда-либо выходившие события. Пройдите любое, чтобы получить упущенную награду.",
+    "CLEARED": "ПРОЙДЕНО",
+    "ACTIVE": "АКТИВНО",
+    "LOCKED": "ЗАБЛОКИРОВАНО",
+    "ARCHIVED": "В АРХИВЕ",
+    "No Events yet.": "Событий пока нет.",
+    "LENGTH": "ДЛИНА",
+    "PROGRESS": "ПРОГРЕСС",
+    "Cleared": "Пройдено",
+    "Not started": "Не начато",
+    "REWARD": "НАГРАДА",
+    "Its own route is still being built -- for now it plays as an Adventure LEVEL 1 run. Clear the run to clear the Event.": "Собственный маршрут ещё в разработке - пока используется забег Приключения 1-го уровня. Завершите забег, чтобы пройти событие.",
+    "All events": "Все события",
+    "New events": "Новые события",
+    "^[ps5_Rleftright] Drops|": "^[ps5_Rleftright] Добыча|",
+    "The dialogue before it is skipped -- the choice is still yours.": "Диалог перед этим пропущен - выбор по-прежнему за вами.",
+    "The rest of its dialogue is skipped. Anything you chose still counts.": "Остальная часть диалога пропущена. Все ваши решения сохранены.",
+    "Step": "Шаг",
+    "|  On the way:": "|  По пути:",
+    "Konpaku Shard": "Осколок конпаку",
+    "+1 Konpaku": "+1 конпаку",
+    "Restoration Talisman": "Талисман восстановления",
+    "SKIP": "ПРОПУСК",
+    "Skip straight to the choice?": "Перейти сразу к выбору?",
+    "Skip the rest of this encounter?": "Пропустить остаток этой встречи?",
+    "Skip the rest of this location?": "Пропустить остаток этой локации?",
+    "BOSS": "БОСС",
+    "Spirit": "Дух",
+    "Defence": "Защита",
+    "Attack": "Атака",
+    "Special": "Особое",
+    "+ Konpaku Shard": "+ Осколок конпаку",
+    "+ Restoration Talisman": "+ Талисман восстановления",
+    "GAMBLE": "РИСК",
+    "Into Hueco Mundo": "В Уэко Мундо",
+    "Garganta": "Гарганта",
+    "Bankai": "Банкай",
+    "Kikon": "Кикон",
+    "Awakened Kikon": "Пробуждённый кикон",
+    "Events": "События",
+    "Endless": "Бесконечный",
+    "Ally Test": "Тест союзника",
+    "Victory": "Победа",
+    "It paid off": "Риск оправдался",
+    "It backfired": "Обернулось неудачей",
+    "No record yet": "Рекорда пока нет",
+    "SAVED RUN": "СОХРАНЁННЫЙ ЗАБЕГ",
+    "Saved Run": "Сохранённый забег",
+    "New Run": "Новый забег",
+    "Start New Run": "Начать новый забег",
+    "Continuing deletes this save until you save again.": "Продолжение удалит это сохранение до следующего сохранения.",
+    "MATCH": "МАТЧ",
+    "EQUIPPED": "НАДЕТО",
+    "NEXT FIGHT": "СЛЕДУЮЩИЙ БОЙ",
+    "NOT SET": "НЕ ЗАДАНО",
+    "NOT EQUIPPED": "НЕ НАДЕТО",
+    "BEST TIME": "ЛУЧШЕЕ ВРЕМЯ",
+    "MODES": "РЕЖИМЫ",
+    "VS": "VS",
+    "Team 1 picks on the left of character select, Team 2 on the right.": "Команда 1 выбирает бойцов слева на экране выбора, команда 2 - справа.",
+    "Match": "Матч",
+    "CRYSTALS": "КРИСТАЛЛЫ",
+    "None yet. Wins can drop them.": "Пока нет. Они выпадают за победы.",
+    "NEW BEST": "НОВЫЙ РЕКОРД",
+    "BEST": "РЕКОРД",
+    "SCORE": "СЧЁТ",
+    "Run saved.": "Забег сохранён.",
+    "TAG": "ПАРНЫЙ",
+    "TEAM": "КОМАНДА",
+    "Player vs CPU": "Игрок против компьютера",
+    "Player vs Player": "Игрок против игрока",
+    "CPU vs CPU": "Компьютер против компьютера",
+    "Player & CPU vs CPU": "Игрок и ИИ против ИИ",
+    "Mixed Teams": "Смешанные команды",
+    "Hueco Mundo": "Уэко Мундо",
+    "World of the Living": "Мир живых",
+    "Anywhere": "Любой мир",
+    "A rip into Hueco Mundo. Hollows and Arrancar roam the endless white desert beneath Las Noches.": "Разлом в Уэко Мундо. Пустые и арранкары рыщут по бескрайней белой пустыне под Лас Ночес.",
+    "The gate to Soul Society. The 13 Court Guard Squads guard the Seireitei -- and the Fourth Division tends the wounded.": "Врата в Сообщество Душ. Готэй 13 охраняет Сэйрэйтэй, а 4-й отряд врачует раненых.",
+    "Into the World of the Living. Karakura Town, where Urahara keeps his shop and Hollows come hunting.": "В Мир живых. Город Каракура, где стоит магазин Урахары, а по ночам охотятся Пустые.",
+    "Senkaimon": "Сэнкаймон",
+    "Shadow Portal": "Теневой портал",
+    "Schatten Bereich": "Шаттен Берайх",
+    "Enemy": "Противник",
+    "Seat Officer": "Офицер",
+    "Lieutenant": "Лейтенант",
+    "Captain": "Капитан",
+    "Two fighters a team. Tag your partner in from neutral, or on a hit for a bar of Reverse.": "По два бойца в команде. Сменяйте напарника в нейтрале или на хите за деление обратной шкалы.",
+    "Two fighters a team, one at a time: a KO brings the next one in.": "По два бойца в команде, по очереди: после поражения выходит следующий.",
+    "One on one, filmed from the side. The controls follow the screen.": "Бой один на один с видом сбоку. Управление ориентировано по экрану.",
+    "Tag Battle, filmed from the side. The controls follow the screen.": "Парный бой с видом сбоку. Управление ориентировано по экрану.",
+    "Team Battle, filmed from the side. The controls follow the screen.": "Командный бой с видом сбоку. Управление ориентировано по экрану.",
+    "Character Select": "Выбор персонажа",
+    "Costume 1": "Костюм 1",
+    "/ Delayed": "/ С задержкой",
+    "Character": "Персонаж",
+    "Holds guard a little, then does the counter action with a grab press (attack + grab option select): a throw on the dummy gets teched. Backdash / Sidestep go at once, the grab press comes during them. Delayed: later.": "Недолго держит защиту, затем выполняет ответное действие с нажатием броска (опшн-селект атака + бросок): бросок по манекену разрывается. Бэкдэш / сайдстеп идут сразу, нажатие броска — во время них. «С задержкой» — позже.",
+    "Delayed": "С задержкой",
+    "Backdash": "Бэкдэш",
+    "Sidestep": "Сайдстеп",
+    "Center of Arena": "Центр арены",
+    "Dummy Against North Wall": "Манекен у северной стены",
+    "Dummy Against East Wall": "Манекен у восточной стены",
+    "Dummy Against South Wall": "Манекен у южной стены",
+    "Dummy Against West Wall": "Манекен у западной стены",
+    "Player Against North Wall": "Игрок у северной стены",
+    "Player Against East Wall": "Игрок у восточной стены",
+    "Player Against South Wall": "Игрок у южной стены",
+    "Player Against West Wall": "Игрок у западной стены",
+    "Dummy in Northeast Corner": "Манекен в северо-восточном углу",
+    "Dummy in Northwest Corner": "Манекен в северо-западном углу",
+    "Dummy in Southeast Corner": "Манекен в юго-восточном углу",
+    "Dummy in Southwest Corner": "Манекен в юго-западном углу",
+    "Player in Northeast Corner": "Игрок в северо-восточном углу",
+    "Player in Northwest Corner": "Игрок в северо-западном углу",
+    "Player in Southeast Corner": "Игрок в юго-восточном углу",
+    "Player in Southwest Corner": "Игрок в юго-западном углу",
+    "Player Character": "Персонаж игрока",
+    "Player Costume": "Костюм игрока",
+    "Dummy Costume": "Костюм манекена",
+    "Stage": "Арена",
+    "The stage Training is fought on. Choosing a new stage reloads\nTraining there, with both fighters and your settings kept.": "Арена для тренировки. Выбор новой арены перезапускает\nтренировку на ней с сохранением бойцов и настроек.",
+    "Character Positioning": "Расположение бойцов",
+    "Where the player and the Training Dummy start, the same distance\napart as when Training loads. Choosing a new position reloads\nTraining with both fighters placed there.": "Начальная позиция игрока и манекена на стандартной дистанции.\nВыбор новой позиции перезапускает тренировку\nи размещает обоих бойцов там.",
+    "Normal: as in a match. Others hold that state.": "Обычный: как в бою. Остальные фиксируют состояние.",
+    "No unique systems for these fighters": "У этих бойцов нет уникальных механик",
+    "Lend Me Your Strength": "Одолжи мне свою силу",
+    "Normal|Always On|Off": "Обычный|Всегда вкл.|Выкл.",
+    "Ichigo Kurosaki's signature Reverse Action effect. His Reverse Action is always a Soul Reverse. As an additional effect, his basic abilities power up and some of his actions change.": "Фирменный эффект обратного действия Ичиго Куросаки. Его обратное действие всегда становится ответом души, дополнительно усиливая базовые способности и изменяя часть приёмов.",
+    "Getsuga Aura": "Аура Гецуги",
+    "Normal|Always Full|Off": "Обычный|Всегда полная|Выкл.",
+    "A signature upgrade state for Ichigo Kurosaki (Bankai). Entering Getsuga Aura State adds a Getsuga Aura Gauge and powers up your attacks. The Getsuga Aura Gauge goes down when you attack or receive enemy attacks.": "Особое усиление Ичиго Куросаки (банкай). Вход в состояние «Аура Гецуги» добавляет шкалу Ауры Гецуги и усиливает атаки. Шкала расходуется, когда вы атакуете или получаете удары.",
+    "Conclusion Count": "Счётчик заключений",
+    "Land Kikon Moves 3 times to automatically win the battle. Your Conclusion Count increases each time you hit with a Kikon Move, enhancing all moves.": "Попадите приёмом кикон 3 раза для автоматической победы. Счётчик заключений растёт при каждом попадании киконом, усиливая все приёмы.",
+    "Reishi Concentration": "Концентрация духовных частиц",
+    "A signature upgrade state for Uryu Ishida. Entering Reishi Concentration State adds a Reishi Concentration Gauge and powers up your attacks. The Reishi Concentration Gauge goes down over time.": "Особое усиление Урю Исиды. Вход в состояние концентрации духовных частиц добавляет соответствующую шкалу и усиливает атаки. Шкала постепенно убывает со временем.",
+    "Impact Gauge": "Шкала напора",
+    "Normal|Always Full|Empty": "Обычный|Всегда полная|Пустая",
+    "A gauge exclusive to Yasutora 'Chad' Sado. Fills up through Agresion. Filling this up completely changes his Signature Move to Penetracion.": "Уникальная шкала Ясуторы «Чада» Садо. Заполняется приёмом «Агресион». Полное заполнение заменяет его коронный приём на «Пенетрасьон».",
+    "Alerta": "Алерта",
+    "Clench your fist, strengthening yourself for a brief period. Attacks are stronger while this is active, and the Impact Gauge fills from Agresion more quickly.": "Сжимает кулак, ненадолго усиливая себя. Пока эффект активен, атаки наносят больше урона, а шкала напора быстрее заполняется от «Агресион».",
+    "Full Moon State": "Состояние Полнолуния",
+    "Normal|Always On|No Cooldown": "Обычный|Всегда вкл.|Без отката",
+    "Are You Prepared?": "Готовься",
+    "Go all-out, strengthening yourself for a brief period. Attacks, Steps and Dashes are improved dramatically while the effect is active.": "Выкладывается на полную, ненадолго усиливая себя. Пока эффект активен, атаки, шаги и рывки заметно улучшаются.",
+    "Flash Master": "Богиня мгновенного шага",
+    "The signature ability of Yoruichi Shihoin. Strengthens moves unleashed during a Step or Dash.": "Особая способность Ёруити Сихоин. Усиливает приёмы, выполненные во время шага или рывка.",
+    "Oath of the Soul": "Клятва души",
+    "Fire yourself up, dramatically boosting Signature Move strength, Guard Gauge depletion, and chip damage for a while.": "Воодушевляется, на время резко усиливая коронный приём, урон по шкале защиты и урон в блок.",
+    "Bankai - Hihio Zabimaru": "Банкай: Хихио Дзабимару",
+    "Normal|Never Ends|End Now": "Обычный|Бесконечно|Завершить",
+    "Fear": "Страх",
+    "You accumulate Fear when Awakenings occur or either fighter's Konpaku is destroyed. The higher the Fear, the more damage Shuhei Hisagi deals, and some of his actions change.": "Страх накапливается при пробуждениях и потере конпаку любого бойца. Чем выше Страх, тем больше урона наносит Сюхэй Хисаги, а часть его приёмов меняется.",
+    "Haineko Area": "Поле Хайнэко",
+    "Normal|Never Fades": "Обычный|Не исчезает",
+    "Use Haineko Spread or Haikai to generate a Haineko Area. Zanpakuto attacks resonate with the Haineko Area, inflicting attacks that deal damage. Never Fades keeps each area up.": "Применяйте «Распространение Хайнэко» или «Хайкай», чтобы создать Поле Хайнэко. Удары дзанпакто резонируют с полем, нанося дополнительный урон. «Не исчезает» удерживает поле постоянно.",
+    "Weighed Down (on opponent)": "Тяжёлый вес (на враге)",
+    "Triggers when Jujokenmai or Bakudo #61 - Rikujokoro hits. Temporarily reduces enemy movement speed while its gauge runs down. Always On keeps the gauge full.": "Срабатывает при попадании «Дзюдзёкэнмай» или «Бакудо 61: Рикудзёкоро». Временно замедляет врага, пока убывает шкала. «Всегда вкл.» удерживает шкалу полной.",
+    "Weighed Down Level": "Уровень Тяжёлого веса",
+    "Normal|Level 1|Level 2|Level 3|Level 4": "Обычный|Уровень 1|Уровень 2|Уровень 3|Уровень 4",
+    "Watch Closely": "Смотри внимательно",
+    "Enjoy the battle, strengthening yourself for a brief period. Strengthens Slayer Stance, It's My Lucky Day, and actions transitioning from these moves.": "Наслаждается боем, ненадолго усиливая себя. Усиливает «Стойку убийцы», «Мне сегодня везёт!» и все переходы из этих приёмов.",
+    "Ryumon Gauge": "Шкала Рюмон",
+    "A gauge exclusive to Ikkaku Madarame. Fills when you deal damage to an opponent's Reishi or take damage yourself. Your attacks do more damage the more the Ryumon Gauge is filled.": "Уникальная шкала Иккаку Мадарамэ. Заполняется, когда вы наносите урон духовным частицам врага или получаете урон сами. Чем полнее шкала Рюмон, тем сильнее ваши атаки.",
+    "Sublimation": "Сублимация",
+    "Normal|Always Ready": "Обычный|Всегда готова",
+    "Awakened Yumichika with a full Fighting Spirit cell destroys one more Konpaku with a Kikon Move. Always Ready keeps the cell full.": "Пробуждённый Юмитика с полной ячейкой боевого духа уничтожает приёмом кикон на 1 конпаку больше. «Всегда готова» держит ячейку заполненной.",
+    "Inferno Gauge": "Шкала инферно",
+    "Hellfire State": "Состояние адского пламени",
+    "A temporary special state triggered when the Inferno Gauge is maxed out. Attacks are dramatically stronger, and Spiritual Pressure Move 2 changes to Nadegiri. In exchange, your reishi constantly depletes.": "Временное особое состояние при заполнении шкалы инферно. Атаки резко усиливаются, а приём духовной энергии 2 сменяется на «Надэгири», но ваши духовные частицы постоянно убывают.",
+    "Anken Stock": "Запас анкэн",
+    "A throwing-knife stockpile with a maximum of 8. Signature Move: Anken consumes 2. A short Replenish recovers 4 Anken Stock, a long one 8.": "Запас метательных клинков (макс. 8). Коронный приём «Анкэн» расходует 2. Быстрое пополнение восстанавливает 4 клинка, долгое — 8.",
+    "Homonka (on opponent)": "Хомонка (на враге)",
+    "A flower-petal insignia that spreads on the opponent when hit by a fully charged Nigeki Kessatsu. Landing a second Homonka ends the match instantly in Soi-Fon's favour.": "Цветочная печать, появляющаяся на враге после полностью заряженного «Нигеки Кессацу». Повторное наложение Хомонки мгновенно приносит Сой Фон победу.",
+    "Recoil State": "Состояние отдачи",
+    "A special state unique to Soi-Fon, granted by her Awakened Kikon Move 2. Kikon Moves destroy 3 Konpaku less than usual in Recoil State.": "Особое состояние Сой Фон после её пробуждённого приёма кикон 2. В состоянии отдачи приёмы кикон уничтожают на 3 конпаку меньше обычного.",
+    "Snake Possession": "Одержимость змеёй",
+    "Succeed with Spiritual Pressure Move 1: Urozuki to enter Snake Possession State for a limited time. Sword Point is powered up, and Shinsoku Hebizuki is improved.": "Попадите приёмом духовной энергии 1 «Урозуки», чтобы ненадолго войти в состояние «Одержимость змеёй». Остриё клинка усиливается, а «Синсоку Хэбидзуки» улучшается.",
+    "Korose Shards": "Осколки Коросэ",
+    "Blood Aura Gauge": "Шкала ауры крови",
+    "Obtained via 'The Fun Ends Here' and 'Even a Hundred or a Thousand Blows'. All attacks drain it but boost damage and restore Reishi. Taking damage also drains it, but you take less damage while any remains.": "Накапливается приёмами «Шутки кончились» и «Хоть сотня, хоть тысяча ударов». Атаки расходуют шкалу, но наносят больше урона и восстанавливают духовные частицы. При получении урона шкала снижается, но уменьшает входящий урон.",
+    "Spiritual Power Stock": "Запас духовной силы",
+    "Inexhaustible Spiritual Power: fills automatically up to 5 stocks. The number of Stocked Spiritual Power changes some attack properties.": "Неиссякающая духовная сила: автоматически накапливается до 5 зарядов. Количество зарядов меняет свойства части атак.",
+    "Hogyoku Fusion - Chrysalis Phase": "Слияние с Хогьёку — стадия кокона",
+    "Shatter, Kyoka Suigetsu": "Распадись, Кёка Суйгэцу",
+    "Normal|Always Available": "Обычный|Всегда доступно",
+    "Press Awakening while certain characters perform Kikon Moves to consume two Reverse Gauge bars and negate Konpaku destruction, once per battle. Always Available lifts the once-per-battle limit.": "Нажмите пробуждение во время приёма кикон некоторых бойцов, чтобы потратить два деления обратной шкалы и отменить потерю конпаку (раз за бой). «Всегда доступно» снимает это ограничение.",
+    "Senbonzakura": "Сэнбондзакура",
+    "Activate Tenken": "Активировать Тэнкэн",
+    "Activates by performing Tenken - Preparation, changing his Signature Move to an attack using Tenken's ability.": "Активируется приёмом «Подготовка Тэнкэн», превращая коронный приём в атаку с силой Тэнкэн.",
+    "Bankai - Kokujo Tengen Myo'o": "Банкай: Кокудзё Тенгенмёо",
+    "Children's Game": "Детские игры",
+    "Normal|Draw|King of the Hill|Tag": "Обычный|Быстрое сравнение|Царь горы|Догонялки",
+    "Activates for a set period after Awakening, picking one of three games. Choosing a game here makes it the next one played, every time.": "Активируется на время после пробуждения, выбирая одну из трёх игр. Выбранная здесь игра всегда будет выпадать следующей.",
+    "Enma Korogi Range": "Дальность Эмма Короги",
+    "After activation, the opponent cannot see Tosen beyond a distance that expands over time and through combat, and resets when he lands a Kikon Move. Minimum and Maximum hold that range.": "После активации враг не видит Тосэна дальше дистанции, которая растёт со временем и в бою и сбрасывается после попадания киконом. «Минимум» и «Максимум» фиксируют эту дистанцию.",
+    "Tenso Jyurin": "Тэнсо Дзюрин",
+    "Normal|Level 1|Level 2|Level 3": "Обычный|Уровень 1|Уровень 2|Уровень 3",
+    "Fills when you land ice-based attacks. Raises Control over Weather Level. At Level 2 all moves are strengthened, and at Level 3 the gauge begins to deplete, but the power boost increases further for a while.": "Заполняется при попадании ледяными атаками, повышая уровень подчинения небес. На 2-м уровне усиливаются все приёмы, а на 3-м шкала начинает убывать, но усиление временно возрастает ещё сильнее.",
+    "Spiritual Pressure Amplification": "Усиление духовной энергии",
+    "The fewer Konpaku Kenpachi Zaraki has left, the more Spiritual Pressure he gains, and the more his attack strength is boosted. Minimum and Maximum hold that boost.": "Чем меньше конпаку остаётся у Кэнпати Дзараки, тем быстрее он получает духовную энергию и тем выше сила его атак. «Минимум» и «Максимум» фиксируют усиление.",
+    "Poison": "Яд",
+    "Normal|Always Poisoned|Off": "Обычный|Всегда отравлен|Выкл.",
+    "Charges when certain attacks land on the opponent but reduces over time. Zanpakuto attacks consume a set percentage of the charge and gain added damage based on this amount.": "Заряжается при попадании определёнными атаками и убывает со временем. Удары дзанпакто расходуют долю заряда, получая дополнительный урон в зависимости от него.",
+    "Water Aura State": "Состояние ауры воды",
+    "Filling the Water Aura Gauge enters Water Aura State. All attacks are strengthened and the time needed to activate Kansui is reduced. Continues until the Water Aura Gauge reaches 0%.": "Заполнение шкалы ауры воды активирует состояние ауры воды. Все атаки усиливаются, а время активации «Кансуй» сокращается. Длится, пока шкала не упадёт до 0%.",
+    "Sakanade Released": "Высвобождение Саканадэ",
+    "Enter by landing Spiritual Pressure Move 2: Sakanade. Whilst Sakanade is Released, all attacks do more damage and Signature Move: That's Not It can be activated.": "Активируется при попадании приёмом духовной энергии 2 «Саканадэ». Пока Саканадэ высвобожден, все атаки наносят больше урона и доступен коронный приём «Так не пойдёт».",
+    "Blue Flame Wolf Stock": "Запас синего волчьего пламени",
+    "Some actions change if you have Blue Flame Wolf Stocks, and Stocks can be consumed to enter a state where you release powerful attacks.": "При наличии запаса синего волчьего пламени часть приёмов меняется, а сам запас можно потратить для входа в состояние мощных атак.",
+    "The Two of Us Make One": "Мы двое — одно целое",
+    "Spiritual Power overflows, making you more powerful until it drains to 0. Attack power goes up and all moves except Cero Combinacion cost 0 Spiritual Power.": "Духовная сила переполняет вас, усиливая атаки до полного иссякания. Урон растёт, а все приёмы, кроме «Серо Комбинасьон», не расходуют духовную силу.",
+    "Aura Gauge": "Шкала ауры",
+    "Normal|Always Full|Strengthened|Empty": "Обычный|Всегда полная|Усиленная|Пустая",
+    "Instant Regeneration": "Мгновенная регенерация",
+    "Reishi recovers over time after activation, continuing for a set period of time or until you take damage from an attack.": "После активации духовные частицы постепенно восстанавливаются в течение заданного времени или до получения урона.",
+    "Six Arms": "Шесть рук",
+    "Normal|Always On": "Обычный|Всегда вкл.",
+    "Grows extra arms when you have 4 Konpaku or less. All attacks boast greater hits, deal more damage, and deplete more of the Guard Gauge.": "Отращивает дополнительные руки, когда остаётся 4 конпаку или меньше. Атаки наносят больше ударов, больше урона и сильнее истощают шкалу защиты.",
+    "Block State": "Состояние блока",
+    "Activates slightly after Hierro. Grants Super Armor against Flash Attacks, Special Flash Attacks and Spiritual Pressure Moves, but the effect is lost on using these attack types.": "Активируется вскоре после Йерро. Даёт суперброню против атак-вспышек, особых атак-вспышек и приёмов духовной энергии, но пропадает при применении этих типов атак.",
+    "Impulse Gauge": "Шкала импульса",
+    "This Gauge fills up by using Preparacion, which deals Reishi Damage. Fill the gauge to enter Annihilation State.": "Эта шкала заполняется приёмом «Препарасьон», наносящим урон духовным частицам. Заполните её, чтобы войти в состояние истребления.",
+    "Annihilation State": "Состояние истребления",
+    "Attacks are powered up and some actions change until the gauge runs out.": "Атаки усиливаются, а часть приёмов меняется, пока шкала не иссякнет.",
+    "Decimation State": "Состояние уничтожения",
+    "A state above Annihilation State: moves enhanced by Annihilation State change into even stronger versions. Each attack with recoil decreases your reishi slightly.": "Ступень выше состояния истребления: усиленные им приёмы становятся ещё мощнее. Каждая атака с отдачей слегка уменьшает ваши духовные частицы.",
+    "Snowfall Area": "Поле снегопада",
+    "Use Sleet Spread or Haikai to generate a Snowfall Area. Zanpakuto attacks resonate with the Snowfall Area, inflicting attacks that deal damage. Never Fades keeps each area up.": "Применяйте «Распространение снега» или «Хайкай», чтобы создать Поле снегопада. Удары дзанпакто резонируют с полем, нанося дополнительный урон. «Не исчезает» удерживает поле постоянно.",
+    "Toxic Aura State": "Состояние ядовитой ауры",
+    "Filling the Toxic Aura Gauge enters Toxic Aura State. All attacks are strengthened and the time needed to activate Kansui is reduced. Continues until the gauge reaches 0%.": "Заполнение шкалы ядовитой ауры активирует состояние ядовитой ауры. Все атаки усиливаются, а время активации «Кансуй» сокращается. Длится, пока шкала не упадёт до 0%.",
+    "Rokureichu Count": "Счётчик Рокурэйтю",
+    "A value accrued by planting Rokureichu on the opponent with certain attacks. Increases Analysis Progress Stage in proportion with the number of times planted in battle.": "Накапливается при подсаживании Рокурэйтю на врага определёнными атаками. Повышает уровень прогресса анализа пропорционально количеству подсаживаний за бой.",
+    "Analysis Progress Stage": "Уровень прогресса анализа",
+    "Normal|Stage 1|Stage 2|Stage 3": "Обычный|Этап 1|Этап 2|Этап 3",
+    "Improves with the times Rokureichu were planted. Higher stages raise the Analysis gauge more with I've Already Analysed Your Abilities! and cut Retrieve Rokureichu's cost.": "Растёт с числом подсаживаний Рокурэйтю. Более высокие этапы сильнее заполняют шкалу анализа от «Я уже проанализировал твои способности!» и снижают затраты на «Вернуть Рокурэйтю».",
+    "Spiritual Pressure Understanding Level": "Уровень понимания духовной энергии",
+    "Gabrielle": "Габриэль",
+    "Normal|Always Available|Off": "Обычный|Всегда доступно|Выкл.",
+    "At Spiritual Pressure Understanding Level 1 or above, Konpaku falling to 0 restores 3 Konpaku. Level 3 allows two revivals. Always Available never uses them up.": "При уровне понимания духовной энергии 1 или выше падение конпаку до 0 восстанавливает 3 конпаку. На 3-м уровне доступны два воскрешения. «Всегда доступно» не расходует их.",
+    "Chase Stock": "Запас погони",
+    "A gauge that fills with Cadena. Consume some of it after certain moves to use follow-up attacks or additional actions. The maximum level of Chase Stock is 4.": "Шкала, заполняемая приёмом «Кадена». Тратьте заряды после определённых приёмов на добивания и дополнительные действия. Максимум — 4 заряда.",
+    "Paint Over Gauge": "Шкала закрашивания",
+    "Futen Taisatsuryo Count": "Шкала Футэн Тайсацурё",
+    "Kaiser Gesang": "Кровь Короля",
+    "Normal|Level 0|Level 1|Level 2|Level 3|Level 4|Level 5|Level 6|Level 7|Level 8|Level 9": "Обычный|Уровень 0|Уровень 1|Уровень 2|Уровень 3|Уровень 4|Уровень 5|Уровень 6|Уровень 7|Уровень 8|Уровень 9",
+    "The Almighty": "Всемогущий",
+    "Normal|Always Ready|Spent": "Обычный|Всегда готов|Потрачен",
+    "A signature upgrade state for Ryuken Ishida. Entering Reishi Concentration State adds a Reishi Concentration Gauge and powers up your attacks. The gauge goes down over time.": "Особое усиление Рюкэна Исиды. Вход в состояние концентрации духовных частиц добавляет соответствующую шкалу и усиливает атаки. Шкала постепенно убывает со временем.",
+    "Player": "Игрок",
+    "Dummy": "Манекен",
+    "Level": "Уровень",
+    "Konpaku": "Конпаку",
+    "Reishi Gauge": "Шкала духовных частиц",
+    "Restore Defaults": "Восстановить настройки по умолчанию",
+    "Never Guard": "Не защищается",
+    "Always Guard": "Всегда защищается",
+    "Guard Only After Start": "Защита только после начала",
+    "Guard Only at Start": "Защищается только в начале",
+    "Random": "Случайно",
+    "Training Dummy": "Манекен",
+    "Forced": "Принудительно",
+    "[var 1] a rejoint le salon.": "[var 1] вошёл в комнату.",
+    "[var 1] joined the room.": "[var 1] вошёл в комнату.",
+    "[var 1] left the room.": "[var 1] покинул комнату.",
+    "Team battle Multiplayer 1v3 (3v3)": "Сетевой командный бой 1 на 3 (3 на 3)",
+    "Team battle Multiplayer 2v2": "Сетевой командный бой 2 на 2",
+    "Team battle Multiplayer 1v2 (2v2)": "Сетевой командный бой 1 на 2 (2 на 2)",
+    "Team battle 3v3": "Командный бой 3 на 3",
+    "Team battle 2v2": "Командный бой 2 на 2",
+    "Online Training": "Сетевая тренировка",
+    "Ready [ON]": "Готов [ВКЛ.]",
+    "Ready": "Готов",
+    "Rejoindre l'equipe": "Войти в команду",
+    "Join Team": "Войти в команду",
+    "Join a Team": "Войти в команду",
+    "Team": "Команда",
+    "3 characters": "3 персонажа",
+    "2 characters": "2 персонажа",
+    "1 character": "1 персонаж",
+    "The battle starts as soon as you and your opponent are both Ready.": "Бой начнётся, как только вы и ваш противник будете готовы.",
+    "Le personnage que vous jouerez en Room Match. Le Training garde le sien.": "Персонаж, которым вы будете играть в матче в комнате. Для тренировки сохраняется свой.",
+    "Start this Training again from the beginning: both characters and every gauge, state and counter as they were. Your Training Settings are kept.": "Начать тренировку заново: оба бойца, все шкалы, состояния и счётчики сбрасываются. Ваши настройки тренировки сохраняются.",
+    "Full Reset": "Полный сброс",
+    "Players": "Игроки",
+    "Multiplayer Team Battle": "Сетевой командный бой",
+    "Game Mode": "Режим игры",
+    "Motion inputs": "Классический ввод",
+    "Multiplayer team battle": "Сетевой командный бой",
+    "Normal match": "Обычный матч",
+    "Unlimited": "Без лимита",
+    "Affiche les hitbox et hurtbox que le jeu teste vraiment.\nGauche / Droite : quoi afficher. Valider : toutes les options.": "Показывает реальные хитбоксы и хёртбоксы игры.\nВлево / Вправо: что показывать. Подтвердить: все настройки.",
+    "Shows the hitboxes and hurtboxes the game really tests.\nLeft / Right: what to show. Confirm: every option.": "Показывает реальные хитбоксы и хёртбоксы игры.\nВлево / Вправо: что показывать. Подтвердить: все настройки.",
+    "Breaker Throw": "Бросок пробития",
+    "Projection brise-garde": "Бросок пробития",
+    "BREAKER THROW": "БРОСОК ПРОБИТИЯ",
+    "HOHO (PERFECT)": "ХОХО (ИДЕАЛЬНО)",
+    "HOHO ATTACK": "АТАКА ХОХО",
+    "Hakugeki": "Хакугэки",
+    "HAKUGEKI": "ХАКУГЭКИ",
+    "Kikon Move": "Приём кикон",
+    "KIKON MOVE": "ПРИЁМ КИКОН",
+    "Technique spirituelle": "Приём духовной энергии",
+    "Quick Attack": "Быстрая атака",
+    "Attaque rapide": "Быстрая атака",
+    "QUICK ATTACK": "БЫСТРАЯ АТАКА",
+    "Flash Attack": "Атака-вспышка",
+    "Attaque puissante": "Атака-вспышка",
+    "FLASH ATTACK": "АТАКА-ВСПЫШКА",
+    "Signature Move": "Коронный приём",
+    "SIGNATURE MOVE": "КОРОННЫЙ ПРИЁМ",
+    "Dash Attack": "Атака в рывке",
+    "DASH ATTACK": "АТАКА В РЫВКЕ",
+    "Breaker": "Пробитие",
+    "BREAKER": "ПРОБИТИЕ",
+    "Release": "Высвобождение",
+    "Max": "Макс.",
+    "Combo": "Комбо",
+    "Far": "Далеко",
+    "Near": "Близко",
+    "(NO COUNT)": "(НЕ В СЧЁТ)",
+    "INTANGIBLE": "НЕОСЯЗАЕМ",
+    "JUST AVOID": "ИДЕАЛЬНОЕ УКЛОНЕНИЕ",
+    "Hitbox": "Хитбокс",
+    "Hurtbox": "Хёртбокс",
+    "Off": "Выкл.",
+    "Hitboxes": "Хитбоксы",
+    "Hurtboxes": "Хёртбоксы",
+    "Both": "Оба",
+    "Display": "Отображение",
+    "Throws": "Броски",
+    "Throw reach (yellow).\nShown when Display is Hitboxes or Both.": "Дальность броска (жёлтый).\nПоказывается при режиме «Хитбоксы» или «Оба».",
+    "Projectiles": "Снаряды",
+    "Projectiles (orange).\nShown when Display is Hitboxes or Both.": "Снаряды (оранжевый).\nПоказывается при режиме «Хитбоксы» или «Оба».",
+    "Pushboxes": "Пушбоксы",
+    "Pushbox": "Пушбокс",
+    "The volumes that keep the fighters apart (dashed).\nShown when Display is Hurtboxes or Both.": "Зоны столкновения, не дающие бойцам проходить сквозь друг друга (пунктир).\nПоказывается при режиме «Хёртбоксы» или «Оба».",
+    "Contact Point": "Точка контакта",
+    "Point de contact": "Точка контакта",
+    "Where an attack meets the other body, and a star where the game puts its hit effect.\nShown when Display is Hitboxes or Both.": "Точка касания атаки с телом врага и звёздочка в месте эффекта удара.\nПоказывается при режиме «Хитбоксы» или «Оба».",
+    "Invincibility / Armor": "Неуязвимость / Броня",
+    "Invincibility, armor, guard points and counter-hit windows (INV, ARMOR, GP, CH): the ring's\ncolours, the words over the head, or both. Shown when Display is Hurtboxes or Both.": "Неуязвимость, броня, гард-поинты и окна контр-удара (метки над головой):\nцвета кольца, подписи над головой или оба варианта. При режиме «Хёртбоксы» или «Оба».",
+    "Box History": "История хитбоксов",
+    "The last 24 frames of attack reach, fading.\nShown when Display is Hitboxes or Both.": "Затухающий след зоны атаки за последние 24 кадра.\nПоказывается при режиме «Хитбоксы» или «Оба».",
+    "Step-In Marker": "Маркер шага",
+    "Where a fighter's hurtbox stood when its move began, an arrow to where the move took it,\nand how far toward the opponent. Shown when Display is Hurtboxes or Both.": "Позиция хёртбокса в начале приёма, стрелка смещения\nи пройденное расстояние к врагу. При режиме «Хёртбоксы» или «Оба».",
+    "Near-Miss Readout": "Индикатор промаха",
+    "Where 1P's picked starter would land if pressed now, measured the first time it's done.\nLeft / Right: Off or another of 1P's starters. Shown when Display is Hitboxes or Both.": "Куда достанет выбранный стартер 1P прямо сейчас (замеряется при первом применении).\nВлево / Вправо: Выкл. или другой стартер 1P. При режиме «Хитбоксы» или «Оба».",
+    "Where 2P's picked starter would land if pressed now, measured the first time it's done.\nLeft / Right: Off or another of 2P's starters. Shown when Display is Hitboxes or Both.": "Куда достанет выбранный стартер 2P прямо сейчас (замеряется при первом применении).\nВлево / Вправо: Выкл. или другой стартер 2P. При режиме «Хитбоксы» или «Оба».",
+    "A cell for every frame: startup green, active red, recovery blue, stun yellow, idle grey.\nA move with no attack (a step, a dash, shunpo): cyan while it moves or is invincible.\nShown while the display is on.": "По ячейке на кадр: стартап зелёный, активные красные, восстановление синее, стан жёлтый, простой серый.\nПриём без атаки (шаг, рывок, Хохо): голубой при движении или неуязвимости.\nПоказывается при включённом отображении.",
+    "Colours": "Цвета",
+    "Words": "Надписи",
+    "throw reach (yellow)": "дальность броска (жёлтый)",
+    "projectiles (orange)": "снаряды (оранжевый)",
+    "Reset Position": "Сбросить позицию",
+    "Replay finished": "Повтор завершён",
+    "Start Takeover": "Начать перехват",
+    "Back to the replay": "Вернуться к повтору",
+    "TAKEOVER": "ПЕРЕХВАТ",
+    "LOADING": "ЗАГРУЗКА",
+    "Takeover": "Перехват",
+    "Hold: Finish": "Удерживайте: завершить",
+    "wait for the cinematic to end": "дождитесь окончания заставки",
+    "Takeover is off for this replay": "Перехват отключён для этого повтора",
+    "View takeover": "Просмотр перехвата",
+    "Keep holding to finish": "Удерживайте для завершения",
+    "End of the replay": "Конец повтора",
+    "Let go to finish": "Отпустите для завершения",
+    "Hold to finish": "Удерживайте для завершения",
+    "Start of the replay": "Начало повтора",
+    "No checkpoint before that point": "До этой точки нет контрольных точек",
+    "Save State": "Сохранить состояние",
+    "Load State": "Загрузить состояние",
+    "None": "Нет",
+    "Action Subtitles": "Субтитры в бою",
+    "Subtitles for fighters' spoken lines (All: both players, or only P1's or P2's), their Kikon, Awakening and Fighting Spirit lines (Cinematics), the lyrics of the battle music (BGM), or a fighter's line with the lyric beneath it (+ BGM).": "Субтитры реплик бойцов (Все: оба игрока, либо только P1 или P2), фраз кикона, пробуждения и боевого духа (Заставки), текста боевой музыки (Музыка) или реплики бойца вместе с текстом песни под ней (+ Музыка).",
+    "Event Battle Difficulty": "Сложность боёв в событиях",
+    "Default": "По умолчанию",
+    "Team 2": "Команда 2",
+    "Team 1": "Команда 1",
+    "Reborn": "Реборн",
+    "Cinematics": "Заставки",
+    "BGM": "Музыка",
+    "Normal": "Обычная",
+    "Easy": "Лёгкая",
+    "Framedata": "Фреймдата",
+    "Toggle the display of frame data.": "Включить или отключить отображение фреймдаты.",
+    "Startup : --": "Стартап : --",
+    "Active : ...": "Активные : ...",
+    "Active : --": "Активные : --",
+    "Recovery : ...": "Восстановление : ...",
+    "Recovery : --": "Восстановление : --",
+    "Block": "Блок",
+    "Hit": "Хит",
+    "Advantage : ...": "Преимущество : ...",
+    "Advantage : -- (Movement)": "Преимущество : -- (Движение)",
+    "Advantage : -- (Whiff)": "Преимущество : -- (Вифф)",
+    "Advantage : --": "Преимущество : --",
+    "Fighting Spirit : --": "Боевой дух : --",
+    "Combo Fighting Spirit : --": "Боевой дух комбо : --",
+    "Spiritual Power : --": "Дух. энергия : --",
+    "Combo Spiritual Power : --": "Дух. энергия комбо : --",
+    "Same pool: you can see each other's rooms.": "Один пул: вы видите комнаты друг друга.",
+    "Newer build than yours: you update.": "Сборка новее вашей: обновитесь вы.",
+    "Older build than yours: they update.": "Сборка старше вашей: обновиться нужно им.",
+    "Same build time, different files.": "То же время сборки, но файлы отличаются.",
+    "The codes differ, the fingerprints do not (a list was cut).": "Коды отличаются, но отпечатки совпадают (список был обрезан).",
+    "Their game plays under an old code: they start the game from the launcher.": "Их игра запущена со старым кодом: пусть запустят её через лаунчер.",
+    " (Their online.dll is older and says no more.)": " (У них более старый сетевой модуль, подробности недоступны.)",
+    "Another game version (the exe differs): both update the game in Steam.": "Другая версия игры (exe отличается): обоим нужно обновиться в Steam.",
+    "Players Online": "Игроков в сети",
+    "Not connected to Steam": "Нет подключения к Steam",
+    "Counting is off this session": "Подсчёт отключён в этой сессии",
+    "Waiting for Steam to answer": "Ожидание ответа от Steam",
+    "Ranked": "Ранговые",
+    "Free": "Свободные",
+    "<color 000001>Mouse 4</color>": "<color 000001>Мышь 4</color>",
+    "<color 000001>Mouse 5</color>": "<color 000001>Мышь 5</color>",
+    "Rapid Reverse": "Быстрое обратное действие",
+    "Joystick": "Джойстик",
+    "Gamepad": "Геймпад",
+    "Training Mode Recording Options": "Настройки записи в режиме тренировки",
+    "ReBalance of Souls - Maintenance": "ReBalance of Souls — Техработы",
+    "Back": "Назад",
+    "Experience unique side-stories set both in-canon and out-of-canon and unlock brand new Costumes and Reborn characters; clear the final pin in the series to obtain an Event's reward. Past events are logged here, so none are ever missed.": "Пройдите побочные истории - канонические и альтернативные - и откройте новые костюмы и возрождённых персонажей; завершите финал цепочки ради награды. Прошлые события хранятся здесь - ничего не пропустите.",
+    "DLC REQUIRED": "ТРЕБУЕТСЯ DLC",
+    "DROPS:": "ДОБЫЧА:",
+    "START": "СТАРТ",
+    "SOUND": "ЗВУК",
+    "Sound Effects": "Звуковые эффекты",
+    "Text Sound": "Звук текста",
+    "Textbox": "Окно текста",
+    "Sound in Adventure's dialogue: encounters, locations and Event stories.": "Звук в диалогах Приключения: во встречах, локациях и историях событий.",
+    "Kept for every run. The map and the fights keep their sound.": "Сохраняется для всех забегов. Звук на карте и в боях остаётся без изменений.",
+    "Restores 100% HP.": "Восстанавливает 100% здоровья.",
+    "Restores 100%% HP.": "Восстанавливает 100%% здоровья.",
+    "2D Battle": "2D-бой",
+    "(no reward)": "(без награды)",
+    "KO'd": "Выбыл",
+    "replaces it": "перезапишет его",
+    "keeps this run": "запишет этот забег",
+    "a Soul Crystal": "Кристалл души",
+    "an Ally Talisman": "Талисман союзника",
+    "Fishbone D": "Фишбон",
+    "On": "Вкл.",
+    "Hard": "Сложная",
+    "Up": "Вверх",
+    "Down": "Вниз",
+    "Left": "Влево",
+    "Right": "Вправо",
+    "NPC": "НИП",
+    "[ps5_Decide] Continue|~[pc_M1] Click": "[ps5_Decide] Далее|~[pc_M1] Клик",
+    "[ps5_Decide] OK|~[pc_M1] Click": "[ps5_Decide] ОК|~[pc_M1] Клик",
+    "[ps5_Lupdown]/[ps5_Dupdown] Select|[ps5_Decide] OK|[ps5_Cancel] Back|~[pc_M1] Click": "[ps5_Lupdown]/[ps5_Dupdown] Выбор|[ps5_Decide] ОК|[ps5_Cancel] Назад|~[pc_M1] Клик",
+    "[ps5_Lupdown]/[ps5_Dupdown] Select|[ps5_Decide] Change|[ps5_Cancel] Back|~[pc_M1] Click": "[ps5_Lupdown]/[ps5_Dupdown] Выбор|[ps5_Decide] Изменить|[ps5_Cancel] Назад|~[pc_M1] Клик",
+    "[ps5_Lleftright]/[ps5_Dleftright] Select|[ps5_Decide] Answer|~[pc_M1] Hover / Click": "[ps5_Lleftright]/[ps5_Dleftright] Выбор|[ps5_Decide] Ответить|~[pc_M1] Навести / Клик",
+    "[ps5_Lleftright]/[ps5_Dleftright] Course|[ps5_Decide] Start|[ps5_Cancel] Back|~[pc_M1] Click": "[ps5_Lleftright]/[ps5_Dleftright] Маршрут|[ps5_Decide] Старт|[ps5_Cancel] Назад|~[pc_M1] Клик",
+    "[ps5_Lupdown]/[ps5_Dupdown] Scroll|[ps5_L1] Close": "[ps5_Lupdown]/[ps5_Dupdown] Прокрутка|[ps5_L1] Закрыть",
+    "[ps5_Lupdown]/[ps5_Dupdown] Scroll|[ps5_R1] Close": "[ps5_Lupdown]/[ps5_Dupdown] Прокрутка|[ps5_R1] Закрыть",
+    "[ps5_R1] Run Menu": "[ps5_R1] Меню забега",
+    "|[ps5_L1] Log": "|[ps5_L1] Журнал",
+    "|[ps5_R1] Skip": "|[ps5_R1] Пропуск",
+    "The Fourth Division's Lieutenant": "Лейтенант 4-го отряда",
+    "Toshiro Hitsugaya's First Holloween": "Первый Пустоуин Тосиро Хицугаи",
+    "One Thousand Years Ago": "Тысячу лет назад",
+    "The Ceaseless Hunger": "Неутолимый голод",
+    "A Doctor's Condition": "Условие врача",
+    "The Fourth Division's Day Off": "Выходной 4-го отряда",
+    "Captains": "Капитаны",
+    "Soul Society": "Сообщество Душ",
+    "Espada": "Эспада",
+    "Ichigo's Journey": "Путь Ичиго",
+    "The Five Special War Threats": "Пять особых военных угроз",
+    "KD": "Нокдаун",
+    "Whiff": "Вифф",
+    "Movement": "Движение",
+    "HIT": "ХИТ",
+    "BLOCK": "БЛОК",
+    "WHIFF": "ВИФФ",
+    "Hitbox Display": "Отображение хитбоксов",
+    "Always On": "Всегда вкл.",
+    "Reach 1P": "Дальность 1P",
+    "Reach 2P": "Дальность 2P",
+    "Hohô Attack": "Атака Хохо",
+    "Hohô (perfect)": "Хохо (идеально)",
+    "SP Move": "Приём духовной энергии",
+    "SP MOVE": "ПРИЁМ ДУХОВНОЙ ЭНЕРГИИ",
+    "What the display shows: Hitboxes (the attack side), Hurtboxes (the hurt side) or Both.\nThe same switch as the pause menu's Hitbox Display row.": "Что показывать: хитбоксы (зоны атаки), хёртбоксы (зоны попадания) или оба варианта.\nТа же настройка, что и строка «Отображение хитбоксов» в меню паузы.",
+    "How near each attack came, by the game's own test: SHORT (too far by) or IN (room to spare).\nShown when Display is Hitboxes or Both.": "Насколько близко прошла атака по расчётам игры: НЕДОЛЁТ (не хватило дистанции) или В ЗОНЕ (с запасом).\nПоказывается при режиме «Хитбоксы» или «Оба».",
+    "Adjust the difficulty of Adventure Mode's Events.\nNormal: your health, Konpaku, Fighting Spirit, SP and Reverse carry over from one fight to the next.\nEasy: after every fight your health and Konpaku are restored to full, and your SP and Reverse are filled to their maximum.": "Настройка сложности событий в режиме «Приключение».\nОбычная: ваше здоровье, конпаку, боевой дух, духовная энергия и обратная шкала переносятся из боя в бой.\nЛёгкая: после каждого боя здоровье и конпаку восстанавливаются полностью, а духовная энергия и обратная шкала заполняются до максимума.",
+    "All (P1 + P2)": "Все (P1 + P2)",
+    "All (P1 + P2) + BGM": "Все (P1 + P2) + Музыка",
+    "All (P1)": "Все (P1)",
+    "All (P1) + BGM": "Все (P1) + Музыка",
+    "All (P2)": "Все (P2)",
+    "All (P2) + BGM": "Все (P2) + Музыка",
+    "Cinematics + BGM": "Заставки + Музыка",
+    "Fighting Spirit increases over time from the start of battle, activating this when it maxes out. Sosuke Aizen changes form; Inexhaustible Spiritual Power is negated during it.": "Боевой дух растёт со временем с начала боя и активирует эту фазу при полном заполнении. Соскэ Айдзэн меняет форму; Неиссякающая духовная сила в это время не действует.",
+    "Icons added by each use of Futen Taisatsuryo: Eisho. More Eisho uses enhance the effects of Painted Over State; the icons change at the higher counts.": "Значки, добавляемые при каждом применении «Футэн Тайсацурё: Эйсё». Чем больше применений Эйсё, тем сильнее эффекты «закрашенного состояния»; на высоких значениях значки меняются.",
+    "Landing a hit fills the Aura Gauge; when it is more than half full you enter a strengthened state with more power and hits. Reduced over time, faster the more Reiatsu you have.": "Попадания заполняют шкалу ауры; при заполнении более чем наполовину вы входите в усиленное состояние с повышенным уроном и числом ударов. Со временем шкала убывает — тем быстрее, чем выше запас духовной энергии.",
+    "Levels up with the Wabisuke Count, from the slashes landed with Wabisuke; the row holds that count. The higher the level, the more enemy movement is slowed and the more Konpaku Tenran destroys.": "Повышается вместе со счётчиком Вабискэ от попаданий клинком; эта строка фиксирует счётчик. Чем выше уровень, тем сильнее замедляется враг и тем больше конпаку уничтожает «Тэнран».",
+    "Raised by Retrieve Rokureichu and I've Already Analysed Your Abilities!. Its main powers come after Awakening; it also reduces Reishi damage taken in Normal State.": "Повышается приёмами «Вернуть Рокурэйтю» и «Я уже проанализировал твои способности!». Основная сила раскрывается после пробуждения, а в обычном состоянии снижает получаемый урон по духовным частицам.",
+    "Released after fully unlocking Kaiser Gesang. Lets him automatically avoid one opponent attack (with exceptions, such as Breakers); it works once, and can negate Konpaku loss from Kikon Moves.": "Открывается после полной разблокировки «Крови Короля». Позволяет автоматически уклониться от одной атаки противника (кроме, например, пробитий); срабатывает один раз и способен отменить потерю конпаку от приёмов кикон.",
+    "Renji Abarai's Giant Awakening. It lasts 40 seconds after the transformation, then leaves him in a Weakened State. Never Ends holds the timer; End Now runs it out at once.": "Гигантское пробуждение Рэндзи Абараи. Длится 40 секунд после превращения, затем переводит его в ослабленное состояние. «Бесконечно» останавливает таймер; «Завершить» сбрасывает его сразу.",
+    "Sajin Komamura's Giant Awakening. It lasts 40 seconds after the transformation, then leaves him in a Weakened State. Never Ends holds the timer; End Now runs it out at once.": "Гигантское пробуждение Сэйдзина Комамуры. Длится 40 секунд после превращения, затем переводит его в ослабленное состояние. «Бесконечно» останавливает таймер; «Завершить» сбрасывает его сразу.",
+    "Sealed Senbonzakura emphasizes close- to mid-range combat; Released Senbonzakura is suited for mid- to long-range combat. You can switch between the two states as the situation warrants.": "Запечатанная Сэнбондзакура ориентирована на ближнюю и среднюю дистанцию; высвобожденная Сэнбондзакура — на среднюю и дальнюю. Вы можете переключаться между ними по ситуации.",
+    "Shows how many unlocks remain until Yhwach reaches his true power. Auswahlen and Awakening unlock one action each; eight actions, including his Reverse Actions, unlock in a fixed order.": "Показывает, сколько этапов осталось до обретения Яхве истинной мощи. «Аусвелен» и пробуждение открывают по одному действию; восемь действий, включая обратные действия, открываются в строгом порядке.",
+    "When full it puts the opponent into Painted Over State, reducing their damage dealt and increasing damage taken; the gauge then empties and resets over time.": "При заполнении переводит врага в «закрашенное состояние», снижая его урон и увеличивая получаемый им урон; затем шкала постепенно обнуляется.",
+    "Zangetsu's Spiritual Pressure Move 1 power-up. Always On keeps the state up; No Cooldown removes the 35-second wait before it can be used again.": "Усиление от приёма духовной энергии 1 Дзангэцу. «Всегда вкл.» удерживает состояние активным; «Без отката» убирает 35-секундную перезарядку.",
+    "Normal|Infinite|Empty": "Обычный|Бесконечно|Пусто",
+    "Normal|Minimum|Maximum": "Обычный|Минимум|Максимум",
+    "Normal|Released|Sealed": "Обычный|Высвобождена|Запечатана",
+    "Normal|0|1|2": "Обычный|0|1|2",
+    "Normal|0|1|2|3": "Обычный|0|1|2|3",
+    "Normal|0|1|2|3|4": "Обычный|0|1|2|3|4",
+    "Normal|0|1|2|3|4|5": "Обычный|0|1|2|3|4|5",
+    "Normal|0|1|2|3|4|5|6": "Обычный|0|1|2|3|4|5|6",
+    "Normal|0|5|10|15|20": "Обычный|0|5|10|15|20",
+    "Normal|0|10|20|30|50|100": "Обычный|0|10|20|30|50|100",
+    "2D Camera": "2D-камера",
+    "Hidden First Pick": "Скрытый первый выбор",
+    "Multiplayer 2v2": "Сетевой 2 на 2",
+    "The character you play in the room match. The Training keeps its own.": "Персонаж, которым вы играете в матче в комнате. В тренировке сохраняется свой.",
+    "Camera": "Камера",
+    "Squad (3v3 Team battle)": "Отряды (командный бой 3 на 3)",
+    "Save a video of every room match: always, never, or ask at the end of each game.": "Сохранять видео каждого матча в комнате: всегда, никогда или спрашивать в конце боя.",
+    "The takeover could not start": "Не удалось запустить перехват",
+    "Takeover P1": "Перехват P1",
+    "Takeover P2": "Перехват P2",
+    "Seek 5 s": "Перемотка 5 с",
+    "   (Paused)": "   (Пауза)",
+    "   PAUSED": "   ПАУЗА",
+    "   END": "   КОНЕЦ",
+    "      Next: ": "      Далее: ",
+    "Fighters:": "Бойцы:",
+    "Players:": "Игроки:",
+    "Stage:": "Арена:",
+    "Length:": "Длительность:",
+    "Match:": "Матч:",
+    "Recorded:": "Записано:",
+    "Notes:": "Заметки:",
+    "FS Generation": "Прирост БД",
+    "SP Generation": "Прирост ДЭ",
+    "Dodged!": "Уклонение!",
+    "Strike Back on the whiffed mash": "Ответный удар по промаху на мэше",
+    "OK": "ОК",
+    "<scale 65%><rep pc_N></scale><scale 50%>Notes</scale> ": "<scale 65%><rep pc_N></scale><scale 50%>Заметки</scale> ",
+    "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Select</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Next page</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Previous page</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Return</scale>": "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Выбрать</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>След. стр.</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Пред. стр.</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Назад</scale>",
+    "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Select</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Open</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Hitboxes</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Return</scale>": "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Выбрать</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Открыть</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Хитбоксы</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Назад</scale>",
+    "Back 5 s": "Назад 5 с",
+    "Start": "Старт",
+    "Touchpad": "Тачпад",
+    "Cross": "Крест",
+    "Counting...": "Подсчёт...",
+    "Game files changed: start from the launcher": "Файлы игры изменены: запустите через лаунчер",
+    "on your patch": "на вашем патче",
+    "Hover / Click": "Навести / Клик",
+    "Click": "Клик",
+    "Answer": "Ответить",
+    "Change": "Изменить",
+    "Collection": "Коллекция",
+    "Course": "Маршрут",
+    "Equip / Remove": "Надеть / Снять",
+    "Event": "Событие",
+    "Go": "Вперёд",
+    "Log": "Журнал",
+    "Plain Versus": "Обычный бой",
+    "Realm": "Мир",
+    "Route": "Маршрут",
+    "Row": "Строка",
+    "Run Menu": "Меню забега",
+    "Scroll": "Прокрутка",
+    "Skip": "Пропустить",
+    "Step through": "Войти",
+    "Use this seed": "Выбрать сид",
+    "Drops": "Добыча",
+    "Type": "Ввод",
+    "[0-9]/[A-F] Type": "[0-9]/[A-F] Ввод",
+    "~[0-9]/[A-F] Type": "~[0-9]/[A-F] Ввод",
+    "takeover / back": "перехват / назад",
+    " / Delayed": " / С задержкой",
+    "Sound": "Звук",
+    "Music": "Музыка",
+    "Officer": "Офицер",
+    "ON": "ВКЛ.",
+    "OFF": "ВЫКЛ.",
+    "Dangai": "Дангай",
+    "Schatten": "Шаттен",
+    "Shadow": "Тень",
+    "Nemu Kurotsuchi": "Нэму Куроцути",
+    "foe": "враг",
+    "EVENT CLEARED": "СОБЫТИЕ ПРОЙДЕНО",
+    "Event cleared": "Событие пройдено",
+    "Event Cleared": "Событие пройдено",
+    "At the way in": "У входа",
+    " + Restoration Talisman": " + Талисман восстановления",
+    ", iron guard": ", железная защита",
+    ", Awakening sealed": ", пробуждение запечатано",
+    "??? (Senkaimon)": "??? (Сэнкаймон)",
+    "??? (Garganta)": "??? (Гарганта)",
+    "??? (Dangai)": "??? (Дангай)",
+    "??? (Schatten Bereich)": "??? (Шаттен Берайх)",
+    "??? (Shadow Portal)": "??? (Теневой портал)",
+    "Music: On": "Музыка: Вкл.",
+    "Music: Off": "Музыка: Выкл.",
+    "Text Sound: On": "Текст: Вкл.",
+    "Text Sound: Off": "Текст: Выкл.",
+    "Sound Effects: On": "Эффекты: Вкл.",
+    "Sound Effects: Off": "Эффекты: Выкл.",
+    "Jidanbo Ikkanzaka": "Дзиданбо Иккандзака",
+    "??? (Bankai)": "??? (банкай)",
+    "Momo Hinamori": "Момо Хинамори",
+    "Hiyori Sarugaki (Visored)": "Хиёри Саругаки (Вайзард)",
+    "Ryuken Ishida (Story)": "Рюкэн Исида (Сюжет)",
+    "Di Roy Rinker": "Ди Рой Ринкер",
+    "Edrad Liones (Resurreccion)": "Эдрад Лионес (ресуррексион)",
+    "Shawlong Koufang (Resurreccion)": "Шаулун Коуфан (ресуррексион)",
+    "Luppi Antenor (Resurreccion)": "Луппи Антенор (ресуррексион)",
+    "Yammy Llargo": "Ямми Льярго",
+    "Yammy Llargo (Resurreccion)": "Ямми Льярго (ресуррексион)",
+    "Yammy Llargo (Resurreccion, Second Form)": "Ямми Льярго (ресуррексион, вторая форма)",
+    "Dordoni (Resurreccion)": "Дордони (ресуррексион)",
+    "Gantenbainne (Resurreccion)": "Гантенбейн (ресуррексион)",
+    "Cirucci Sanderwicci (Resurreccion)": "Чируччи Сандервиччи (ресуррексион)",
+    "Zommari Rureaux (Resurreccion)": "Зоммари Леру (ресуррексион)",
+    "Rudbornn Chelute": "Рудобон Челют",
+    "Abirama Redder (Resurreccion)": "Абирама Реддер (ресуррексион)",
+    "Ayon": "Айон",
+    "Barragan Luisenbarn (Resurreccion)": "Барагган Луизенбарн (ресуррексион)",
+    "Kaname Tosen (Resurreccion)": "Канамэ Тосэн (ресуррексион)",
+    "Zangetsu (Final Getsuga)": "Дзангэцу (последний Гецуга)",
+    "Sosuke Aizen (Transcended)": "Соскэ Айдзэн (Возвысившийся)",
+    "Blade Ripper": "Терзатель клинков",
+    "Exequias Arrancar": "Арранкар-экзекиас",
+    "Soul Reaper (Officer)": "Синигами (офицер)",
+    "Soul Reaper (Female)": "Синигами (женщина)",
+    "Choe Neng Poww": "Чо Нэн По",
+    "Cirucci Sanderwicci": "Чируччи Сандервиччи",
+    "Cyan Sung-Sun": "Циан Сун-Сун",
+    "Dondochakka Birstanne": "Дондочакка Бирстан",
+    "Dordoni Alessandro Del Socaccio": "Дордони Алессандро дель Сокаччио",
+    "Edrad Liones": "Эдрад Лионес",
+    "Emilou Apacci": "Эмилу Апаччи",
+    "Franceska Mila Rose": "Франческа Мила Роза",
+    "Ganju Shiba": "Гандзю Сиба",
+    "Gantenbainne Mosqueda": "Гантенбейн Москеда",
+    "Grand Fisher (Arrancar)": "Гранд Фишер (арранкар)",
+    "Hachigen Ushoda": "Хатигэн Усёда",
+    "Hanataro Yamada": "Ханатаро Ямада",
+    "Jushiro Ukitake": "Дзюсиро Укитакэ",
+    "Kon": "Кон",
+    "Lumina": "Люмина",
+    "Luppi Antenor": "Луппи Антенор",
+    "Marechiyo Omaeda": "Марэтиё Омаэда",
+    "Masaki Kurosaki (Lure)": "Масаки Куросаки (приманка)",
+    "Nanao Ise": "Нанао Исэ",
+    "Nel Tu": "Нелл Ту",
+    "Pesche Guatiche": "Пеше Гатише",
+    "Shawlong Koufang": "Шаулун Коуфан",
+    "Stealth Force Member": "Боец Службы разведки",
+    "Tensa Zangetsu": "Тэнса Дзангэцу",
+    "Tetsuzaemon Iba": "Тэцудзаэмон Иба",
+    "Verona": "Верона",
+    "Wonderweiss Margela": "Вандервайс Марджела",
+    "Wonderweiss Margela (Resurreccion)": "Вандервайс Марджела (ресуррексион)",
+    "Yachiru Kusajishi": "Ятиру Кусадзиси",
+    "Yoruichi (Cat)": "Ёруити (кот)",
+    "Zabimaru": "Дзабимару",
+    "??? (Fully-Hollowfied)": "??? (полная пустофикация)",
+    "Zommari Rureaux": "Зоммари Леру",
+    "Rudbornn": "Рудобон",
+    "Rudobon": "Рудобон",
+    "Rudobon (Subordinate)": "Рудобон (подчинённый)",
+    "Coyote Stark": "Койот Старк",
+    "Starrk": "Старк",
+    "Tier Harribel": "Тия Харрибэл",
+    "Harribel": "Харрибэл",
+    "Barragan": "Барагган",
+    "Baraggan Louisenbairn": "Барагган Луизенбарн",
+    "Wonderweiss": "Вандервайс",
+    "Zommari": "Зоммари",
+    "Luppi": "Луппи",
+    "Shawlong": "Шаулун",
+    "Shawlong Qufang": "Шаулун Коуфан",
+    "Edrad": "Эдрад",
+    "Abirama": "Абирама",
+    "Abirama Redder": "Абирама Реддер",
+    "Di Roy": "Ди Рой",
+    "Diroy Rinker": "Ди Рой Ринкер",
+    "D Roy": "Ди Рой",
+    "Yammy": "Ямми",
+    "Jidanbo": "Дзиданбо",
+    "Nnoitra": "Ннойтора",
+    "Nnoitra Gilga": "Ннойтора Дзируга",
+    "Ulquiorra Shifar": "Улькиорра Сифер",
+    "Szayelaporro Grantz": "Заэляпорро Гранц",
+    "Grimmjow Jeagerjaques": "Гриммджоу Джагерджак",
+    "Aaroniero Aaruruerie": "Аарониро Арруруэри",
+    "Lilinette": "Лилинетт",
+    "Lilynette": "Лилинетт",
+    "Lilinette Gingerback": "Лилинетт Джинджербак",
+    "Lilynette Gingerback": "Лилинетт Джинджербак",
+    "Lilynette Gingerbuck": "Лилинетт Джинджербак",
+    "Isshin Kurosaki": "Иссин Куросаки",
+    "Isshin Shiba": "Иссин Сиба",
+    "Yachiru Unohana": "Ятиру Унохана",
+    "Zangetsu (Fused)": "Дзангэцу (слияние)",
+    "White Ichigo": "Белый Ичиго",
+    "White Ichigo (Bankai)": "Белый Ичиго (банкай)",
+    "Pesche": "Пеше",
+    "Dondochakka": "Дондочакка",
+    "Kukaku Shiba": "Кукаку Сиба",
+    "Kensei Muguruma": "Кэнсэй Мугурума",
+    "Lisa Yadomaru": "Лиза Ядомару",
+    "Mashiro Kuna": "Масиро Куна",
+    "Chojiro Sasakibe": "Тёдзиро Сасакибэ",
+    "Kiyone Kotetsu": "Киёнэ Котэцу",
+    "Tessai Tsukabishi": "Тэссай Цукабиси",
+    "Karin Kurosaki": "Карин Куросаки",
+    "Yuzu Kurosaki": "Юдзу Куросаки",
+    "Masaki Kurosaki": "Масаки Куросаки",
+    "Tatsuki Arisawa": "Тацуки Арисава",
+    "Keigo Asano": "Кэйго Асано",
+    "Mizuiro Kojima": "Мидзуиро Кодзима",
+    "Don Kanonji": "Дон Канондзи",
+    "Ururu Tsumugiya": "Уруру Цумугия",
+    "Jinta Hanakari": "Дзинта Ханакари",
+    "Tournament mode": "Турнирный режим"
+  },
+  "templates": [
+    {
+      "pattern": "Page %d/%d   (Confirm: next page)",
+      "ru": "Стр. %d/%d   (Подтвердить: след. стр.)",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Page %d/%d   (Confirmer : page suivante)",
+      "ru": "Стр. %d/%d   (Подтвердить: след. стр.)",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "No replays yet.\n\nRoom matches are saved in\n%s\n\nTurn it on in Options > Game > Save replays.",
+      "ru": "Повторов пока нет.\n\nМатчи в комнате сохраняются в\n%s\n\nВключите в меню Настройки > Игра > Сохранять повторы.",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "<scale 65%%>[ps5_Lstick_alt]</scale><scale 50%%>/</scale><scale 65%%>[ps5_Dall_alt]</scale><scale 50%%>Select</scale> <scale 65%%>[ps5_Decide_alt]</scale><scale 50%%>View</scale> <scale 65%%>[ps5_Cancel_alt]</scale><scale 50%%>Return</scale>",
+      "ru": "<scale 65%%>[ps5_Lstick_alt]</scale><scale 50%%>/</scale><scale 65%%>[ps5_Dall_alt]</scale><scale 50%%>Выбрать</scale> <scale 65%%>[ps5_Decide_alt]</scale><scale 50%%>Просмотр</scale> <scale 65%%>[ps5_Cancel_alt]</scale><scale 50%%>Назад</scale>",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Delete this replay?\n%s",
+      "ru": "Удалить этот повтор?\n%s",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Supprimer ce replay ?\n%s",
+      "ru": "Удалить этот повтор?\n%s",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Takeover: loading %d %%",
+      "ru": "Перехват: загрузка %d %%",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Brings %s into your party for this fight. Used up when the fight starts.",
+      "ru": "Призывает %s в ваш отряд на этот бой. Расходуется в начале боя.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Brings %s into your party for this fight. Used up when",
+      "ru": "Призывает %s в отряд на этот бой. Расходуется в бою.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Brings %s into your party for the next fight. Used up when that fight starts.",
+      "ru": "Призывает %s в ваш отряд на следующий бой. Расходуется в начале боя.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Brings %s into your party for the next fight. Used up when",
+      "ru": "Призывает %s в отряд на след. бой. Расходуется в бою.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Brings %s into your party for one fight.",
+      "ru": "Призывает %s в ваш отряд на один бой.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "TIME ATTACK %s CLEAR  %s",
+      "ru": "БОЙ НА ВРЕМЯ %s ПРОЙДЕН  %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Ally Talisman - %s",
+      "ru": "Талисман союзника - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "+ Ally Talisman - %s",
+      "ru": "+ Талисман союзника - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Soul Crystal %d",
+      "ru": "Кристалл души %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Soul Crystals %d/4",
+      "ru": "Кристаллы души %d/4",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Requires the %s DLC. Events never lend out a DLC character, so this Event unlocks once the %s DLC is purchased and installed on Steam.",
+      "ru": "Требуется дополнение %s. События не выдают DLC-бойцов во временное пользование, поэтому это событие откроется после покупки и установки дополнения %s в Steam.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s fights by Kikon and Konpaku rules of his own, so he cannot set out on an Adventure.",
+      "ru": "%s сражается по особым правилам кикона и конпаку, поэтому он не может отправиться в Приключение.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Fight -- step %d of %d",
+      "ru": "Бой - шаг %d из %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Choose your way in  |  %s: into %s",
+      "ru": "Выберите путь  |  %s: в %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "|  On the way: %s -- a free stop, no step",
+      "ru": "|  По пути: %s - свободная остановка, без шага",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sNothing to trade",
+      "ru": "%sНечего обменять",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sno talisman to lose",
+      "ru": "%sнет талисмана для потери",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sno crystal to lose",
+      "ru": "%sнет кристалла для потери",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sThey are gone for good",
+      "ru": "%sОни потеряны навсегда",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sEvery talisman and crystal lost",
+      "ru": "%sВсе талисманы и кристаллы потеряны",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sSP full for the next fight",
+      "ru": "%sДуховная энергия полна на следующий бой",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sReverse full for the next fight",
+      "ru": "%sОбратная шкала полна на следующий бой",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sA blessing for the fights ahead",
+      "ru": "%sБлагословение на грядущие бои",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%sKonpaku set to %d",
+      "ru": "%sКонпаку установлено: %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Adventure Endless, depth %d",
+      "ru": "Бесконечное приключение, глубина %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Adventure Lv%u",
+      "ru": "Приключение ур. %u",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Boss Rush. Boss %d of %d next.",
+      "ru": "Натиск боссов. Далее босс %d из %d.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Seed %08X: take a way in to draw its route.",
+      "ru": "Сид %08X: выберите вход, чтобы проложить маршрут.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Personnage du Room Match : %s",
+      "ru": "Персонаж матча в комнате: %s",
+      "dll": "roomtrain.dll"
+    },
+    {
+      "pattern": "Room Match Character: %s",
+      "ru": "Персонаж матча в комнате: %s",
+      "dll": "roomtrain.dll"
+    },
+    {
+      "pattern": "Affichage des hitbox : %s",
+      "ru": "Отображение хитбоксов: %s",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "Hitbox Display: %s",
+      "ru": "Отображение хитбоксов: %s",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "Back to %s",
+      "ru": "Вернуться к %s",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "Back unavailable: %s",
+      "ru": "Возврат недоступен: %s",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "Seek stopped at %s",
+      "ru": "Перемотка остановлена на %s",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "Back failed: %s - P%u is still yours",
+      "ru": "Ошибка возврата: %s — Игрок %u всё ещё под вашим управлением",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "Fighting Spirit : %s",
+      "ru": "Боевой дух : %s",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Combo Fighting Spirit : %s",
+      "ru": "Боевой дух комбо : %s",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Spiritual Power : %s",
+      "ru": "Дух. энергия : %s",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Combo Spiritual Power : %s",
+      "ru": "Дух. энергия комбо : %s",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Another version: %s (yours: %s).",
+      "ru": "Другая версия: %s (у вас: %s).",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Another game mode: %s (yours: %s).",
+      "ru": "Другой режим игры: %s (у вас: %s).",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "%sgame data (%s)",
+      "ru": "%sданные игры (%s)",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Older build: %s differs. They update.",
+      "ru": "Сборка старше: %s отличается. Обновиться нужно им.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Older build: %s differ. They update.",
+      "ru": "Сборка старше: %s отличаются. Обновиться нужно им.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Older build: %s differ%s. They update.",
+      "ru": "Сборка старше: отличия в %s%s. Обновиться нужно им.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Newer build: %s differs. You update.",
+      "ru": "Сборка новее: %s отличается. Обновитесь вы.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Newer build: %s differ. You update.",
+      "ru": "Сборка новее: %s отличаются. Обновитесь вы.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Newer build: %s differ%s. You update.",
+      "ru": "Сборка новее: отличия в %s%s. Обновитесь вы.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Same build, different files: %s.",
+      "ru": "Та же сборка, отличаются файлы: %s.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Launcher options differ: %s.",
+      "ru": "Настройки лаунчера отличаются: %s.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Launcher options differ too: %s.",
+      "ru": "Настройки лаунчера тоже отличаются: %s.",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "and %d more",
+      "ru": "и ещё %d",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Cleared %d / %d",
+      "ru": "Пройдено %d / %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d%% complete",
+      "ru": "Выполнено %d%%",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d pins",
+      "ru": "Точек: %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d / %d pins",
+      "ru": "Точек: %d / %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d pins   |   %s",
+      "ru": "Точек: %d   |   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ACTIVE   |   %s",
+      "ru": "АКТИВНО   |   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "CLEARED   |   %s",
+      "ru": "ПРОЙДЕНО   |   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ARCHIVED   |   %s",
+      "ru": "В АРХИВЕ   |   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "LOCKED   |   %s",
+      "ru": "ЗАБЛОКИРОВАНО   |   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "LEVEL %d",
+      "ru": "УРОВЕНЬ %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Lv%d - %s",
+      "ru": "Ур. %d - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Endless %d - %s",
+      "ru": "Бесконечный %d - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Endless - %s",
+      "ru": "Бесконечный - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Test Route - %s",
+      "ru": "Тестовый маршрут - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Lv%d",
+      "ru": "Ур.%d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Adventure Lv%d",
+      "ru": "Приключение ур. %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Endless %d",
+      "ru": "Бесконечный %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Step %d/%d  %s  %s: %s",
+      "ru": "Шаг %d/%d  %s  %s: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Step %d/%d  %s\n%s: %s",
+      "ru": "Шаг %d/%d  %s\n%s: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Step %d/%d  %s",
+      "ru": "Шаг %d/%d  %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Step %d/%d",
+      "ru": "Шаг %d/%d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d / 4 equipped",
+      "ru": "Надето: %d / 4",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d Pin%s Cleared  %s  %s: %s",
+      "ru": "Пройдено точек: %d%s  %s  %s: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d Pin%s Cleared  %s\n%s: %s",
+      "ru": "Пройдено точек: %d%s  %s\n%s: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d Pin%s Cleared  %s",
+      "ru": "Пройдено точек: %d%s  %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%d Pin%s Cleared",
+      "ru": "Пройдено точек: %d%s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ADVENTURE ENDLESS   %d Pin%s Cleared   %s",
+      "ru": "БЕСКОНЕЧНОЕ ПРИКЛЮЧЕНИЕ   Пройдено точек: %d%s   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ADVENTURE Lv%d   %d/%d   %s",
+      "ru": "ПРИКЛЮЧЕНИЕ УР. %d   %d/%d   %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ADVENTURE Lv%d  Step %d/%d, %d fights won",
+      "ru": "ПРИКЛЮЧЕНИЕ УР. %d  Шаг %d/%d, побед: %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ADVENTURE Lv%d CLEAR",
+      "ru": "ПРИКЛЮЧЕНИЕ УР. %d ПРОЙДЕНО",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ADVENTURE Lv%d CLEAR. LEVEL %d unlocked",
+      "ru": "ПРИКЛЮЧЕНИЕ УР. %d ПРОЙДЕНО. Открыт УРОВЕНЬ %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "ENDLESS  %d Pins Cleared, %d fights won (best %d)",
+      "ru": "БЕСКОНЕЧНЫЙ  Пройдено точек: %d, побед: %d (рекорд: %d)",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "EVENT CLEARED -- %s",
+      "ru": "СОБЫТИЕ ПРОЙДЕНО -- %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "EVENT CLEARED - %s",
+      "ru": "СОБЫТИЕ ПРОЙДЕНО - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "EVENT CLEARED%s%s",
+      "ru": "СОБЫТИЕ ПРОЙДЕНО%s%s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "TIME ATTACK %s  %d/%d down  %s",
+      "ru": "БОЙ НА ВРЕМЯ %s  Побеждено %d/%d  %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "COURSE %d / %d   -   %d OPPONENTS   -   CPU Lv.%d",
+      "ru": "МАРШРУТ %d / %d   -   ПРОТИВНИКОВ: %d   -   Компьютер ур. %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "COURSE %d / %d   -   %d OPPONENTS (THE FIRST %d SHOWN)   -   CPU Lv.%d",
+      "ru": "МАРШРУТ %d / %d   -   ПРОТИВНИКОВ: %d (ПОКАЗАНЫ ПЕРВЫЕ %d)   -   Компьютер ур. %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s: %d foes, CPU Lv.%d  Best %s",
+      "ru": "%s: врагов %d, Компьютер ур. %d  Рекорд %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s: %d foes, CPU Lv.%d  No record yet",
+      "ru": "%s: врагов %d, Компьютер ур. %d  Рекорда пока нет",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Met %d / %d   |   Choices found %d / %d",
+      "ru": "Встречено %d / %d   |   Выборов найдено %d / %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Talismans %d   Crystals %d",
+      "ru": "Талисманы: %d   Кристаллы: %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Seed: %08X",
+      "ru": "Сид: %08X",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Won: %s",
+      "ru": "Награда: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Depth %d. Into %s",
+      "ru": "Глубина %d. В %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Into %s",
+      "ru": "В %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Through the %s, into %s: an unknown %s. Harder (+%d Konpaku, +%d%% attack, CPU +%d), richer (a Soul Crystal and an item, always)",
+      "ru": "Через «%s» в %s: неизвестный %s. Сложнее (+%d конпаку, +%d%% к атаке, ур. комп. +%d), богаче награда (всегда Кристалл души и предмет)",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "into %s",
+      "ru": "в %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s Talisman No.%d",
+      "ru": "Талисман (%s) #%d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s+1 Ally Talisman - %s",
+      "ru": "%s+1 Талисман союзника - %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s+1 flask",
+      "ru": "%s+1 флакон",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s+%d Konpaku",
+      "ru": "%s+%d конпаку",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s-1 Konpaku",
+      "ru": "%s-1 конпаку",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s+%d Reverse bar%s",
+      "ru": "%s+%d к обратной шкале%s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s+%d SP",
+      "ru": "%s+%d духовной энергии",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s%+d%% Reishi",
+      "ru": "%s%+d%% к духовным частицам",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s%s joins you",
+      "ru": "%s%s присоединяется к вам",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s, step %d. %s. %d talisman%s, %d crystal%s.",
+      "ru": "%s, шаг %d. %s. Талисманов: %d%s, кристаллов: %d%s.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s keeps one save. Saving %s; loading a save deletes it until you save again.",
+      "ru": "%s хранит одно сохранение. Сохранение %s; загрузка удалит его до следующего сохранения.",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s%s  %s  |  Someone is waiting: %s",
+      "ru": "%s%s  %s  |  Кто-то ждёт: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s%s  %s  |  Through the %s, into %s: an unknown %s. Harder (+%d Konpaku, +%d%% attack, CPU +%d), richer (a Soul Crystal and an item, always)",
+      "ru": "%s%s  %s  |  Через «%s» в %s: неизвестный %s. Сложнее (+%d конпаку, +%d%% к атаке, ур. комп. +%d), богаче награда (всегда Кристалл души и предмет)",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "DROPS: %s%s%s%s%s%s%s%s",
+      "ru": "ДОБЫЧА: %s%s%s%s%s%s%s%s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "|%s Sound",
+      "ru": "|%s Звук",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "%s%s[ps5_Cancel] Back|~[pc_M1] Hover / Click",
+      "ru": "%s%s[ps5_Cancel] Назад|~[pc_M1] Навести / Клик",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "[ps5_Lleftright]/[ps5_Dleftright] Select|[ps5_Decide] Step through|[ps5_L1] %s|[ps5_R1] Collection|%s Menu|~[pc_M1] Hover / Click",
+      "ru": "[ps5_Lleftright]/[ps5_Dleftright] Выбор|[ps5_Decide] Войти|[ps5_L1] %s|[ps5_R1] Коллекция|%s Меню|~[pc_M1] Навести / Клик",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "[ps5_Lleftright]/[ps5_Dleftright] Select|[ps5_Lupdown] Route|[ps5_Decide] Go|%s[ps5_R1] Log|[ps5_L1] Collection|%s Menu|~[pc_M1] Hover / Click",
+      "ru": "[ps5_Lleftright]/[ps5_Dleftright] Выбор|[ps5_Lupdown] Маршрут|[ps5_Decide] Вперёд|%s[ps5_R1] Журнал|[ps5_L1] Коллекция|%s Меню|~[pc_M1] Навести / Клик",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Mouse %d",
+      "ru": "Мышь %d",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Key %02X",
+      "ru": "Кл. %02X",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Enemy: %s",
+      "ru": "Противник: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Seat Officer: %s",
+      "ru": "Офицер: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Officer: %s",
+      "ru": "Офицер: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Lieutenant: %s",
+      "ru": "Лейтенант: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Captain: %s",
+      "ru": "Капитан: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "BOSS: %s",
+      "ru": "БОСС: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Boss: %s",
+      "ru": "Босс: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "??? (%s)",
+      "ru": "??? (%s)",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Music: %s",
+      "ru": "Музыка: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Text Sound: %s",
+      "ru": "Текст: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Sound Effects: %s",
+      "ru": "Эффекты: %s",
+      "dll": "dcbossrush.dll"
+    },
+    {
+      "pattern": "Startup : %d",
+      "ru": "Стартап : %d",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Active : %d",
+      "ru": "Активные : %d",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Recovery : %d",
+      "ru": "Восстановление : %d",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "Advantage : %s%d (%s)",
+      "ru": "Преимущество : %s%d (%s)",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "%d (hit frame)",
+      "ru": "%d (кадр попадания)",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "%d (hit frame, from %s)",
+      "ru": "%d (кадр попадания, от %s)",
+      "dll": "framedata.dll"
+    },
+    {
+      "pattern": "IN %.2f M",
+      "ru": "В ЗОНЕ %.2f М",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "SHORT %.2f M",
+      "ru": "НЕДОЛЁТ %.2f М",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "SHORT >%.0f M",
+      "ru": "НЕДОЛЁТ >%.0f М",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "STEP %+.2f M",
+      "ru": "ШАГ %+.2f М",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "STEP %.2f M",
+      "ru": "ШАГ %.2f М",
+      "dll": "hitbox.dll"
+    },
+    {
+      "pattern": "Costume %d",
+      "ru": "Костюм %d",
+      "dll": "trainlab.dll"
+    },
+    {
+      "pattern": "SP %.1f/%.0f\nREVERSE %.1f/%.0f",
+      "ru": "ДЭ %.1f/%.0f\nОТВЕТ %.1f/%.0f",
+      "dll": "tag2v2.dll"
+    },
+    {
+      "pattern": "SP %.1f/%.0f  REVERSE %.1f/%.0f",
+      "ru": "ДЭ %.1f/%.0f  ОТВЕТ %.1f/%.0f",
+      "dll": "tag2v2.dll"
+    },
+    {
+      "pattern": "%.1f MB",
+      "ru": "%.1f МБ",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "%.2f GB",
+      "ru": "%.2f ГБ",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Entries %d",
+      "ru": "Записей: %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Replays %d/%d",
+      "ru": "Повторы %d/%d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Player %d",
+      "ru": "Игрок %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Player %d:  %ls%ls%ls%ls",
+      "ru": "Игрок %d:  %ls%ls%ls%ls",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Length:  %ls",
+      "ru": "Длительность:  %ls",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Match:  %ls%ls%ls%ls",
+      "ru": "Матч:  %ls%ls%ls%ls",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Recorded:  %ls",
+      "ru": "Записано:  %ls",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "None of the %d replay%ls is a %ls.",
+      "ru": "Среди повторов (%d%ls) нет типа «%ls».",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Outfit %d",
+      "ru": "Костюм %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "POINTS  %d / %d",
+      "ru": "ОЧКИ  %d / %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Team battle %dv%d",
+      "ru": "Командный бой %d на %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "Total : %d",
+      "ru": "Всего : %d",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "%ls / %ls   PAUSE",
+      "ru": "%ls / %ls   ПАУЗА",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "%s\nDamage %s\nStartup %s  Active %s  Recovery %s\nOn Block %s  On Hit %s\nSP %s  FS %s%s%s",
+      "ru": "%s\nУрон %s\nСтартап %s  Активные %s  Восст. %s\nНа блоке %s  На хите %s\nДЭ %s  БД %s%s%s",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "<scale 65%%>[ps5_Lstick_alt]</scale><scale 50%%>/</scale><scale 65%%>[ps5_Dall_alt]</scale><scale 50%%>Select</scale> <scale 65%%>[ps5_Decide_alt]</scale><scale 50%%>Watch</scale> <scale 65%%>[ps5_ABtriangle_alt]</scale><scale 50%%>Rename</scale> %s<scale 65%%>[ps5_ABsquare_alt]</scale><scale 50%%>Delete</scale> <scale 65%%>[ps5_Cancel_alt]</scale><scale 50%%>Return</scale>",
+      "ru": "<scale 65%%>[ps5_Lstick_alt]</scale><scale 50%%>/</scale><scale 65%%>[ps5_Dall_alt]</scale><scale 50%%>Выбрать</scale> <scale 65%%>[ps5_Decide_alt]</scale><scale 50%%>Смотреть</scale> <scale 65%%>[ps5_ABtriangle_alt]</scale><scale 50%%>Переименовать</scale> %s<scale 65%%>[ps5_ABsquare_alt]</scale><scale 50%%>Удалить</scale> <scale 65%%>[ps5_Cancel_alt]</scale><scale 50%%>Назад</scale>",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Select</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Watch</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Rename</scale> %s<scale 65%>[ps5_ABsquare_alt]</scale><scale 50%>Delete</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Return</scale>",
+      "ru": "<scale 65%>[ps5_Lstick_alt]</scale><scale 50%>/</scale><scale 65%>[ps5_Dall_alt]</scale><scale 50%>Выбрать</scale> <scale 65%>[ps5_Decide_alt]</scale><scale 50%>Смотреть</scale> <scale 65%>[ps5_ABtriangle_alt]</scale><scale 50%>Переименовать</scale> %s<scale 65%>[ps5_ABsquare_alt]</scale><scale 50%>Удалить</scale> <scale 65%>[ps5_Cancel_alt]</scale><scale 50%>Назад</scale>",
+      "dll": "replay.dll"
+    },
+    {
+      "pattern": "TAKEOVER  %s",
+      "ru": "ПЕРЕХВАТ  %s",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "TAKEOVER  +%s",
+      "ru": "ПЕРЕХВАТ  +%s",
+      "dll": "savestate.dll"
+    },
+    {
+      "pattern": "+%d%s on a newer %s build: update to play with them",
+      "ru": "+%d%s на более новой сборке %s: обновитесь, чтобы играть с ними",
+      "dll": "online.dll"
+    },
+    {
+      "pattern": "Bleach ReBalance of Souls is under maintenance.\n\nThe update is downloaded: there is nothing more to download.\nThe game opens on %04u-%02u-%02u at %02u:%02u (your time), in %d h %02d min.\n\nStart it from the launcher after that time. The game closes now.",
+      "ru": "На серверах Bleach ReBalance of Souls ведутся технические работы.\n\nОбновление уже загружено: дополнительно скачивать ничего не нужно.\nИгра откроется %04u-%02u-%02u в %02u:%02u (по вашему времени), через %d ч %02d мин.\n\nЗапустите игру через лаунчер после указанного времени. Сейчас игра закроется.",
+      "dll": "maintenance.dll"
+    },
+    {
+      "pattern": "Game Mode: %s",
+      "ru": "Режим игры: %s",
+      "dll": "trainsel.dll"
+    },
+    {
+      "pattern": "Camera: %s",
+      "ru": "Камера: %s",
+      "dll": "trainsel.dll"
+    },
+    {
+      "pattern": "Motion inputs: %s",
+      "ru": "Классический ввод: %s",
+      "dll": "trainsel.dll"
+    }
+  ],
+  "per_dll_overrides": {
+    "replay.dll": {
+      "Basic": "Базовые",
+      "Advanced": "Продвинутые"
+    },
+    "dcreborn.dll": {
+      "Basic": "Базовый"
+    },
+    "dcbossrush.dll": {
+      "Boss": "Босс",
+      "Ichigo Kurosaki (Final Getsugatensho)": "Ичиго (посл. Гецуга)",
+      "Ichigo Kurosaki (Thousand-Year Blood War)": "Ичиго Куросаки (ТКВ)",
+      "Shigekuni Genryusai Yamamoto": "Гэнрюсай Ямамото",
+      "Genryusai Shigekuni Yamamoto": "Гэнрюсай Ямамото",
+      "Sosuke Aizen (Awakened)": "Айдзэн (пробуждённый)",
+      "Music": "Музыка",
+      "Text Sound": "Текст",
+      "Sound Effects": "Эффекты",
+      "Music: On": "Музыка: Вкл.",
+      "Music: Off": "Музыка: Выкл.",
+      "Text Sound: On": "Текст: Вкл.",
+      "Text Sound: Off": "Текст: Выкл.",
+      "Sound Effects: On": "Эффекты: Вкл.",
+      "Sound Effects: Off": "Эффекты: Выкл.",
+      "Музыка: On": "Музыка: Вкл.",
+      "Музыка: Off": "Музыка: Выкл.",
+      "Текст: On": "Текст: Вкл.",
+      "Текст: Off": "Текст: Выкл.",
+      "Эффекты: On": "Эффекты: Вкл.",
+      "Эффекты: Off": "Эффекты: Выкл.",
+      "Звук текста: On": "Текст: Вкл.",
+      "Звук текста: Off": "Текст: Выкл.",
+      "Restoration Talisman: HP restored": "Талисман восстановления: 100% HP",
+      "Sosuke Aizen (Transcended)": "Айдзэн (Возвысившийся)"
+    }
+  },
+  "skip_debug_verified": [
+    {
+      "en": "), inputs yes",
+      "dll": "replay.dll",
+      "reason": "Internal log fragment ('savestate.dll is off in this game mode), inputs yes') at 0x8855D"
+    },
+    {
+      "en": "!! no player",
+      "dll": "replay.dll",
+      "reason": "Internal debug log status ('opened the old way (%s)' / 'playing' / '!! no player') at 0x8A057"
+    },
+    {
+      "en": "(the game waits primed)",
+      "dll": "replay.dll",
+      "reason": "Internal debug log substring ('REPLAY: the game waits primed behind the video') at 0x8A960"
+    },
+    {
+      "en": "(its cap)",
+      "dll": "replay.dll",
+      "reason": "Internal debug log fragment ('REPLAY: list input 0x%03X')"
+    },
+    {
+      "en": "%s: the menus under the replay list or the Save Replay? popup read no pad",
+      "dll": "replay.dll",
+      "reason": "Internal REPLAY diagnostic log message at 0x8C7A4"
+    },
+    {
+      "en": ": free",
+      "dll": "replay.dll",
+      "reason": "Internal debug log suffix ('CancelTiming %d%s' -> ': free') at 0x94A8B"
+    },
+    {
+      "en": "kThis video has no inputs to show",
+      "dll": "replay.dll",
+      "reason": "CSV extraction artifact (leading 'k' from preceding ASCII 'savestate_rep_way_back'); real UTF-16 string 'This video has no inputs to show' is translated in exact"
+    },
+    {
+      "en": "\"(the fighters' names)",
+      "dll": "replay.dll",
+      "reason": "CSV extraction artifact (leading '\"' from preceding log 'Glossary page -- %ls is now \"%ls\"'); real UTF-16 '(the fighters' names)' is also translated in exact"
+    },
+    {
+      "en": "per-fighter Konpaku init",
+      "dll": "dcbossrush.dll",
+      "reason": "Internal hook installation site label at 0x6DCD7"
+    },
+    {
+      "en": "Title menu page build (ADVENTURE row)",
+      "dll": "dcbossrush.dll",
+      "reason": "Internal hook site label at 0x6EB90"
+    },
+    {
+      "en": "Title menu confirm (ADVENTURE)",
+      "dll": "dcbossrush.dll",
+      "reason": "Internal hook site label at 0x6EB90+"
+    },
+    {
+      "en": "Title menu confirm",
+      "dll": "dcbossrush.dll",
+      "reason": "Internal hook site label"
+    },
+    {
+      "en": "Title menu page build",
+      "dll": "dcbossrush.dll",
+      "reason": "Internal hook site label"
+    },
+    {
+      "en": "<scale 1.5><rep xbox_LB></scale>",
+      "dll": "trainlab.dll",
+      "reason": "Pure controller button icon tag (no translatable text)"
+    },
+    {
+      "en": "<scale 1.5><rep xbox_RB></scale>",
+      "dll": "trainlab.dll",
+      "reason": "Pure controller button icon tag (no translatable text)"
+    },
+    {
+      "en": "Training Dummy row 3 is not grd",
+      "dll": "trainlab.dll",
+      "reason": "Internal hook verification diagnostic log at 0x43C90"
+    },
+    {
+      "en": "Training Dummy row 2 is not strikeBack",
+      "dll": "trainlab.dll",
+      "reason": "Internal hook verification diagnostic log"
+    },
+    {
+      "en": "neither menu entry is in",
+      "dll": "trainlab.dll",
+      "reason": "Internal hook verification diagnostic log"
+    },
+    {
+      "en": "(tab4 experiment)",
+      "dll": "trainlab.dll",
+      "reason": "Internal probe log tag ('PROBE on -- trainlab %s%s') at 0x451EB"
+    },
+    {
+      "en": "nothing hit",
+      "dll": "trainlab.dll",
+      "reason": "Internal OS/probe debug log token"
+    },
+    {
+      "en": "counter action +",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/os debug log fragment at 0x46CA5"
+    },
+    {
+      "en": "Max Konpaku (Self)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409 (and 'publisher:' trace at 0x3E09B)"
+    },
+    {
+      "en": "Max Konpaku (Opp)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "max Reishi (Self)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "max Reishi (Opp)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "guard gauge",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409 (and 'publisher:' trace at 0x3E131)"
+    },
+    {
+      "en": "max guard gauge",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "EX gauge",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "EX initial",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "form (Self)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "Awakening (Self)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "form (Opp)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "Awakening (Opp)",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "Reawakening gauge",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "Reawakening time",
+      "dll": "trainlab.dll",
+      "reason": "Internal TRAINLAB/check 16-row diagnostic log label at 0x47409"
+    },
+    {
+      "en": "zDa Training's start",
+      "dll": "roomtrain.dll",
+      "reason": "CSV extraction artifact (float 1000.0f bytes 00 00 7A 44 before internal log fragment 'a Training's start') at 0x4A8CA"
+    },
+    {
+      "en": "(a search still running keeps nothing)",
+      "dll": "roomtrain.dll",
+      "reason": "Internal ROOMTRAIN log message at 0x4AA8D"
+    },
+    {
+      "en": "still running: not waited for again",
+      "dll": "roomtrain.dll",
+      "reason": "Internal ROOMTRAIN log message"
+    },
+    {
+      "en": "OUT (no instance left)",
+      "dll": "roomtrain.dll",
+      "reason": "Internal ROOMTRAIN hook status log at 0x51537"
+    },
+    {
+      "en": "!! no",
+      "dll": "savestate.dll",
+      "reason": "Internal SAVESTATE/rep log status ('asked' / '!! no')"
+    },
+    {
+      "en": "(off online: the box drives its own side)",
+      "dll": "savestate.dll",
+      "reason": "Internal SAVESTATE/rep log comment at 0x63F23"
+    },
+    {
+      "en": "!! faulted",
+      "dll": "savestate.dll",
+      "reason": "Internal SAVESTATE/rep crash-guard log ('JUMP_Title: !! faulted') at 0x657D3"
+    },
+    {
+      "en": "%s: read failed",
+      "dll": "savestate.dll",
+      "reason": "Internal .brosrep file loader error log"
+    },
+    {
+      "en": "ANOTHER",
+      "dll": "savestate.dll",
+      "reason": "Internal SAVESTATE/deep diagnostic token ('the same' / 'ANOTHER') at 0x6A4EA"
+    },
+    {
+      "en": "online whitelist",
+      "dll": "dcreborn.dll",
+      "reason": "Internal DCREBORN log substring ('DCREBORN: online whitelist stub out of jump range') at 0x1CB8A"
+    },
+    {
+      "en": "Reborn cell resolver",
+      "dll": "dcreborn.dll",
+      "reason": "Internal hook site label at 0x20051"
+    },
+    {
+      "en": "pad edge read",
+      "dll": "dcreborn.dll",
+      "reason": "Internal hook site label ('select hover' / 'pad edge read' / 'select input')"
+    },
+    {
+      "en": "Map (vertices)",
+      "dll": "framedata.dll",
+      "reason": "Internal D3D12 buffer mapping error label ('CreateCommittedResource (vertices)' / 'Map (vertices)') at 0x44C94"
+    },
+    {
+      "en": "off -- overlay windows",
+      "dll": "framedata.dll",
+      "reason": "Internal FRAMEDATA/boxes diagnostic log state at 0x464F1"
+    },
+    {
+      "en": "off -- nothing drawn",
+      "dll": "framedata.dll",
+      "reason": "Internal FRAMEDATA/boxes diagnostic log state"
+    },
+    {
+      "en": "Room Match's box",
+      "dll": "online.dll",
+      "reason": "Internal diagnostic log substring ('Room Match's box: in the game's frame at its Present') at 0x3FA08"
+    },
+    {
+      "en": "composing the box picture (out of memory)",
+      "dll": "online.dll",
+      "reason": "Internal OOM error log string"
+    },
+    {
+      "en": "Map (upload)",
+      "dll": "online.dll",
+      "reason": "Internal D3D12 upload buffer error label"
+    },
+    {
+      "en": "starts covering the screen",
+      "dll": "online.dll",
+      "reason": "Internal overlay visibility trace log at 0x43906"
+    },
+    {
+      "en": "Bleach Rebalance Of Souls 2.0",
+      "dll": "taskicon.dll",
+      "reason": "Mod brand window title (proper name, intentionally preserved in English; P3_low_optional)"
+    },
+    {
+      "en": "Request",
+      "dll": "replay.dll",
+      "reason": "Engine UI script node name in Title.bin ('Request' / 'CopyGroup' / 'ui\\script\\event\\Title.bin'); translating would corrupt UI script parser"
+    },
+    {
+      "en": "Variable",
+      "dll": "replay.dll",
+      "reason": "Engine UI script property name ('FunctionName' / 'SetNormalTextID' / 'Variable' / 'EXTRAS_MENU_CREADITS'); NOT player text"
+    },
+    {
+      "en": "Use",
+      "dll": "replay.dll",
+      "reason": "Engine UI script event name ('EventName' / 'Use' / 'TargetGroup' / 'ExtrasUseItem'); NOT player text"
+    },
+    {
+      "en": "Delay",
+      "dll": "replay.dll",
+      "reason": "Engine UI script property name ('UnUse' / 'Delay' / '10'); NOT player text"
+    },
+    {
+      "en": "Timer",
+      "dll": "replay.dll",
+      "reason": "Engine HUD node name ('Demo' / 'ScreenEffect' / 'Wipe' / 'Timer' / 'TopL' / 'TopR'); NOT player text"
+    },
+    {
+      "en": "Base",
+      "dll": "hitbox.dll",
+      "reason": "Internal hitbox channel/type table name ('Base' / 'Send' / 'Recv' / 'Block' / 'AppSend' / 'AppRecv'); NOT player UI text"
+    },
+    {
+      "en": "Field",
+      "dll": "hitbox.dll",
+      "reason": "Internal hitbox channel/type table name ('BulletSetoff' / 'Field' / 'hurt' / 'push' / 'proj'); NOT player UI text"
+    }
+  ]
+}
